@@ -1,130 +1,144 @@
 {
-  "date": "2026年11月22日",
-  "generated_at": "2026-11-22T09:00:19.871550+08:00",
+  "date": "2026年11月23日",
+  "generated_at": "2026-11-23T09:00:19.645135+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiat",
-      "published": "2026-11-22T04:03:37+08:00",
-      "published_hkt": "04:03",
+      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+      "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files wi",
+      "published": "2026-11-23T01:25:20+08:00",
+      "published_hkt": "01:25",
       "keywords": [
         "AI/LLM",
         "Tesla",
-        "VR/AR",
-        "Robot"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "聯合國未能就「殺戮機器人」的監管規則達成共識",
-      "summary_zh": "本週在日內瓦舉行的聯合國外交官會議的議程項目之一，是致力於制定關於使用自主武器（即所謂的「殺戮機器人」）的規則。經過一週幾乎毫無成果的談判後，代表們最終在會議結束時同意「開始討論各種方案」。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "published": "2026-11-22T00:00:00+08:00",
-      "published_hkt": "00:00",
-      "keywords": [
-        "AI/LLM",
-        "Meta",
-        "Startup",
         "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "將自己臉孔的 AI 版本賣給這家微影集新創公司，是好萊塢的未來嗎？",
-      "summary_zh": "一位演員將自己的臉部肖像授權給一家微短劇新創公司——這在中國已經成為一種流行趨勢。專家質疑，如果這也成為好萊塢的趨勢，將會帶來什麼樣的長期後果。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "published": "2026-11-22T05:37:10+08:00",
-      "published_hkt": "05:37",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "Google"
       ],
       "score": 2.2,
       "cross_sources": 1,
-      "title_zh": "Signal 限制行動裝置截圖，以應對 AI 監控的「生存威脅」",
-      "summary_zh": "Signal 正在限制使用者在 Android 和 iOS 應用程式中截圖的能力。"
+      "title_zh": "《以撒的結合》開發商從《懺悔+》中移除 AI 音樂",
+      "summary_zh": "在發現遊戲的某個特定部分使用了 AI 音樂後，《以撒的結合：懺悔+》在過去幾天內在 Steam 上遭到大量負評。Reddit 用戶 ShweetsStuff 發現了在《俠盜獵車手》主題關卡中使用的歌曲。他們發現了幾個音訊檔案，其中包含"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The FBI and USDA were reportedly hacked",
-      "link": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-      "summary": "Friday, it was reported that both the US Department of Agriculture (USDA) and the FBI were hacked. In reporting on the FBI hack, CNN noted that this is the second such attack on the agency in the last few months, this time targeting the National Crime Information Center (NCIC), which federal, state,",
-      "published": "2026-11-22T01:42:27+08:00",
-      "published_hkt": "01:42",
+      "title": "Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk",
+      "link": "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review",
+      "summary": "Sheherazaad started making ripples in the music world a few years ago with her EP Qasr, which was produced by Grammy Award winner Arooj Aftab. Now she's back with Khudgarzi, her reverb-drenched folk-noir debut LP that's primarily sung in Urdu. The instrumentation on Khudgarzi draws on traditional So",
+      "published": "2026-11-23T00:33:29+08:00",
+      "published_hkt": "00:33",
       "keywords": [
-        "Security",
-        "VR/AR"
+        "Tesla",
+        "VR/AR",
+        "Cloud"
       ],
-      "score": 1.8,
+      "score": 2.2,
       "cross_sources": 1,
-      "title_zh": "據報導，聯邦調查局 (FBI) 和美國農業部 (USDA) 遭到駭客攻擊。",
-      "summary_zh": "週五，據報導，美國農業部 (USDA) 和聯邦調查局 (FBI) 都遭到駭客攻擊。在報導聯邦調查局 (FBI) 遭駭一事時，有線電視新聞網 (CNN) 指出，這是該機構在過去幾個月內第二次遭受此類攻擊，這次的目標是國家犯罪資訊中心 (NCIC)，該中心由聯邦、州、"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-      "link": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-      "summary": "You probably know John Roberts best as the voice of Linda Belcher on Bob's Burgers. The show just wrapped up its 16th season and shows no signs of slowing down anytime soon. The show remains a reliable source of laughs, top-notch puns, and frankly wholesome fun. Comedy is just part of Roberts' life,",
-      "published": "2026-11-22T00:00:00+08:00",
-      "published_hkt": "00:00",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "為琳達·貝爾徹配音的約翰·羅伯茲很高興能完成一件事。",
-      "summary_zh": "您可能最熟悉約翰·羅伯茲 (John Roberts) 在《笑對人生》中為琳達·貝爾徹 (Linda Belcher) 配音的聲音。該節目剛結束第 16 季，而且沒有任何跡象顯示它近期會放緩腳步。該節目仍然是笑點、一流雙關語和純粹無害樂趣的可靠來源。喜劇只是羅伯茲生活的一部分，"
+      "title_zh": "Sheherazaad 的《Khudgarzi》是一首華麗的「跨風格」南亞民謠",
+      "summary_zh": "幾年前，Sheherazaad 以她的 EP《Qasr》在音樂界掀起波瀾，該專輯由葛萊美獎得主 Arooj Aftab 製作。現在，她帶著《Khudgarzi》回歸樂壇，這張充滿混響的民謠黑色風格首張專輯主要以烏爾都語演唱。《Khudgarzi》的樂器演奏汲取了傳統的蘇菲音樂元素。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "A tale of two Nvidias",
-      "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "summary": "We got two very different pictures of Nvidia —  the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "published": "2026-11-22T05:07:42+08:00",
-      "published_hkt": "05:07",
+      "title": "TechCrunch Mobility: A/B testing robots vs. humans",
+      "link": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "published": "2026-11-23T01:06:00+08:00",
+      "published_hkt": "01:06",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Robot"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "TechCrunch Mobility：機器人與人類的 A/B 測試",
+      "summary_zh": "歡迎再次來到 TechCrunch Mobility，這是您瞭解交通運輸未來發展的資訊中心，現在更著重於探討人工智慧 (AI) 在其中扮演的角色。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "We haven’t seen the last of the major tech outages",
+      "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
+      "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN: \"The Americ",
+      "published": "2026-11-23T06:48:02+08:00",
+      "published_hkt": "06:48",
       "keywords": [
         "Chip",
         "VR/AR"
       ],
       "score": 1.8,
+      "cross_sources": 1,
+      "title_zh": "我們還沒有看到最後一次重大技術中斷",
+      "summary_zh": "在過去一週左右的時間裡，我們經歷了聯邦航空總署 (FAA) 的全國性停飛令、導致整個公司陷入停擺的 Outlook 多日服務中斷，以及摩根大通 (JPMorgan Chase) 的銀行服務中斷。但普遍認為，未來還會有更多類似事件發生。國家情報總監傑伊·克萊頓 (Jay Clayton) 向 CNN 表示：「美國"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Delta flights in and out of Atlanta delayed due to system outage",
+      "link": "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage",
+      "summary": "All Delta flights in and out of Atlanta are facing significant delays on Sunday due to a problem with the system that calculates a plane's weight and balance. Hartsfield-Jackson Atlanta International Airport is Delta's largest hub and one of the busiest airports in the world. While only Delta is imp",
+      "published": "2026-11-23T01:46:44+08:00",
+      "published_hkt": "01:46",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1,
+      "title_zh": "由於系統故障，往返亞特蘭大的達美航空航班延誤",
+      "summary_zh": "由於計算飛機重量與平衡的系統發生問題，所有進出亞特蘭大的達美航空航班在週日都面臨嚴重延誤。哈茲菲爾德-傑克森亞特蘭大國際機場是達美航空最大的樞紐機場，也是世界上最繁忙的機場之一。雖然只有達美航空受到影響，"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "‘You Can See Everything’ has made more than $100M worldwide",
+      "link": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
+      "summary": "The new Elizabeth Holmes documentary is just beginning to roll out internationally.",
+      "published": "2026-11-23T05:42:48+08:00",
+      "published_hkt": "05:42",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 1.8,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "published": "2026-11-22T01:00:00+08:00",
-      "published_hkt": "01:00",
+      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+      "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
+      "published": "2026-11-23T05:14:07+08:00",
+      "published_hkt": "05:14",
       "keywords": [
         "AI/LLM",
-        "VR/AR"
+        "Tesla"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Why data centers are at the center of the Big Tech backlash",
+      "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+      "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
+      "published": "2026-11-23T02:08:43+08:00",
+      "published_hkt": "02:08",
+      "keywords": [
+        "VR/AR",
+        "Cloud"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -133,26 +147,11 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Amazon is complaining about NYC Council on shipping labels, too",
-      "link": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-      "summary": "Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act. The company is now putting labels on shipments claiming that the Council could add up to $5 to any Amazon order. The Delivery Protection Act would effectively ban the sort of third-p",
-      "published": "2026-11-22T05:59:31+08:00",
-      "published_hkt": "05:59",
-      "keywords": [
-        "AI/LLM"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Amazon’s first digital photo frame is up to 50 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-      "summary": "Amazon only announced its first digital photo frame less than a month ago, but it&#8217;s already getting a sizable discount for Black Friday. You can currently grab the Alexa Photo Frame at Amazon and Best Buy starting at $114 ($115 off), making it a great holiday gift for anyone who loves displayi",
-      "published": "2026-11-22T00:00:00+08:00",
-      "published_hkt": "00:00",
+      "title": "Some of our favorite Switch 2 games are cheaper through Black Friday",
+      "link": "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale",
+      "summary": "Black Friday is a great time to expand your game library because it’s a chance to catch deals that aren’t normally happening throughout the year. That’s true for Nintendo Switch 2 games, as well. In addition to a $50 off sale on one of its console bundles, Nintendo is also knocking $20 off some of [",
+      "published": "2026-11-23T01:00:00+08:00",
+      "published_hkt": "01:00",
       "keywords": [
         "VR/AR"
       ],
@@ -163,13 +162,13 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Trump says reported FBI database hack is ‘not good’",
-      "link": "https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good/",
-      "summary": "The FBI is reportedly investigating a hack of the National Crime Information Center.",
-      "published": "2026-11-22T02:44:53+08:00",
-      "published_hkt": "02:44",
+      "title": "The best apps to make new friends right now",
+      "link": "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "published": "2026-11-23T05:00:00+08:00",
+      "published_hkt": "05:00",
       "keywords": [
-        "Security"
+        "Tesla"
       ],
       "score": 1.4,
       "cross_sources": 1
