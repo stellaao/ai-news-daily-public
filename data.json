@@ -1,125 +1,354 @@
 {
-  "date": "2026年11月23日",
-  "generated_at": "2026-11-23T09:00:19.645135+08:00",
+  "date": "2026年11月24日",
+  "generated_at": "2026-11-24T09:00:19.290457+08:00",
   "articles_en": [
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files wi",
-      "published": "2026-11-23T01:25:20+08:00",
-      "published_hkt": "01:25",
+      "title": "‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia",
+      "link": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
+      "summary": "Politicians on both sides of the aisle seem angry, agitated, and nonplussed by the return of Jensen Huang to Nvidia leadership less than two weeks after his ousting.",
+      "published": "2026-11-24T03:31:41+08:00",
+      "published_hkt": "03:31",
       "keywords": [
         "AI/LLM",
-        "Tesla",
+        "Chip",
         "VR/AR"
       ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "《以撒的結合》開發商從《懺悔+》中移除 AI 音樂",
-      "summary_zh": "在發現遊戲的某個特定部分使用了 AI 音樂後，《以撒的結合：懺悔+》在過去幾天內在 Steam 上遭到大量負評。Reddit 用戶 ShweetsStuff 發現了在《俠盜獵車手》主題關卡中使用的歌曲。他們發現了幾個音訊檔案，其中包含"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk",
-      "link": "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review",
-      "summary": "Sheherazaad started making ripples in the music world a few years ago with her EP Qasr, which was produced by Grammy Award winner Arooj Aftab. Now she's back with Khudgarzi, her reverb-drenched folk-noir debut LP that's primarily sung in Urdu. The instrumentation on Khudgarzi draws on traditional So",
-      "published": "2026-11-23T00:33:29+08:00",
-      "published_hkt": "00:33",
-      "keywords": [
-        "Tesla",
-        "VR/AR",
-        "Cloud"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "Sheherazaad 的《Khudgarzi》是一首華麗的「跨風格」南亞民謠",
-      "summary_zh": "幾年前，Sheherazaad 以她的 EP《Qasr》在音樂界掀起波瀾，該專輯由葛萊美獎得主 Arooj Aftab 製作。現在，她帶著《Khudgarzi》回歸樂壇，這張充滿混響的民謠黑色風格首張專輯主要以烏爾都語演唱。《Khudgarzi》的樂器演奏汲取了傳統的蘇菲音樂元素。"
+      "score": 7.2,
+      "cross_sources": 6,
+      "title_zh": "「離譜」、「魯莽」、「哇」：以下是政界人士對黃仁勳重返輝達的看法",
+      "summary_zh": "在黃仁勳被罷免不到兩週後重返輝達領導層，似乎讓兩黨的政治人物感到憤怒、激動和不知所措。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "TechCrunch Mobility: A/B testing robots vs. humans",
-      "link": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "published": "2026-11-23T01:06:00+08:00",
-      "published_hkt": "01:06",
+      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
+      "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
+      "published": "2026-11-24T05:47:41+08:00",
+      "published_hkt": "05:47",
       "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "Robot"
+        "Chip",
+        "Tesla"
       ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "TechCrunch Mobility：機器人與人類的 A/B 測試",
-      "summary_zh": "歡迎再次來到 TechCrunch Mobility，這是您瞭解交通運輸未來發展的資訊中心，現在更著重於探討人工智慧 (AI) 在其中扮演的角色。"
+      "score": 6.8,
+      "cross_sources": 6,
+      "title_zh": "在醜聞發生後，黃仁勳重返輝達，伊隆·馬斯克 (Elon Musk) 等人感到欣喜。",
+      "summary_zh": "「錯誤已經更正。」伊隆·馬斯克插話道。"
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "We haven’t seen the last of the major tech outages",
-      "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
-      "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN: \"The Americ",
-      "published": "2026-11-23T06:48:02+08:00",
-      "published_hkt": "06:48",
+      "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
+      "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
+      "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
+      "published": "2026-11-24T04:38:53+08:00",
+      "published_hkt": "04:38",
       "keywords": [
         "Chip",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "我們還沒有看到最後一次重大技術中斷",
-      "summary_zh": "在過去一週左右的時間裡，我們經歷了聯邦航空總署 (FAA) 的全國性停飛令、導致整個公司陷入停擺的 Outlook 多日服務中斷，以及摩根大通 (JPMorgan Chase) 的銀行服務中斷。但普遍認為，未來還會有更多類似事件發生。國家情報總監傑伊·克萊頓 (Jay Clayton) 向 CNN 表示：「美國"
+      "score": 6.8,
+      "cross_sources": 6,
+      "title_zh": "黃仁勳重返 Nvidia 公司總部，員工以英雄般的熱烈歡迎迎接他。",
+      "summary_zh": "黃仁勳對員工說：「我第二次擔任執行長時，會做得更好。」"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Delta flights in and out of Atlanta delayed due to system outage",
-      "link": "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage",
-      "summary": "All Delta flights in and out of Atlanta are facing significant delays on Sunday due to a problem with the system that calculates a plane's weight and balance. Hartsfield-Jackson Atlanta International Airport is Delta's largest hub and one of the busiest airports in the world. While only Delta is imp",
-      "published": "2026-11-23T01:46:44+08:00",
-      "published_hkt": "01:46",
+      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
+      "summary": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there was evidence of another affair, this time with an Nvidia execu",
+      "published": "2026-11-24T06:10:32+08:00",
+      "published_hkt": "06:10",
       "keywords": [
         "AI/LLM",
-        "VR/AR"
+        "Chip",
+        "Tesla"
       ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "由於系統故障，往返亞特蘭大的達美航空航班延誤",
-      "summary_zh": "由於計算飛機重量與平衡的系統發生問題，所有進出亞特蘭大的達美航空航班在週日都面臨嚴重延誤。哈茲菲爾德-傑克森亞特蘭大國際機場是達美航空最大的樞紐機場，也是世界上最繁忙的機場之一。雖然只有達美航空受到影響，"
+      "score": 6.2,
+      "cross_sources": 5,
+      "title_zh": "Nvidia 執行長黃仁勳回來了。接下來會發生什麼事？",
+      "summary_zh": "在身穿皮夾克的執行長、總裁兼 Nvidia 共同創辦人黃仁勳承認與 Megaspeed 高層 Alice Huang 有婚外情後，他的公司最初宣布展開調查。然而，《紐約時報》報導有證據顯示他還有另一段婚外情，這次的對象是 Nvidia 的一位高階主管。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "‘You Can See Everything’ has made more than $100M worldwide",
-      "link": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
-      "summary": "The new Elizabeth Holmes documentary is just beginning to roll out internationally.",
-      "published": "2026-11-23T05:42:48+08:00",
-      "published_hkt": "05:42",
+      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+      "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
+      "published": "2026-11-24T02:12:22+08:00",
+      "published_hkt": "02:12",
       "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 6.2,
+      "cross_sources": 5,
+      "title_zh": "黃仁勳在恢復 NVIDIA 執行長職務後，預定下週在參議院作證",
+      "summary_zh": "在兩黨呼籲黃雪蓮就與涉嫌中國間諜的關係作證後，舉行了公開聽證會。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+      "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+      "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
+      "published": "2026-11-24T05:25:42+08:00",
+      "published_hkt": "05:25",
+      "keywords": [
+        "AI/LLM",
         "Tesla",
         "VR/AR"
       ],
-      "score": 1.8,
+      "score": 4.2,
+      "cross_sources": 3
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "AI data centers throw another wrench into chaotic UN climate talks",
+      "link": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+      "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close",
+      "published": "2026-11-24T05:09:37+08:00",
+      "published_hkt": "05:09",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 3.0,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "published": "2026-11-23T05:14:07+08:00",
-      "published_hkt": "05:14",
+      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
+      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
+      "published": "2026-11-24T03:14:46+08:00",
+      "published_hkt": "03:14",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Google",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
+      "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
+      "summary": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC.",
+      "published": "2026-11-24T00:39:10+08:00",
+      "published_hkt": "00:39",
+      "keywords": [
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.8,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Ladybird, the first new browser engine in years, is now available to test",
+      "link": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing",
+      "summary": "Ladybird, an independent web browser with a built-from-scratch engine, is finally available for testing. On Monday, Ladybird developer Andreas Kling announced that the browser is launching in alpha on macOS and Linux following more than four years of development. The release makes Ladybird the first",
+      "published": "2026-11-24T06:38:09+08:00",
+      "published_hkt": "06:38",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Welcome to elite impunity, Jensen Huang",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+      "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on what a \"free market\" is ",
+      "published": "2026-11-24T06:09:26+08:00",
+      "published_hkt": "06:09",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
+      "link": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
+      "summary": "If you’re still sporting an Apple Watch that launched five or so years ago, now is a good time to upgrade. Apple’s latest smartwatch, the 42mm Apple Watch Series 12 with Wi-Fi and GPS connectivity, has dropped to a new all-time low of $299 ($100 off) at Amazon and Walmart, beating its most sale pric",
+      "published": "2026-11-24T05:36:48+08:00",
+      "published_hkt": "05:36",
+      "keywords": [
+        "Apple",
+        "Tesla",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
+      "published": "2026-11-24T06:02:05+08:00",
+      "published_hkt": "06:02",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Google alternative Kagi launches an email service",
+      "link": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
+      "summary": "Kagi, which already offers a paid alternative to Google Search and its own Orion browser as a rival to Chrome, is taking on another Google service: Gmail. Today, Kagi announced a public beta of Kagi Mail, a new email service that has \"no surveillance, no ads, open standards, and no lock-in.\" With Ka",
+      "published": "2026-11-24T08:02:52+08:00",
+      "published_hkt": "08:02",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The hacker behind early GTA VI leaks has been sentenced — and released",
+      "link": "https://www.theverge.com/games/1040966/arion-kurtaj-gta-vi-leaks-sentenced-released",
+      "summary": "Arion Kurtaj, who pleaded guilty last week to hacking Grand Theft Auto VI developer Rockstar Games and other companies, including Uber and Revolut, was sentenced to seven years in prison but released on license, the BBC reports. After hacking Rockstar, Kurtaj leaked 90 videos of GTA VI in 2022, year",
+      "published": "2026-11-24T07:25:01+08:00",
+      "published_hkt": "07:25",
+      "keywords": [
+        "Tesla",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Trump engineered a risky comeback for Jensen Huang",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+      "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out, Trump said that Hua",
+      "published": "2026-11-24T06:25:12+08:00",
+      "published_hkt": "06:25",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Apple renews Ted Lasso for season 5",
+      "link": "https://www.theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv",
+      "summary": "One of Apple's biggest shows is sticking around for at least one more season. The streamer announced today that Ted Lasso has been renewed for a fifth season on Apple TV, after what the company calls a \"record-breaking season four debut.\" There are currently no details about the new season nor when ",
+      "published": "2026-11-24T04:56:00+08:00",
+      "published_hkt": "04:56",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+      "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
+      "published": "2026-11-24T01:14:23+08:00",
+      "published_hkt": "01:14",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "CrowdStrike to acquire Zscaler for $44 billion",
+      "link": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
+      "summary": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents.",
+      "published": "2026-11-24T00:20:11+08:00",
+      "published_hkt": "00:20",
+      "keywords": [
+        "AI/LLM",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
+      "published": "2026-11-24T06:05:50+08:00",
+      "published_hkt": "06:05",
       "keywords": [
         "AI/LLM",
         "Tesla"
@@ -131,14 +360,14 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-      "published": "2026-11-23T02:08:43+08:00",
-      "published_hkt": "02:08",
+      "title": "Meta throws out its net-zero goal — its competitors should be furious",
+      "link": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious/",
+      "summary": "Meta walked back its 2030 net-zero goal in its 2026 sustainability report, a decision that could send ripples throughout the tech industry.",
+      "published": "2026-11-24T01:13:45+08:00",
+      "published_hkt": "01:13",
       "keywords": [
-        "VR/AR",
-        "Cloud"
+        "AI/LLM",
+        "Meta"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -147,11 +376,26 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Some of our favorite Switch 2 games are cheaper through Black Friday",
-      "link": "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale",
-      "summary": "Black Friday is a great time to expand your game library because it’s a chance to catch deals that aren’t normally happening throughout the year. That’s true for Nintendo Switch 2 games, as well. In addition to a $50 off sale on one of its console bundles, Nintendo is also knocking $20 off some of [",
-      "published": "2026-11-23T01:00:00+08:00",
-      "published_hkt": "01:00",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "published": "2026-11-24T07:14:10+08:00",
+      "published_hkt": "07:14",
+      "keywords": [
+        "Microsoft"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Figma employee sues, alleging company forced her to confront harassers",
+      "link": "https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/",
+      "summary": "Figma and its CEO are being sued by a current employee for alleged sexual harassment and discrimination.",
+      "published": "2026-11-24T07:07:49+08:00",
+      "published_hkt": "07:07",
       "keywords": [
         "VR/AR"
       ],
@@ -162,19 +406,19 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "published": "2026-11-23T05:00:00+08:00",
-      "published_hkt": "05:00",
+      "title": "Jensen Huang isn’t out of the woods yet",
+      "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
+      "summary": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement.",
+      "published": "2026-11-24T00:57:40+08:00",
+      "published_hkt": "00:57",
       "keywords": [
-        "Tesla"
+        "VR/AR"
       ],
       "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 10,
+  "total_en": 24,
   "total_zh": 0
 }

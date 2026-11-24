@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年11月23日
+  AI 日報 ｜ 2026年11月24日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Binding of Isaac developer removes AI music from Repentance Plus
-  2. Sheherazaad’s Khudgarzi is gorgeous, ‘genre-chaotic’ South Asian folk
-  3. TechCrunch Mobility: A/B testing robots vs. humans
+  1. ‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia
+  2. Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal
+  3. Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 《以撒的結合》開發商從《懺悔+》中移除 AI 音樂
-　時間：01:25 HKT｜1 sources
-　連結：https://www.theverge.com/games/1039770/binding-of-isaac-ai-music
-　在發現遊戲的某個特定部分使用了 AI 音樂後，《以撒的結合：懺悔+》在過去幾天內在 Steam 上遭到大量負評。Reddit 用戶 ShweetsStuff 發現了在《俠盜獵車手》主題關卡中使用的歌曲。他們發現了幾個音訊檔案，其中包含
+#1 「離譜」、「魯莽」、「哇」：以下是政界人士對黃仁勳重返輝達的看法
+　時間：03:31 HKT｜6 sources
+　連結：https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/
+　在黃仁勳被罷免不到兩週後重返輝達領導層，似乎讓兩黨的政治人物感到憤怒、激動和不知所措。
 
-#2 Sheherazaad 的《Khudgarzi》是一首華麗的「跨風格」南亞民謠
-　時間：00:33 HKT｜1 sources
-　連結：https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review
-　幾年前，Sheherazaad 以她的 EP《Qasr》在音樂界掀起波瀾，該專輯由葛萊美獎得主 Arooj Aftab 製作。現在，她帶著《Khudgarzi》回歸樂壇，這張充滿混響的民謠黑色風格首張專輯主要以烏爾都語演唱。《Khudgarzi》的樂器演奏汲取了傳統的蘇菲音樂元素。
+#2 在醜聞發生後，黃仁勳重返輝達，伊隆·馬斯克 (Elon Musk) 等人感到欣喜。
+　時間：05:47 HKT｜6 sources
+　連結：https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/
+　「錯誤已經更正。」伊隆·馬斯克插話道。
 
-#3 TechCrunch Mobility：機器人與人類的 A/B 測試
-　時間：01:06 HKT｜1 sources
-　連結：https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/
-　歡迎再次來到 TechCrunch Mobility，這是您瞭解交通運輸未來發展的資訊中心，現在更著重於探討人工智慧 (AI) 在其中扮演的角色。
+#3 黃仁勳重返 Nvidia 公司總部，員工以英雄般的熱烈歡迎迎接他。
+　時間：04:38 HKT｜6 sources
+　連結：https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/
+　黃仁勳對員工說：「我第二次擔任執行長時，會做得更好。」
 
-#4 我們還沒有看到最後一次重大技術中斷
-　時間：06:48 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1039851/major-tech-outages
-　在過去一週左右的時間裡，我們經歷了聯邦航空總署 (FAA) 的全國性停飛令、導致整個公司陷入停擺的 Outlook 多日服務中斷，以及摩根大通 (JPMorgan Chase) 的銀行服務中斷。但普遍認為，未來還會有更多類似事件發生。國家情報總監傑伊·克萊頓 (Jay Clayton) 向 CNN 表示：「美國
+#4 Nvidia 執行長黃仁勳回來了。接下來會發生什麼事？
+　時間：06:10 HKT｜5 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang
+　在身穿皮夾克的執行長、總裁兼 Nvidia 共同創辦人黃仁勳承認與 Megaspeed 高層 Alice Huang 有婚外情後，他的公司最初宣布展開調查。然而，《紐約時報》報導有證據顯示他還有另一段婚外情，這次的對象是 Nvidia 的一位高階主管。
 
-#5 由於系統故障，往返亞特蘭大的達美航空航班延誤
-　時間：01:46 HKT｜1 sources
-　連結：https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage
-　由於計算飛機重量與平衡的系統發生問題，所有進出亞特蘭大的達美航空航班在週日都面臨嚴重延誤。哈茲菲爾德-傑克森亞特蘭大國際機場是達美航空最大的樞紐機場，也是世界上最繁忙的機場之一。雖然只有達美航空受到影響，
+#5 黃仁勳在恢復 NVIDIA 執行長職務後，預定下週在參議院作證
+　時間：02:12 HKT｜5 sources
+　連結：https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/
+　在兩黨呼籲黃雪蓮就與涉嫌中國間諜的關係作證後，舉行了公開聽證會。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
