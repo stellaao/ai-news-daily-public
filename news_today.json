@@ -1,164 +1,117 @@
 {
-  "date": "2026年11月24日",
-  "generated_at": "2026-11-24T09:00:19.290457+08:00",
+  "date": "2026年11月25日",
+  "generated_at": "2026-11-25T09:00:19.029071+08:00",
   "articles_en": [
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia",
-      "link": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
-      "summary": "Politicians on both sides of the aisle seem angry, agitated, and nonplussed by the return of Jensen Huang to Nvidia leadership less than two weeks after his ousting.",
-      "published": "2026-11-24T03:31:41+08:00",
-      "published_hkt": "03:31",
+      "title": "Trump reportedly says pardoning Jensen Huang is ‘an option’",
+      "link": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
+      "summary": "The New York Post says that, in an exclusive interview, the President said that pardoning the Nvidia co-founder is \"an option,\" but not one that he thought he would need to use.",
+      "published": "2026-11-25T08:10:27+08:00",
+      "published_hkt": "08:10",
       "keywords": [
         "AI/LLM",
         "Chip",
-        "VR/AR"
-      ],
-      "score": 7.2,
-      "cross_sources": 6,
-      "title_zh": "「離譜」、「魯莽」、「哇」：以下是政界人士對黃仁勳重返輝達的看法",
-      "summary_zh": "在黃仁勳被罷免不到兩週後重返輝達領導層，似乎讓兩黨的政治人物感到憤怒、激動和不知所措。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "published": "2026-11-24T05:47:41+08:00",
-      "published_hkt": "05:47",
-      "keywords": [
-        "Chip",
-        "Tesla"
-      ],
-      "score": 6.8,
-      "cross_sources": 6,
-      "title_zh": "在醜聞發生後，黃仁勳重返輝達，伊隆·馬斯克 (Elon Musk) 等人感到欣喜。",
-      "summary_zh": "「錯誤已經更正。」伊隆·馬斯克插話道。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-      "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-      "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-      "published": "2026-11-24T04:38:53+08:00",
-      "published_hkt": "04:38",
-      "keywords": [
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 6.8,
-      "cross_sources": 6,
-      "title_zh": "黃仁勳重返 Nvidia 公司總部，員工以英雄般的熱烈歡迎迎接他。",
-      "summary_zh": "黃仁勳對員工說：「我第二次擔任執行長時，會做得更好。」"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "summary": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there was evidence of another affair, this time with an Nvidia execu",
-      "published": "2026-11-24T06:10:32+08:00",
-      "published_hkt": "06:10",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Tesla"
-      ],
-      "score": 6.2,
-      "cross_sources": 5,
-      "title_zh": "Nvidia 執行長黃仁勳回來了。接下來會發生什麼事？",
-      "summary_zh": "在身穿皮夾克的執行長、總裁兼 Nvidia 共同創辦人黃仁勳承認與 Megaspeed 高層 Alice Huang 有婚外情後，他的公司最初宣布展開調查。然而，《紐約時報》報導有證據顯示他還有另一段婚外情，這次的對象是 Nvidia 的一位高階主管。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-      "published": "2026-11-24T02:12:22+08:00",
-      "published_hkt": "02:12",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 6.2,
-      "cross_sources": 5,
-      "title_zh": "黃仁勳在恢復 NVIDIA 執行長職務後，預定下週在參議院作證",
-      "summary_zh": "在兩黨呼籲黃雪蓮就與涉嫌中國間諜的關係作證後，舉行了公開聽證會。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-      "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-      "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government.",
-      "published": "2026-11-24T05:25:42+08:00",
-      "published_hkt": "05:25",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
         "VR/AR"
       ],
       "score": 4.2,
-      "cross_sources": 3
+      "cross_sources": 3,
+      "title_zh": "據報導，川普表示赦免黃仁勳「是一個選項」",
+      "summary_zh": "《紐約郵報》報導，川普總統在獨家專訪中表示，特赦輝達共同創辦人「是一種選項」，但他認為自己不需要這麼做。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "AI data centers throw another wrench into chaotic UN climate talks",
-      "link": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close",
-      "published": "2026-11-24T05:09:37+08:00",
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "link": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've [&#",
+      "published": "2026-11-25T05:09:59+08:00",
       "published_hkt": "05:09",
       "keywords": [
-        "AI/LLM",
-        "Apple",
         "Tesla",
+        "VR/AR",
+        "Robot"
+      ],
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "The Verge 2026 年媽媽節禮物指南",
+      "summary_zh": "鑑於媽媽為我們所做的一切，在節日期間回饋她們感覺很棒。但該從哪裡開始呢？您要如何具體表達對這位在您生活中如此重要且具影響力的人物所抱持的感受？可能性似乎多得令人不知所措，但別擔心，我們已經[&#"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
+      "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the",
+      "published": "2026-11-25T08:12:02+08:00",
+      "published_hkt": "08:12",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Meta",
         "VR/AR",
         "Cloud"
       ],
       "score": 3.0,
-      "cross_sources": 1
+      "cross_sources": 1,
+      "title_zh": "耶魯大學的孫恩菲爾德 (Sonnenfeld)：輝達 (Nvidia) 對美國工業實力是「有害的」，而不是領頭羊",
+      "summary_zh": "耶魯大學的 Jeffrey Sonnenfeld 警告，市場週一歡呼的事件——即在白宮支持下，Jensen Huang 重返 Nvidia 擔任執行長兼董事會成員——可能會證明是一個巨大的錯誤，使董事們面臨來自日益增多的訴訟的「歷史性」個人責任，並引發一個問題："
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-      "published": "2026-11-24T03:14:46+08:00",
-      "published_hkt": "03:14",
+      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+      "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
+      "published": "2026-11-25T02:02:59+08:00",
+      "published_hkt": "02:02",
       "keywords": [
         "AI/LLM",
-        "Chip",
-        "Google",
         "Tesla",
-        "VR/AR"
+        "Security",
+        "VR/AR",
+        "Cloud"
       ],
       "score": 3.0,
-      "cross_sources": 1
+      "cross_sources": 1,
+      "title_zh": "英國警告，由人工智慧驅動的網路攻擊正揭露多年來的安全漏洞",
+      "summary_zh": "英國網路安全機構表示，「建立堅實的基礎從未如此重要」，因為 AI 駭客工具仰賴的是利用簡單的安全漏洞。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-      "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-      "summary": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC.",
-      "published": "2026-11-24T00:39:10+08:00",
-      "published_hkt": "00:39",
+      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
+      "link": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
+      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
+      "published": "2026-11-25T00:10:00+08:00",
+      "published_hkt": "00:10",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "為什麼 Crusoe 的投資人押注太陽能與電池，為未來的 AI 資料中心提供電力？",
+      "summary_zh": "下一代資料中心每年將需要數十吉瓦的電力。Crusoe 的一位投資者認為，太陽能與儲能是顯而易見的選擇。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
+      "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbaske",
+      "published": "2026-11-25T04:02:03+08:00",
+      "published_hkt": "04:02",
       "keywords": [
         "Chip",
         "VR/AR"
@@ -167,52 +120,32 @@
       "cross_sources": 2
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Ladybird, the first new browser engine in years, is now available to test",
-      "link": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing",
-      "summary": "Ladybird, an independent web browser with a built-from-scratch engine, is finally available for testing. On Monday, Ladybird developer Andreas Kling announced that the browser is launching in alpha on macOS and Linux following more than four years of development. The release makes Ladybird the first",
-      "published": "2026-11-24T06:38:09+08:00",
-      "published_hkt": "06:38",
+      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
+      "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
+      "published": "2026-11-25T05:48:27+08:00",
+      "published_hkt": "05:48",
       "keywords": [
         "AI/LLM",
-        "Apple",
-        "Tesla",
-        "VR/AR"
+        "Chip"
       ],
-      "score": 2.6,
-      "cross_sources": 1
+      "score": 2.8,
+      "cross_sources": 2
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Welcome to elite impunity, Jensen Huang",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-      "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on what a \"free market\" is ",
-      "published": "2026-11-24T06:09:26+08:00",
-      "published_hkt": "06:09",
+      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+      "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
+      "published": "2026-11-25T05:19:52+08:00",
+      "published_hkt": "05:19",
       "keywords": [
         "AI/LLM",
-        "Chip",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
-      "link": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
-      "summary": "If you’re still sporting an Apple Watch that launched five or so years ago, now is a good time to upgrade. Apple’s latest smartwatch, the 42mm Apple Watch Series 12 with Wi-Fi and GPS connectivity, has dropped to a new all-time low of $299 ($100 off) at Amazon and Walmart, beating its most sale pric",
-      "published": "2026-11-24T05:36:48+08:00",
-      "published_hkt": "05:36",
-      "keywords": [
-        "Apple",
         "Tesla",
         "Startup",
         "VR/AR"
@@ -221,53 +154,118 @@
       "cross_sources": 1
     },
     {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The Verge’s 2026 gift guide for dads",
+      "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated thi",
+      "published": "2026-11-25T07:59:29+08:00",
+      "published_hkt": "07:59",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 2.4,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Huawei found guilty of stealing trade secrets",
+      "link": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
+      "summary": "A jury has found Huawei guilty of stealing US trade secrets, as reported earlier by NBC News and Bloomberg. The verdict, handed down in a federal court in New York, concludes a years-long legal battle that accused the Chinese telecom giant of stealing source code and proprietary technology from seve",
+      "published": "2026-11-25T06:23:27+08:00",
+      "published_hkt": "06:23",
+      "keywords": [
+        "Tesla",
+        "VR/AR",
+        "Phone"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-      "published": "2026-11-24T06:02:05+08:00",
-      "published_hkt": "06:02",
+      "title": "Even the best AI agents struggle with everyday life",
+      "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+      "published": "2026-11-25T05:33:29+08:00",
+      "published_hkt": "05:33",
       "keywords": [
         "AI/LLM",
-        "Apple",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+      "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
+      "published": "2026-11-25T05:32:38+08:00",
+      "published_hkt": "05:32",
+      "keywords": [
+        "AI/LLM",
+        "Meta",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+      "published": "2026-11-25T02:30:42+08:00",
+      "published_hkt": "02:30",
+      "keywords": [
+        "AI/LLM",
         "Startup",
         "VR/AR"
       ],
-      "score": 2.6,
+      "score": 2.2,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Google alternative Kagi launches an email service",
-      "link": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
-      "summary": "Kagi, which already offers a paid alternative to Google Search and its own Orion browser as a rival to Chrome, is taking on another Google service: Gmail. Today, Kagi announced a public beta of Kagi Mail, a new email service that has \"no surveillance, no ads, open standards, and no lock-in.\" With Ka",
-      "published": "2026-11-24T08:02:52+08:00",
-      "published_hkt": "08:02",
+      "title": "Electric truck startup Harbinger gets financing boost from Palmer Luckey’s bank",
+      "link": "https://techcrunch.com/2026/11/24/electric-truck-startup-harbinger-gets-financing-boost-from-palmer-luckeys-bank/",
+      "summary": "Harbinger has tapped Palmer Luckey's Erebor Bank as a new source of capital as the electric truck startup looks to diversify how it funds its growth.",
+      "published": "2026-11-25T01:29:09+08:00",
+      "published_hkt": "01:29",
       "keywords": [
-        "AI/LLM",
-        "Google",
+        "Microsoft",
+        "Startup",
         "VR/AR"
       ],
       "score": 2.2,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "The hacker behind early GTA VI leaks has been sentenced — and released",
-      "link": "https://www.theverge.com/games/1040966/arion-kurtaj-gta-vi-leaks-sentenced-released",
-      "summary": "Arion Kurtaj, who pleaded guilty last week to hacking Grand Theft Auto VI developer Rockstar Games and other companies, including Uber and Revolut, was sentenced to seven years in prison but released on license, the BBC reports. After hacking Rockstar, Kurtaj leaked 90 videos of GTA VI in 2022, year",
-      "published": "2026-11-24T07:25:01+08:00",
-      "published_hkt": "07:25",
+      "title": "Uber and Nuro begin driverless testing of Lucid robotaxis ahead of 2027 launch",
+      "link": "https://techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
+      "summary": "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public streets in the San Francisco Bay Area.",
+      "published": "2026-11-25T00:40:46+08:00",
+      "published_hkt": "00:40",
       "keywords": [
         "Tesla",
-        "Security",
-        "VR/AR"
+        "VR/AR",
+        "Robot"
       ],
       "score": 2.2,
       "cross_sources": 1
@@ -276,82 +274,46 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Trump engineered a risky comeback for Jensen Huang",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-      "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out, Trump said that Hua",
-      "published": "2026-11-24T06:25:12+08:00",
-      "published_hkt": "06:25",
+      "title": "TikTok was down",
+      "link": "https://www.theverge.com/tech/1041618/tiktok-down-outage",
+      "summary": "Earlier on Tuesday, TikTok experienced some issues, with videos, search results, favorites, and other features not loading as they usually do, following a slew of other outages over the past couple of weeks. Videos sometimes wouldn't load in the For You feed on my iPhone, and search results occasion",
+      "published": "2026-11-25T04:27:27+08:00",
+      "published_hkt": "04:27",
       "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Apple renews Ted Lasso for season 5",
-      "link": "https://www.theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv",
-      "summary": "One of Apple's biggest shows is sticking around for at least one more season. The streamer announced today that Ted Lasso has been renewed for a fifth season on Apple TV, after what the company calls a \"record-breaking season four debut.\" There are currently no details about the new season nor when ",
-      "published": "2026-11-24T04:56:00+08:00",
-      "published_hkt": "04:56",
-      "keywords": [
-        "AI/LLM",
         "Apple",
         "VR/AR"
       ],
-      "score": 2.2,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-      "published": "2026-11-24T01:14:23+08:00",
-      "published_hkt": "01:14",
+      "title": "The clock is running out for America’s most contentious spying law",
+      "link": "https://www.theverge.com/policy/1041568/fisa-ndaa-blue-wave",
+      "summary": "Weeks before the end of the legislative session, some members of Congress are scrambling to reauthorize a controversial warrantless wiretapping authority, possibly by attaching it to a must-pass military spending bill. Sen. Mike Rounds (R-SD) told Politico that Section 702 of the Foreign Intelligenc",
+      "published": "2026-11-25T04:00:00+08:00",
+      "published_hkt": "04:00",
       "keywords": [
-        "AI/LLM",
         "Chip",
         "VR/AR"
       ],
-      "score": 2.2,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "CrowdStrike to acquire Zscaler for $44 billion",
-      "link": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/",
-      "summary": "The cybersecurity giant said that the deal to buy Zscaler, which provides zero-trust products to large enterprises, will better equip their customers to use AI agents.",
-      "published": "2026-11-24T00:20:11+08:00",
-      "published_hkt": "00:20",
+      "title": "Amazon is knocking almost $50 off six months of Apple TV",
+      "link": "https://www.theverge.com/gadgets/1040046/apple-tv-subscription-streaming-sale-deal-black-friday",
+      "summary": "Streaming deals aren’t as plentiful as they used to be, but they’re still around if you know where to look. One that caught our eye is an offer for Apple TV for those with an Amazon account in the US. Apple’s streaming service usually costs $14.99 per month, but following this page will let you [&#8",
+      "published": "2026-11-25T03:00:00+08:00",
+      "published_hkt": "03:00",
       "keywords": [
-        "AI/LLM",
-        "Security",
+        "Apple",
         "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "published": "2026-11-24T06:05:50+08:00",
-      "published_hkt": "06:05",
-      "keywords": [
-        "AI/LLM",
-        "Tesla"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -360,11 +322,43 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Meta throws out its net-zero goal — its competitors should be furious",
-      "link": "https://techcrunch.com/2026/11/23/meta-throws-out-its-net-zero-goal-its-competitors-should-be-furious/",
-      "summary": "Meta walked back its 2030 net-zero goal in its 2026 sustainability report, a decision that could send ripples throughout the tech industry.",
-      "published": "2026-11-24T01:13:45+08:00",
-      "published_hkt": "01:13",
+      "title": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
+      "link": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
+      "summary": "Iran is the chief suspect behind the dozens of cyberattacks targeting oil and chemical shipping vessels.",
+      "published": "2026-11-25T05:09:04+08:00",
+      "published_hkt": "05:09",
+      "keywords": [
+        "Security",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Threads comes to iPad and takes a page from X’s playbook with cashtags",
+      "link": "https://techcrunch.com/2026/11/24/threads-comes-to-ipad-and-takes-a-page-from-xs-playbook-with-cashtags/",
+      "summary": "The addition of live stock quotes and charts could help Threads attract the financial community that has historically relied on X.",
+      "published": "2026-11-25T01:44:34+08:00",
+      "published_hkt": "01:44",
+      "keywords": [
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
+      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
+      "published": "2026-11-25T01:00:00+08:00",
+      "published_hkt": "01:00",
       "keywords": [
         "AI/LLM",
         "Meta"
@@ -373,29 +367,60 @@
       "cross_sources": 1
     },
     {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
+      "link": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
+      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
+      "published": "2026-11-25T00:02:37+08:00",
+      "published_hkt": "00:02",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "published": "2026-11-24T07:14:10+08:00",
-      "published_hkt": "07:14",
+      "title": "Why the US Army is about to blow up nearly 10,000 pounds of unstable explosives in Iowa",
+      "link": "https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa",
+      "summary": "The US Army is moving ahead with plans to detonate the nation's stockpile of lead azide at an ammunition plant in Middletown, Iowa, at approximately 9:00AM CST on Wednesday. The Verge reached out to experts on what to expect, and will keep this post updated. What material is the Army planning to det",
+      "published": "2026-11-25T07:25:46+08:00",
+      "published_hkt": "07:25",
       "keywords": [
-        "Microsoft"
+        "VR/AR"
       ],
       "score": 1.4,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Figma employee sues, alleging company forced her to confront harassers",
-      "link": "https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/",
-      "summary": "Figma and its CEO are being sued by a current employee for alleged sexual harassment and discrimination.",
-      "published": "2026-11-24T07:07:49+08:00",
-      "published_hkt": "07:07",
+      "title": "GTA VI PC recompilation project shut down by Take-Two",
+      "link": "https://www.theverge.com/news/1041690/grand-theft-auto-6-pc-recompilation-project-leonida-takedown-take-two",
+      "summary": "Game modding communities are racing to get Grand Theft Auto VI running on PC, but one big effort has been taken down by Take-Two today. Leonida, a fan project by 15-year-old \"NotRexed,\" has vanished after a DMCA takedown notice from GTA VI publisher Take-Two. Leonida was designed to translate a leak",
+      "published": "2026-11-25T05:39:14+08:00",
+      "published_hkt": "05:39",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Now Firefox can select which sites use its VPN, and clear your browsing history with one click",
+      "link": "https://www.theverge.com/tech/1041474/firefox-161-vpn-rules-fire-button",
+      "summary": "Mozilla released Firefox 161 on Tuesday with a new setting you can use to choose which pages automatically open with the browser's VPN active. Using the \"Manage VPN rules\" option in Firefox's VPN panel, you can set it to \"always on\" or \"always off\" for specific sites, so you don't have to toggle it ",
+      "published": "2026-11-25T02:44:57+08:00",
+      "published_hkt": "02:44",
       "keywords": [
         "VR/AR"
       ],
@@ -406,19 +431,34 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Jensen Huang isn’t out of the woods yet",
-      "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-      "summary": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement.",
-      "published": "2026-11-24T00:57:40+08:00",
-      "published_hkt": "00:57",
+      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
+      "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
+      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
+      "published": "2026-11-25T06:27:52+08:00",
+      "published_hkt": "06:27",
       "keywords": [
         "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+      "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
+      "published": "2026-11-25T00:46:00+08:00",
+      "published_hkt": "00:46",
+      "keywords": [
+        "AI/LLM"
       ],
       "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 24,
+  "total_en": 27,
   "total_zh": 0
 }

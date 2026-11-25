@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年11月24日
+  AI 日報 ｜ 2026年11月25日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. ‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia
-  2. Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal
-  3. Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ
+  1. Trump reportedly says pardoning Jensen Huang is ‘an option’
+  2. The Verge’s 2026 holiday gift guide for moms
+  3. Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 「離譜」、「魯莽」、「哇」：以下是政界人士對黃仁勳重返輝達的看法
-　時間：03:31 HKT｜6 sources
-　連結：https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/
-　在黃仁勳被罷免不到兩週後重返輝達領導層，似乎讓兩黨的政治人物感到憤怒、激動和不知所措。
+#1 據報導，川普表示赦免黃仁勳「是一個選項」
+　時間：08:10 HKT｜3 sources
+　連結：https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/
+　《紐約郵報》報導，川普總統在獨家專訪中表示，特赦輝達共同創辦人「是一種選項」，但他認為自己不需要這麼做。
 
-#2 在醜聞發生後，黃仁勳重返輝達，伊隆·馬斯克 (Elon Musk) 等人感到欣喜。
-　時間：05:47 HKT｜6 sources
-　連結：https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/
-　「錯誤已經更正。」伊隆·馬斯克插話道。
+#2 The Verge 2026 年媽媽節禮物指南
+　時間：05:09 HKT｜2 sources
+　連結：https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026
+　鑑於媽媽為我們所做的一切，在節日期間回饋她們感覺很棒。但該從哪裡開始呢？您要如何具體表達對這位在您生活中如此重要且具影響力的人物所抱持的感受？可能性似乎多得令人不知所措，但別擔心，我們已經[&#
 
-#3 黃仁勳重返 Nvidia 公司總部，員工以英雄般的熱烈歡迎迎接他。
-　時間：04:38 HKT｜6 sources
-　連結：https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/
-　黃仁勳對員工說：「我第二次擔任執行長時，會做得更好。」
+#3 耶魯大學的孫恩菲爾德 (Sonnenfeld)：輝達 (Nvidia) 對美國工業實力是「有害的」，而不是領頭羊
+　時間：08:12 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/
+　耶魯大學的 Jeffrey Sonnenfeld 警告，市場週一歡呼的事件——即在白宮支持下，Jensen Huang 重返 Nvidia 擔任執行長兼董事會成員——可能會證明是一個巨大的錯誤，使董事們面臨來自日益增多的訴訟的「歷史性」個人責任，並引發一個問題：
 
-#4 Nvidia 執行長黃仁勳回來了。接下來會發生什麼事？
-　時間：06:10 HKT｜5 sources
-　連結：https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang
-　在身穿皮夾克的執行長、總裁兼 Nvidia 共同創辦人黃仁勳承認與 Megaspeed 高層 Alice Huang 有婚外情後，他的公司最初宣布展開調查。然而，《紐約時報》報導有證據顯示他還有另一段婚外情，這次的對象是 Nvidia 的一位高階主管。
+#4 英國警告，由人工智慧驅動的網路攻擊正揭露多年來的安全漏洞
+　時間：02:02 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/
+　英國網路安全機構表示，「建立堅實的基礎從未如此重要」，因為 AI 駭客工具仰賴的是利用簡單的安全漏洞。
 
-#5 黃仁勳在恢復 NVIDIA 執行長職務後，預定下週在參議院作證
-　時間：02:12 HKT｜5 sources
-　連結：https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/
-　在兩黨呼籲黃雪蓮就與涉嫌中國間諜的關係作證後，舉行了公開聽證會。
+#5 為什麼 Crusoe 的投資人押注太陽能與電池，為未來的 AI 資料中心提供電力？
+　時間：00:10 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/
+　下一代資料中心每年將需要數十吉瓦的電力。Crusoe 的一位投資者認為，太陽能與儲能是顯而易見的選擇。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
