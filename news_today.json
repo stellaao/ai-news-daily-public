@@ -1,386 +1,218 @@
 {
-  "date": "2026年11月26日",
-  "generated_at": "2026-11-26T09:00:18.782841+08:00",
+  "date": "2026年11月27日",
+  "generated_at": "2026-11-27T09:00:18.262333+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, t",
-      "published": "2026-11-26T01:44:51+08:00",
-      "published_hkt": "01:44",
+      "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
+      "summary": "If you’re looking for a new laptop or a gift for the student in your life, you can save $100 on the MacBook Neo at several retailers, in both storage sizes and all four colors. The 256GB model is currently discounted to $599.99 at Amazon and Costco, while the 512GB model with Touch ID is [&#8230;]",
+      "published": "2026-11-27T01:07:00+08:00",
+      "published_hkt": "01:07",
       "keywords": [
         "AI/LLM",
-        "Chip",
-        "Google",
-        "Tesla",
-        "VR/AR",
-        "Space",
-        "Cloud"
-      ],
-      "score": 4.800000000000001,
-      "cross_sources": 2,
-      "title_zh": "美國聯邦通訊委員會 (FCC) 核准 SpaceX 的計畫，將多達 100 萬顆資料中心衛星送入太空",
-      "summary_zh": "美國聯邦通訊委員會 (FCC) 在週三的公告中表示，已授權 SpaceX 部署多達 100 萬顆配備 AI 晶片的衛星，作為埃隆·馬斯克 (Elon Musk) 旗下公司「Starmind」計畫的一部分。包括 Google 和 Blue Origin 在內的多家公司也正在推動將 AI 資料中心部署到太空的構想。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "published": "2026-11-26T04:56:44+08:00",
-      "published_hkt": "04:56",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR",
-        "Space",
-        "Cloud",
-        "Phone"
-      ],
-      "score": 4.4,
-      "cross_sources": 2,
-      "title_zh": "美國聯邦通訊委員會 (FCC) 核准 SpaceX 將 AI 資料中心部署至太空的計畫",
-      "summary_zh": "聯邦通信委員會 (FCC) 駁回了反對者提出的一些主要疑慮，包括對科學研究的潛在威脅，因為該機構認定這些疑慮不屬於其監管權限範圍。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "1Password breach leaked customer names and emails, but not passwords",
-      "link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
-      "summary": "1Password says a hacker stole customer names and email addresses after gaining access to its backend systems. The breach didn't expose passwords or other information stored in customer vaults, but could put users at risk of phishing attempts, according to a post disclosing the incident. It's unclear",
-      "published": "2026-11-26T03:10:15+08:00",
-      "published_hkt": "03:10",
-      "keywords": [
-        "AI/LLM",
-        "Security",
-        "VR/AR"
-      ],
-      "score": 3.2,
-      "cross_sources": 2,
-      "title_zh": "1Password 資料外洩事件導致客戶姓名與電子郵件外洩，但密碼並未外洩",
-      "summary_zh": "1Password 表示，駭客在取得其後端系統的存取權限後，竊取了客戶的姓名和電子郵件地址。根據一則揭露此事件的文章，這次資料外洩並未導致客戶保管庫中儲存的密碼或其他資訊外洩，但可能會讓使用者面臨網路釣魚攻擊的風險。目前尚不清楚"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "link": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "published": "2026-11-26T02:49:52+08:00",
-      "published_hkt": "02:49",
-      "keywords": [
-        "AI/LLM",
-        "Security",
-        "VR/AR"
-      ],
-      "score": 3.2,
-      "cross_sources": 2,
-      "title_zh": "1Password 表示駭客入侵了其內部系統，但客戶的密碼是安全的。",
-      "summary_zh": "密碼管理員製造商表示，攻擊者取得了某位員工的公司帳戶存取權限，並竊取了一些客戶資訊。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
-      "link": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-      "summary": "A couple of Walmart's budget-friendly smart home cameras will be able to recognize people around your house now using Google's familiar face detection feature. A new Google Home update brings Familiar Faces support to the $35 Onn Outdoor Camera Plug-In and $77 Onn Floodlight Camera Hardwired. Howeve",
-      "published": "2026-11-26T08:04:34+08:00",
-      "published_hkt": "08:04",
-      "keywords": [
-        "AI/LLM",
-        "Google",
+        "Apple",
         "Tesla",
         "VR/AR"
       ],
       "score": 2.6,
       "cross_sources": 1,
-      "title_zh": "現在，Google 的「熟悉面孔」AI 功能也能在 Walmart 的 35 美元智慧家用攝影機上使用。",
-      "summary_zh": "現在，幾款經濟實惠的 Walmart 智慧家居攝影機將能夠使用 Google 的「熟悉面孔」偵測功能，辨識您家周圍的人。Google Home 的最新更新為售價 35 美元的 Onn 插電式戶外攝影機和售價 77 美元的 Onn 有線式投射燈攝影機帶來了「熟悉的面孔」功能支援。然而，"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an",
-      "published": "2026-11-26T05:51:26+08:00",
-      "published_hkt": "05:51",
-      "keywords": [
-        "AI/LLM",
-        "Google",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The Verge’s 2026 holiday gift guide for travelers",
-      "link": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
-      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously thro",
-      "published": "2026-11-26T05:48:00+08:00",
-      "published_hkt": "05:48",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "EPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa",
-      "link": "https://www.theverge.com/science/1042109/us-army-detonation-lead-azide-explosives-iowa-ammunition-plant",
-      "summary": "Saying it was necessary to prevent the possible spontaneous explosion of a stockpile of material used in igniters and blasting caps, the US Army conducted a controlled detonation of over 9,700 pounds of lead azide today at the Iowa Army Ammunition Plant (IAAAP) in Middletown, Iowa. Videos of the det",
-      "published": "2026-11-26T03:45:51+08:00",
-      "published_hkt": "03:45",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The loneliest peptide party in New York",
-      "link": "https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. On a rainy fall evening, an experimental art venue in Chelsea Market had a small lin",
-      "published": "2026-11-26T02:00:00+08:00",
-      "published_hkt": "02:00",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
+      "title_zh": "MacBook Neo 在黑色星期五享有罕見的 100 美元折扣",
+      "summary_zh": "如果您正在尋找新的筆電，或想為身邊的學生選購禮物，現在多家零售商的 MacBook Neo 正在進行促銷活動，無論是哪種儲存容量或四種顏色，都能享有 100 美元的折扣。256GB 機型目前在 Amazon 和 Costco 的折扣價為 $599.99，而配備 Touch ID 的 512GB 機型則為 […]"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "published": "2026-11-26T03:44:24+08:00",
-      "published_hkt": "03:44",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "published": "2026-11-26T02:11:46+08:00",
-      "published_hkt": "02:11",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Amazon loses its latest attempt to get out of handling more recall notices",
-      "link": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc",
-      "summary": "Amazon is on the hook to recall more than 400,000 hazardous products after losing its legal battle against the US Consumer Product Safety Commission (CPSC). The US District Court for the District of Maryland ruled in favor of the CPSC, which argued that Amazon is a distributor of goods, not a logist",
-      "published": "2026-11-26T07:56:44+08:00",
-      "published_hkt": "07:56",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "WhatsApp’s new scheduled messages let you choose the right time to send",
-      "link": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages",
-      "summary": "WhatsApp's 3 billion users are getting an option that Meta says is one of the most requested features, with the ability to schedule messages in advance for both private conversations and group chats. Most messaging platforms have had this for a very long time, but now it's on WhatsApp too. If you th",
-      "published": "2026-11-26T04:31:48+08:00",
-      "published_hkt": "04:31",
-      "keywords": [
-        "Meta",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The Fairphone 6 Plus is modular, repairable, and $100 off right now",
-      "link": "https://www.theverge.com/gadgets/1041460/fairphone-6-plus-repairable-phone-black-friday-2026-deal-sale",
-      "summary": "Unlike most smartphones, the Fairphone 6 Plus is designed for home repair, with easily replaceable parts that could help extend its lifespan well into the future. That makes its midrange price point easier to justify, especially now that it&#8217;s dropped to a new low of $552.49 (about $98 off) at ",
-      "published": "2026-11-26T02:00:00+08:00",
-      "published_hkt": "02:00",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "published": "2026-11-26T03:54:32+08:00",
-      "published_hkt": "03:54",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-      "link": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-      "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
-      "published": "2026-11-26T01:36:51+08:00",
-      "published_hkt": "01:36",
-      "keywords": [
-        "Security",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "published": "2026-11-26T01:35:58+08:00",
-      "published_hkt": "01:35",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "X’s latest update for creators focuses on vertical video",
-      "link": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "published": "2026-11-26T01:28:29+08:00",
-      "published_hkt": "01:28",
-      "keywords": [
-        "Meta",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "published": "2026-11-26T06:44:32+08:00",
-      "published_hkt": "06:44",
-      "keywords": [
-        "Chip"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "published": "2026-11-26T04:03:27+08:00",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "published": "2026-11-27T04:03:54+08:00",
       "published_hkt": "04:03",
       "keywords": [
-        "AI/LLM"
+        "AI/LLM",
+        "Chip",
+        "VR/AR",
+        "Cloud"
       ],
-      "score": 1.4,
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "Nvidia 暫停向東南亞出貨晶片",
+      "summary_zh": "由於美國加緊力度，阻止人工智慧 (AI) 晶片進入中國，Nvidia 已通知製造商合作夥伴暫停向馬來西亞、新加坡、泰國和印尼出貨伺服器。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Android app developers will soon have to share their address publicly",
+      "link": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
+      "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under the Digital Services Act, but Google says c",
+      "published": "2026-11-27T01:06:24+08:00",
+      "published_hkt": "01:06",
+      "keywords": [
+        "Google",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "Android 應用程式開發人員很快就必須公開分享他們的地址",
+      "summary_zh": "在 Google 宣布從明年起，許多獨立的 Android 應用程式開發人員將被要求公開分享電話號碼和地址後，這些開發人員開始擔心自己的隱私權。這項政策變更旨在符合《數位服務法》下的歐盟法規，但 Google 表示……"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
+      "link": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+      "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights an",
+      "published": "2026-11-27T00:38:00+08:00",
+      "published_hkt": "00:38",
+      "keywords": [
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "聯邦法官阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的執照",
+      "summary_zh": "美國地方法院法官 Loren AliKhan 透過初步禁制令，阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的廣播執照，並駁回了 FCC 試圖駁回 ABC 依據《憲法第一修正案》提出的訴訟。ABC 指控聯邦通訊委員會 (FCC) 侵犯其言論自由權。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Is Alice Huang a spy or not?",
+      "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+      "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
+      "published": "2026-11-27T04:00:00+08:00",
+      "published_hkt": "04:00",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "愛麗絲·黃是間諜嗎？",
+      "summary_zh": "Nvidia 醜聞的核心主張仍未得到證實，即 Nvidia 執行長黃仁勳曾與之有婚外情的 Megaspeed 前高層主管黃仁慧 (Alice Huang) 是一名中國間諜。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Netflix’s coziest show has made a very quiet return",
+      "link": "https://www.theverge.com/entertainment/1043489/midnight-diner-season3",
+      "summary": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming, and even games. It makes it easy for some ",
+      "published": "2026-11-27T05:00:00+08:00",
+      "published_hkt": "05:00",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
+      "link": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
+      "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks ",
+      "published": "2026-11-27T03:00:00+08:00",
+      "published_hkt": "03:00",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The best Black Friday deals we’ve already found",
+      "link": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
+      "summary": "The countdown to Black Friday is on, and many discounts have already arrived. Although the shopping holiday isn&#8217;t officially until tomorrow, November 27th, retailers are already dropping early deals on some of our favorite tech. Of course, with prices rising across the board, a good discount d",
+      "published": "2026-11-27T00:55:00+08:00",
+      "published_hkt": "00:55",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+      "summary": "Black Friday isn’t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu [&#8230;]",
+      "published": "2026-11-27T00:00:00+08:00",
+      "published_hkt": "00:00",
+      "keywords": [
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 1.8,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "published": "2026-11-26T03:54:57+08:00",
-      "published_hkt": "03:54",
+      "title": "X finally gets parental controls after 20 years",
+      "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+      "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
+      "published": "2026-11-27T03:31:50+08:00",
+      "published_hkt": "03:31",
       "keywords": [
-        "Chip"
+        "Tesla",
+        "VR/AR"
       ],
-      "score": 1.4,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "WhatsApp now lets you schedule messages in group and individual chats",
-      "link": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-      "summary": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "published": "2026-11-26T00:57:51+08:00",
-      "published_hkt": "00:57",
+      "title": "A month with the iPhone Duo has changed how I use my phone",
+      "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+      "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
+      "published": "2026-11-27T01:00:00+08:00",
+      "published_hkt": "01:00",
       "keywords": [
-        "Meta"
+        "AI/LLM",
+        "Apple"
       ],
-      "score": 1.4,
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "published": "2026-11-27T00:00:00+08:00",
+      "published_hkt": "00:00",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 22,
+  "total_en": 12,
   "total_zh": 0
 }

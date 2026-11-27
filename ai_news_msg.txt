@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年11月26日
+  AI 日報 ｜ 2026年11月27日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space
-  2. FCC approves SpaceX plan to put AI data centers in space
-  3. 1Password breach leaked customer names and emails, but not passwords
+  1. The MacBook Neo is receiving a rare $100 discount for Black Friday
+  2. Nvidia hits pause on chip shipments to Southeast Asia
+  3. Android app developers will soon have to share their address publicly
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 美國聯邦通訊委員會 (FCC) 核准 SpaceX 的計畫，將多達 100 萬顆資料中心衛星送入太空
-　時間：01:44 HKT｜2 sources
-　連結：https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers
-　美國聯邦通訊委員會 (FCC) 在週三的公告中表示，已授權 SpaceX 部署多達 100 萬顆配備 AI 晶片的衛星，作為埃隆·馬斯克 (Elon Musk) 旗下公司「Starmind」計畫的一部分。包括 Google 和 Blue Origin 在內的多家公司也正在推動將 AI 資料中心部署到太空的構想。
+#1 MacBook Neo 在黑色星期五享有罕見的 100 美元折扣
+　時間：01:07 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale
+　如果您正在尋找新的筆電，或想為身邊的學生選購禮物，現在多家零售商的 MacBook Neo 正在進行促銷活動，無論是哪種儲存容量或四種顏色，都能享有 100 美元的折扣。256GB 機型目前在 Amazon 和 Costco 的折扣價為 $599.99，而配備 Touch ID 的 512GB 機型則為 […]
 
-#2 美國聯邦通訊委員會 (FCC) 核准 SpaceX 將 AI 資料中心部署至太空的計畫
-　時間：04:56 HKT｜2 sources
-　連結：https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/
-　聯邦通信委員會 (FCC) 駁回了反對者提出的一些主要疑慮，包括對科學研究的潛在威脅，因為該機構認定這些疑慮不屬於其監管權限範圍。
+#2 Nvidia 暫停向東南亞出貨晶片
+　時間：04:03 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+　由於美國加緊力度，阻止人工智慧 (AI) 晶片進入中國，Nvidia 已通知製造商合作夥伴暫停向馬來西亞、新加坡、泰國和印尼出貨伺服器。
 
-#3 1Password 資料外洩事件導致客戶姓名與電子郵件外洩，但密碼並未外洩
-　時間：03:10 HKT｜2 sources
-　連結：https://www.theverge.com/tech/1042409/1password-data-breach-leak
-　1Password 表示，駭客在取得其後端系統的存取權限後，竊取了客戶的姓名和電子郵件地址。根據一則揭露此事件的文章，這次資料外洩並未導致客戶保管庫中儲存的密碼或其他資訊外洩，但可能會讓使用者面臨網路釣魚攻擊的風險。目前尚不清楚
+#3 Android 應用程式開發人員很快就必須公開分享他們的地址
+　時間：01:06 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu
+　在 Google 宣布從明年起，許多獨立的 Android 應用程式開發人員將被要求公開分享電話號碼和地址後，這些開發人員開始擔心自己的隱私權。這項政策變更旨在符合《數位服務法》下的歐盟法規，但 Google 表示……
 
-#4 1Password 表示駭客入侵了其內部系統，但客戶的密碼是安全的。
-　時間：02:49 HKT｜2 sources
-　連結：https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/
-　密碼管理員製造商表示，攻擊者取得了某位員工的公司帳戶存取權限，並竊取了一些客戶資訊。
+#4 聯邦法官阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的執照
+　時間：00:38 HKT｜1 sources
+　連結：https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block
+　美國地方法院法官 Loren AliKhan 透過初步禁制令，阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的廣播執照，並駁回了 FCC 試圖駁回 ABC 依據《憲法第一修正案》提出的訴訟。ABC 指控聯邦通訊委員會 (FCC) 侵犯其言論自由權。
 
-#5 現在，Google 的「熟悉面孔」AI 功能也能在 Walmart 的 35 美元智慧家用攝影機上使用。
-　時間：08:04 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras
-　現在，幾款經濟實惠的 Walmart 智慧家居攝影機將能夠使用 Google 的「熟悉面孔」偵測功能，辨識您家周圍的人。Google Home 的最新更新為售價 35 美元的 Onn 插電式戶外攝影機和售價 77 美元的 Onn 有線式投射燈攝影機帶來了「熟悉的面孔」功能支援。然而，
+#5 愛麗絲·黃是間諜嗎？
+　時間：04:00 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/
+　Nvidia 醜聞的核心主張仍未得到證實，即 Nvidia 執行長黃仁勳曾與之有婚外情的 Megaspeed 前高層主管黃仁慧 (Alice Huang) 是一名中國間諜。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
