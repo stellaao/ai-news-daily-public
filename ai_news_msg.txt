@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年11月27日
+  AI 日報 ｜ 2026年11月28日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. The MacBook Neo is receiving a rare $100 discount for Black Friday
-  2. Nvidia hits pause on chip shipments to Southeast Asia
-  3. Android app developers will soon have to share their address publicly
+  1. The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear
+  2. The absolute best Black Friday deals we’ve found (so far)
+  3. The 25 best gaming deals we’ve found so far for Black Friday
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 MacBook Neo 在黑色星期五享有罕見的 100 美元折扣
-　時間：01:07 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale
-　如果您正在尋找新的筆電，或想為身邊的學生選購禮物，現在多家零售商的 MacBook Neo 正在進行促銷活動，無論是哪種儲存容量或四種顏色，都能享有 100 美元的折扣。256GB 機型目前在 Amazon 和 Costco 的折扣價為 $599.99，而配備 Touch ID 的 512GB 機型則為 […]
+#1 您仍可獲得的 AirPods、Mac 及其他 Apple 產品的最佳黑色星期五優惠
+　時間：07:53 HKT｜3 sources
+　連結：https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026
+　黑色星期五即將進入夜晚，這意味著一年中購買新 AirPods 或最新款 Apple Watch 的最佳省錢時機之一即將結束。畢竟，節日優惠有助於抵銷今年稍早的不幸漲價，當時 Apple 提高了 [……]
 
-#2 Nvidia 暫停向東南亞出貨晶片
-　時間：04:03 HKT｜1 sources
-　連結：https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
-　由於美國加緊力度，阻止人工智慧 (AI) 晶片進入中國，Nvidia 已通知製造商合作夥伴暫停向馬來西亞、新加坡、泰國和印尼出貨伺服器。
+#2 我們找到的超值黑色星期五優惠（截至目前為止）
+　時間：08:44 HKT｜3 sources
+　連結：https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas
+　今年的黑色星期五優惠在過去幾週內陸續推出，但現在已正式全面開放。現在，您可以以我們在實體店面與線上看到的最低價格購買電玩遊戲、無線耳機、電視、電子閱讀器、掃地機器人等眾多商品。我們無法
 
-#3 Android 應用程式開發人員很快就必須公開分享他們的地址
-　時間：01:06 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu
-　在 Google 宣布從明年起，許多獨立的 Android 應用程式開發人員將被要求公開分享電話號碼和地址後，這些開發人員開始擔心自己的隱私權。這項政策變更旨在符合《數位服務法》下的歐盟法規，但 Google 表示……
+#3 我們迄今為止找到的 25 款黑色星期五最佳遊戲優惠
+　時間：05:50 HKT｜3 sources
+　連結：https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale
+　雖然在黑色星期五期間，遊戲主機與主要電腦零組件的優惠屈指可數（或者根本不夠好，不值得報導），但有許多電玩遊戲、配件與顯示器的超值優惠可以彌補這一點。我們認為，列出所有我們認為值得的優惠會很有幫助。
 
-#4 聯邦法官阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的執照
-　時間：00:38 HKT｜1 sources
-　連結：https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block
-　美國地方法院法官 Loren AliKhan 透過初步禁制令，阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的廣播執照，並駁回了 FCC 試圖駁回 ABC 依據《憲法第一修正案》提出的訴訟。ABC 指控聯邦通訊委員會 (FCC) 侵犯其言論自由權。
+#4 索尼 1000XM4C 耳機在黑色星期五特價只要 $198
+　時間：08:30 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale
+　索尼並未一味追求耳機設計的創新，而是回歸其備受歡迎的 WH-1000XM4 設計，並進行了一些改進，使其更臻完美。2026 年版本名為 WH-1000XM4C，音質幾乎與售價較高的 XM6 型號（目前售價為 $348）不相上下，但在黑色星期五期間降價至 $198。
 
-#5 愛麗絲·黃是間諜嗎？
-　時間：04:00 HKT｜1 sources
-　連結：https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/
-　Nvidia 醜聞的核心主張仍未得到證實，即 Nvidia 執行長黃仁勳曾與之有婚外情的 Megaspeed 前高層主管黃仁慧 (Alice Huang) 是一名中國間諜。
+#5 《尤卡萊莉》的免費升級將不會在 Xbox 上推出
+　時間：07:30 HKT｜1 sources
+　連結：https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox
+　Playtronic Games 即將於 12 月 15 日在 PlayStation 5、Switch 2 和 PC 上推出《尤卡萊莉與不可能的巢穴：終極版》免費更新。對 Xbox 用戶來說，這無疑是個壞消息，因為開發商表示「在可預見的未來，無法承諾推出任何其他平台的版本」。在
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位

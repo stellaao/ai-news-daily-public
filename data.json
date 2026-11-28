@@ -1,218 +1,182 @@
 {
-  "date": "2026年11月27日",
-  "generated_at": "2026-11-27T09:00:18.262333+08:00",
+  "date": "2026年11月28日",
+  "generated_at": "2026-11-28T09:00:18.129965+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-      "summary": "If you’re looking for a new laptop or a gift for the student in your life, you can save $100 on the MacBook Neo at several retailers, in both storage sizes and all four colors. The 256GB model is currently discounted to $599.99 at Amazon and Costco, while the 512GB model with Touch ID is [&#8230;]",
-      "published": "2026-11-27T01:07:00+08:00",
-      "published_hkt": "01:07",
+      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
+      "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+      "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised [&#8230;",
+      "published": "2026-11-28T07:53:19+08:00",
+      "published_hkt": "07:53",
       "keywords": [
         "AI/LLM",
         "Apple",
         "Tesla",
+        "Startup",
         "VR/AR"
       ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "MacBook Neo 在黑色星期五享有罕見的 100 美元折扣",
-      "summary_zh": "如果您正在尋找新的筆電，或想為身邊的學生選購禮物，現在多家零售商的 MacBook Neo 正在進行促銷活動，無論是哪種儲存容量或四種顏色，都能享有 100 美元的折扣。256GB 機型目前在 Amazon 和 Costco 的折扣價為 $599.99，而配備 Touch ID 的 512GB 機型則為 […]"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "published": "2026-11-27T04:03:54+08:00",
-      "published_hkt": "04:03",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR",
-        "Cloud"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Nvidia 暫停向東南亞出貨晶片",
-      "summary_zh": "由於美國加緊力度，阻止人工智慧 (AI) 晶片進入中國，Nvidia 已通知製造商合作夥伴暫停向馬來西亞、新加坡、泰國和印尼出貨伺服器。"
+      "score": 5.0,
+      "cross_sources": 3,
+      "title_zh": "您仍可獲得的 AirPods、Mac 及其他 Apple 產品的最佳黑色星期五優惠",
+      "summary_zh": "黑色星期五即將進入夜晚，這意味著一年中購買新 AirPods 或最新款 Apple Watch 的最佳省錢時機之一即將結束。畢竟，節日優惠有助於抵銷今年稍早的不幸漲價，當時 Apple 提高了 [……]"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Android app developers will soon have to share their address publicly",
-      "link": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-      "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under the Digital Services Act, but Google says c",
-      "published": "2026-11-27T01:06:24+08:00",
-      "published_hkt": "01:06",
-      "keywords": [
-        "Google",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "Android 應用程式開發人員很快就必須公開分享他們的地址",
-      "summary_zh": "在 Google 宣布從明年起，許多獨立的 Android 應用程式開發人員將被要求公開分享電話號碼和地址後，這些開發人員開始擔心自己的隱私權。這項政策變更旨在符合《數位服務法》下的歐盟法規，但 Google 表示……"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-      "link": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-      "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights an",
-      "published": "2026-11-27T00:38:00+08:00",
-      "published_hkt": "00:38",
+      "title": "The absolute best Black Friday deals we’ve found (so far)",
+      "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "This year's Black Friday deals have launched in waves over the past several weeks, but now the floodgates have officially opened. You can now take advantage of the lowest prices we've seen in-store and online for video games, wireless earbuds, TVs, e-readers, robot vacuums, and so much more. We can'",
+      "published": "2026-11-28T08:44:11+08:00",
+      "published_hkt": "08:44",
       "keywords": [
         "Tesla",
         "VR/AR",
-        "Cloud"
+        "Robot"
       ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "聯邦法官阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的執照",
-      "summary_zh": "美國地方法院法官 Loren AliKhan 透過初步禁制令，阻止聯邦通訊委員會 (FCC) 提前審查 ABC 的廣播執照，並駁回了 FCC 試圖駁回 ABC 依據《憲法第一修正案》提出的訴訟。ABC 指控聯邦通訊委員會 (FCC) 侵犯其言論自由權。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Is Alice Huang a spy or not?",
-      "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "published": "2026-11-27T04:00:00+08:00",
-      "published_hkt": "04:00",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "愛麗絲·黃是間諜嗎？",
-      "summary_zh": "Nvidia 醜聞的核心主張仍未得到證實，即 Nvidia 執行長黃仁勳曾與之有婚外情的 Megaspeed 前高層主管黃仁慧 (Alice Huang) 是一名中國間諜。"
+      "score": 4.2,
+      "cross_sources": 3,
+      "title_zh": "我們找到的超值黑色星期五優惠（截至目前為止）",
+      "summary_zh": "今年的黑色星期五優惠在過去幾週內陸續推出，但現在已正式全面開放。現在，您可以以我們在實體店面與線上看到的最低價格購買電玩遊戲、無線耳機、電視、電子閱讀器、掃地機器人等眾多商品。我們無法"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Netflix’s coziest show has made a very quiet return",
-      "link": "https://www.theverge.com/entertainment/1043489/midnight-diner-season3",
-      "summary": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming, and even games. It makes it easy for some ",
-      "published": "2026-11-27T05:00:00+08:00",
-      "published_hkt": "05:00",
+      "title": "The 25 best gaming deals we’ve found so far for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+      "summary": "While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and monitors to make up for it. We thought it’d be useful to display all of the deals we think ar",
+      "published": "2026-11-28T05:50:00+08:00",
+      "published_hkt": "05:50",
       "keywords": [
+        "VR/AR"
+      ],
+      "score": 3.4,
+      "cross_sources": 3,
+      "title_zh": "我們迄今為止找到的 25 款黑色星期五最佳遊戲優惠",
+      "summary_zh": "雖然在黑色星期五期間，遊戲主機與主要電腦零組件的優惠屈指可數（或者根本不夠好，不值得報導），但有許多電玩遊戲、配件與顯示器的超值優惠可以彌補這一點。我們認為，列出所有我們認為值得的優惠會很有幫助。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
+      "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
+      "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black",
+      "published": "2026-11-28T08:30:00+08:00",
+      "published_hkt": "08:30",
+      "keywords": [
+        "AI/LLM",
         "Tesla",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "索尼 1000XM4C 耳機在黑色星期五特價只要 $198",
+      "summary_zh": "索尼並未一味追求耳機設計的創新，而是回歸其備受歡迎的 WH-1000XM4 設計，並進行了一些改進，使其更臻完美。2026 年版本名為 WH-1000XM4C，音質幾乎與售價較高的 XM6 型號（目前售價為 $348）不相上下，但在黑色星期五期間降價至 $198。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-      "link": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
-      "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks ",
-      "published": "2026-11-27T03:00:00+08:00",
-      "published_hkt": "03:00",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The best Black Friday deals we’ve already found",
-      "link": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026",
-      "summary": "The countdown to Black Friday is on, and many discounts have already arrived. Although the shopping holiday isn&#8217;t officially until tomorrow, November 27th, retailers are already dropping early deals on some of our favorite tech. Of course, with prices rising across the board, a good discount d",
-      "published": "2026-11-27T00:55:00+08:00",
-      "published_hkt": "00:55",
+      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
+      "link": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
+      "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a ",
+      "published": "2026-11-28T07:30:32+08:00",
+      "published_hkt": "07:30",
       "keywords": [
         "AI/LLM",
-        "VR/AR"
+        "Tesla",
+        "Crypto"
       ],
-      "score": 1.8,
-      "cross_sources": 1
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "《尤卡萊莉》的免費升級將不會在 Xbox 上推出",
+      "summary_zh": "Playtronic Games 即將於 12 月 15 日在 PlayStation 5、Switch 2 和 PC 上推出《尤卡萊莉與不可能的巢穴：終極版》免費更新。對 Xbox 用戶來說，這無疑是個壞消息，因為開發商表示「在可預見的未來，無法承諾推出任何其他平台的版本」。在"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "summary": "Black Friday isn’t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu [&#8230;]",
-      "published": "2026-11-27T00:00:00+08:00",
-      "published_hkt": "00:00",
+      "title": "The new iPad Mini is getting its first major discount for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
+      "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for Black Friday. Right now, Amazon and Walmart are both selling the 2026 iPad Mini with Wi-Fi",
+      "published": "2026-11-28T06:30:00+08:00",
+      "published_hkt": "06:30",
       "keywords": [
         "Apple",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "X finally gets parental controls after 20 years",
-      "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-      "published": "2026-11-27T03:31:50+08:00",
-      "published_hkt": "03:31",
-      "keywords": [
         "Tesla",
         "VR/AR"
       ],
-      "score": 1.8,
+      "score": 2.2,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "published": "2026-11-27T01:00:00+08:00",
-      "published_hkt": "01:00",
+      "title": "Roborock, Dreame, and Eufy are cutting robovac prices in half for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
+      "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a [&#8230;]",
+      "published": "2026-11-28T07:32:17+08:00",
+      "published_hkt": "07:32",
       "keywords": [
-        "AI/LLM",
-        "Apple"
+        "VR/AR",
+        "Robot"
       ],
       "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "published": "2026-11-27T00:00:00+08:00",
-      "published_hkt": "00:00",
+      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
+      "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
+      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on ele",
+      "published": "2026-11-28T08:02:49+08:00",
+      "published_hkt": "08:02",
       "keywords": [
-        "AI/LLM",
         "VR/AR"
       ],
-      "score": 1.8,
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
+      "link": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
+      "summary": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding which movie to watch feels less annoying; sifting through a movie collection on your shelf or in a stora",
+      "published": "2026-11-28T07:30:00+08:00",
+      "published_hkt": "07:30",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Allstate has been suffering an outage since Monday",
+      "link": "https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday",
+      "summary": "On Monday, November 23rd, Allstate began dealing with an outage that has impacted its website, mobile apps, and roadside assistance service. It's just the latest company, including Microsoft and JPMorgan Chase, to suffer an outage in the last few weeks. As of Friday afternoon, access to accounts thr",
+      "published": "2026-11-28T05:52:42+08:00",
+      "published_hkt": "05:52",
+      "keywords": [
+        "Microsoft"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 12,
+  "total_en": 10,
   "total_zh": 0
 }
