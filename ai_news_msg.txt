@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年11月28日
+  AI 日報 ｜ 2026年11月29日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear
-  2. The absolute best Black Friday deals we’ve found (so far)
-  3. The 25 best gaming deals we’ve found so far for Black Friday
+  1. Almost every great Black Friday deal is still available
+  2. Iran reportedly used Starlink in military operations against U.S.
+  3. Birdbuddy’s latest smart feeders are still at their low Black Friday prices
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 您仍可獲得的 AirPods、Mac 及其他 Apple 產品的最佳黑色星期五優惠
-　時間：07:53 HKT｜3 sources
-　連結：https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026
-　黑色星期五即將進入夜晚，這意味著一年中購買新 AirPods 或最新款 Apple Watch 的最佳省錢時機之一即將結束。畢竟，節日優惠有助於抵銷今年稍早的不幸漲價，當時 Apple 提高了 [……]
+#1 幾乎所有超值黑色星期五優惠仍可使用
+　時間：08:29 HKT｜2 sources
+　連結：https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
+　黑色星期五已經過去了，但這並不代表您錯過了優惠。一點也不。幾乎所有昨天的優惠都還在，但有些零售商計劃在星期日清晨結束優惠。確實，您看中的已過期優惠很可能會在網路星期一再次推出。
 
-#2 我們找到的超值黑色星期五優惠（截至目前為止）
-　時間：08:44 HKT｜3 sources
-　連結：https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas
-　今年的黑色星期五優惠在過去幾週內陸續推出，但現在已正式全面開放。現在，您可以以我們在實體店面與線上看到的最低價格購買電玩遊戲、無線耳機、電視、電子閱讀器、掃地機器人等眾多商品。我們無法
+#2 據報導，伊朗在對美國的軍事行動中使用了 Starlink。
+　時間：06:28 HKT｜1 sources
+　連結：https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+　聽起來 SpaceX 執行長伊隆·馬斯克 (Elon Musk) 知道這件事時很不高興。
 
-#3 我們迄今為止找到的 25 款黑色星期五最佳遊戲優惠
-　時間：05:50 HKT｜3 sources
-　連結：https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale
-　雖然在黑色星期五期間，遊戲主機與主要電腦零組件的優惠屈指可數（或者根本不夠好，不值得報導），但有許多電玩遊戲、配件與顯示器的超值優惠可以彌補這一點。我們認為，列出所有我們認為值得的優惠會很有幫助。
+#3 Birdbuddy 的最新款智慧餵食器仍以黑色星期五的優惠價格販售
+　時間：03:15 HKT｜2 sources
+　連結：https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale
+　如果您一直在想知道哪些有翅膀的訪客經常光顧您的後院，現在不用再猜測了，因為 Birdbuddy 的全系列智慧型餵食器在黑色星期五都有折扣，包括最近推出的 Nook 和 Home 款式。您有幾個選項可供選擇，但我們最喜歡的是 Birdbuddy。
 
-#4 索尼 1000XM4C 耳機在黑色星期五特價只要 $198
-　時間：08:30 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale
-　索尼並未一味追求耳機設計的創新，而是回歸其備受歡迎的 WH-1000XM4 設計，並進行了一些改進，使其更臻完美。2026 年版本名為 WH-1000XM4C，音質幾乎與售價較高的 XM6 型號（目前售價為 $348）不相上下，但在黑色星期五期間降價至 $198。
+#4 三星正在測試一項功能，該功能可以改變您已拍攝相片的角度。
+　時間：02:54 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+　Android Authority 在 One UI 9.5 的測試版中發現一段程式碼，其中提到一項名為「Recompose」的功能，該功能可能讓您在拍攝相片後變更相片的角度。該程式碼是三星相片編輯器應用程式的一部分，並以現有的「移動」工具為基礎。使用者將能夠在「移動」[&#823
 
-#5 《尤卡萊莉》的免費升級將不會在 Xbox 上推出
-　時間：07:30 HKT｜1 sources
-　連結：https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox
-　Playtronic Games 即將於 12 月 15 日在 PlayStation 5、Switch 2 和 PC 上推出《尤卡萊莉與不可能的巢穴：終極版》免費更新。對 Xbox 用戶來說，這無疑是個壞消息，因為開發商表示「在可預見的未來，無法承諾推出任何其他平台的版本」。在
+#5 現在購買 Nimble 可拆式 10,000mAh 行動電源，即可省下 $20
+　時間：02:15 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale
+　由於黑色星期五促銷活動仍在進行中，Nimble 的 10,000mAh SharePower 行動電源可在 Nimble 和 Amazon（適用於 Prime 會員）以 $59.96（折 $20）的價格購買，這是我們見過這款智慧型充電裝置的最低價格。此折扣也適用於所有四種顏色，不過藍色款
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
