@@ -1,35 +1,125 @@
 {
-  "date": "2026年11月29日",
-  "generated_at": "2026-11-29T09:00:17.623471+08:00",
+  "date": "2026年11月30日",
+  "generated_at": "2026-11-30T09:00:17.511282+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Almost every great Black Friday deal is still available",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Mond",
-      "published": "2026-11-29T08:29:18+08:00",
-      "published_hkt": "08:29",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of gre",
+      "published": "2026-11-30T03:48:46+08:00",
+      "published_hkt": "03:48",
       "keywords": [
-        "AI/LLM",
         "Tesla",
         "VR/AR"
       ],
-      "score": 3.2,
-      "cross_sources": 2,
-      "title_zh": "幾乎所有超值黑色星期五優惠仍可使用",
-      "summary_zh": "黑色星期五已經過去了，但這並不代表您錯過了優惠。一點也不。幾乎所有昨天的優惠都還在，但有些零售商計劃在星期日清晨結束優惠。確實，您看中的已過期優惠很可能會在網路星期一再次推出。"
+      "score": 5.8,
+      "cross_sources": 5,
+      "title_zh": "以下是我們最喜愛的幾項網路星期一優惠，價格不到 100 美元",
+      "summary_zh": "在一年中的這個時候，由於假期旅遊、禮物以及幾乎所有東西的價格上漲，開銷可能會迅速增加。幸運的是，您不必花費太多積蓄，就能享受到我們所見過的一些超值網路星期一優惠。以下，我們整理了一系列超棒的優惠。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Frid",
+      "published": "2026-11-30T01:53:06+08:00",
+      "published_hkt": "01:53",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 5.8,
+      "cross_sources": 5,
+      "title_zh": "這些網路星期一優惠有助於減輕購買筆電的負擔",
+      "summary_zh": "由於記憶體大災難 (RAMageddon) 的影響，筆電價格整年都是熱門話題。我們看到現有型號的價格上漲，新推出的型號價格也比上一代更高，有時候規格還更低。整體而言，2026 年並不是購買電腦的好時機。所幸，即使是黑色星期五，"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There ",
+      "published": "2026-11-30T01:17:00+08:00",
+      "published_hkt": "01:17",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 5.6,
+      "cross_sources": 4,
+      "title_zh": "這些網路星期一早鳥電競筆電優惠，以最少的錢提供最強的顯示卡",
+      "summary_zh": "現在購買新的遊戲筆電相當棘手。自 2025 年以來，Nvidia 就沒有推出過新的 GPU，因此 2026 年的機型幾乎都是 CPU 晶片升級版，但由於記憶體大災難 (RAMageddon)，價格也更高。更雪上加霜的是，我們甚至不知道還要等多久才能玩到《俠盜獵車手 6》。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The best Cyber Monday deals you can already shop",
+      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are ",
+      "published": "2026-11-30T06:21:43+08:00",
+      "published_hkt": "06:21",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 4.4,
+      "cross_sources": 4,
+      "title_zh": "你現在就能下手的超值網路星期一優惠",
+      "summary_zh": "網路星期一即將到來，這是您在節日前最後一次以超值優惠價購買我們最喜愛的商品與裝備的機會。自從黑色星期五正式開始以來，我們一直在密切關注優惠動態，好消息是，從那時起，情況並沒有太大變化。許多超值優惠是"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
+      "published": "2026-11-30T01:46:36+08:00",
+      "published_hkt": "01:46",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.8,
+      "cross_sources": 3,
+      "title_zh": "我們最喜愛的幾款 Sony、LG 和 TCL 電視在網路星期一享有超過 50% 的折扣",
+      "summary_zh": "我們大多數人花很多時間看電視，無論是觀賞電影、電視劇、新聞，還是玩遊戲。這是身為科技愛好者的一部分。雖然電視是筆大開銷，但可以用上好幾年。但最終，我們還是會需要一台新的電視。那個時候到了嗎？[…]"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "published": "2026-11-30T08:00:00+08:00",
+      "published_hkt": "08:00",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "VR/AR",
+        "Space"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "published": "2026-11-29T06:28:01+08:00",
-      "published_hkt": "06:28",
+      "published": "2026-11-30T03:46:59+08:00",
+      "published_hkt": "03:46",
       "keywords": [
         "AI/LLM",
         "Tesla",
@@ -37,78 +127,55 @@
         "Space"
       ],
       "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "據報導，伊朗在對美國的軍事行動中使用了 Starlink。",
-      "summary_zh": "聽起來 SpaceX 執行長伊隆·馬斯克 (Elon Musk) 知道這件事時很不高興。"
+      "cross_sources": 1
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbud",
-      "published": "2026-11-29T03:15:00+08:00",
-      "published_hkt": "03:15",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+      "published": "2026-11-30T05:43:48+08:00",
+      "published_hkt": "05:43",
       "keywords": [
-        "VR/AR"
-      ],
-      "score": 2.4,
-      "cross_sources": 2,
-      "title_zh": "Birdbuddy 的最新款智慧餵食器仍以黑色星期五的優惠價格販售",
-      "summary_zh": "如果您一直在想知道哪些有翅膀的訪客經常光顧您的後院，現在不用再猜測了，因為 Birdbuddy 的全系列智慧型餵食器在黑色星期五都有折扣，包括最近推出的 Nook 和 Home 款式。您有幾個選項可供選擇，但我們最喜歡的是 Birdbuddy。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#823",
-      "published": "2026-11-29T02:54:58+08:00",
-      "published_hkt": "02:54",
-      "keywords": [
-        "Google",
-        "VR/AR",
-        "Phone"
+        "AI/LLM",
+        "Chip",
+        "Meta"
       ],
       "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "三星正在測試一項功能，該功能可以改變您已拍攝相片的角度。",
-      "summary_zh": "Android Authority 在 One UI 9.5 的測試版中發現一段程式碼，其中提到一項名為「Recompose」的功能，該功能可能讓您在拍攝相片後變更相片的角度。該程式碼是三星相片編輯器應用程式的一部分，並以現有的「移動」工具為基礎。使用者將能夠在「移動」[&#823"
+      "cross_sources": 1
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hu",
-      "published": "2026-11-29T02:15:00+08:00",
-      "published_hkt": "02:15",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
+      "published": "2026-11-30T04:02:26+08:00",
+      "published_hkt": "04:02",
       "keywords": [
         "AI/LLM",
         "Tesla",
-        "VR/AR"
+        "Security"
       ],
       "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "現在購買 Nimble 可拆式 10,000mAh 行動電源，即可省下 $20",
-      "summary_zh": "由於黑色星期五促銷活動仍在進行中，Nimble 的 10,000mAh SharePower 行動電源可在 Nimble 和 Amazon（適用於 Prime 會員）以 $59.96（折 $20）的價格購買，這是我們見過這款智慧型充電裝置的最低價格。此折扣也適用於所有四種顏色，不過藍色款"
+      "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra &#8203;Mod",
-      "published": "2026-11-29T00:04:47+08:00",
-      "published_hkt": "00:04",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "published": "2026-11-30T01:06:00+08:00",
+      "published_hkt": "01:06",
       "keywords": [
-        "Meta",
-        "VR/AR",
-        "Phone"
+        "AI/LLM",
+        "Google",
+        "Tesla"
       ],
       "score": 2.2,
       "cross_sources": 1
@@ -117,13 +184,13 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s v",
-      "published": "2026-11-29T04:15:00+08:00",
-      "published_hkt": "04:15",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, [&#8230;]",
+      "published": "2026-11-30T04:00:00+08:00",
+      "published_hkt": "04:00",
       "keywords": [
-        "AI/LLM",
+        "Tesla",
         "VR/AR"
       ],
       "score": 1.8,
@@ -133,14 +200,46 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "published": "2026-11-29T01:46:47+08:00",
-      "published_hkt": "01:46",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "published": "2026-11-30T05:54:57+08:00",
+      "published_hkt": "05:54",
+      "keywords": [
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "published": "2026-11-30T05:29:31+08:00",
+      "published_hkt": "05:29",
       "keywords": [
         "AI/LLM",
-        "Apple"
+        "Tesla"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Is the newsletter business slowing down?",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "published": "2026-11-30T04:20:12+08:00",
+      "published_hkt": "04:20",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -149,11 +248,11 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon,",
-      "published": "2026-11-29T05:15:00+08:00",
-      "published_hkt": "05:15",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise [&#8230;]",
+      "published": "2026-11-30T05:01:01+08:00",
+      "published_hkt": "05:01",
       "keywords": [
         "VR/AR"
       ],
@@ -164,41 +263,11 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "People are pissed about Shrek 5’s new look",
-      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has",
-      "published": "2026-11-29T04:04:57+08:00",
-      "published_hkt": "04:04",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment [&#8230;]",
-      "published": "2026-11-29T01:15:00+08:00",
-      "published_hkt": "01:15",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get somet",
-      "published": "2026-11-29T00:17:05+08:00",
-      "published_hkt": "00:17",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8",
+      "published": "2026-11-30T04:30:00+08:00",
+      "published_hkt": "04:30",
       "keywords": [
         "VR/AR"
       ],
@@ -209,13 +278,13 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "published": "2026-11-29T04:45:00+08:00",
-      "published_hkt": "04:45",
+      "title": "Trump-backed crypto token takes another dive",
+      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "published": "2026-11-30T02:38:49+08:00",
+      "published_hkt": "02:38",
       "keywords": [
-        "AI/LLM"
+        "Crypto"
       ],
       "score": 1.4,
       "cross_sources": 1
@@ -224,17 +293,34 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "published": "2026-11-29T00:43:39+08:00",
-      "published_hkt": "00:43",
-      "keywords": [],
-      "score": 1.0,
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "published": "2026-11-30T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "published": "2026-11-30T01:35:00+08:00",
+      "published_hkt": "01:35",
+      "keywords": [
+        "Tesla"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 14,
+  "total_en": 19,
   "total_zh": 0
 }
