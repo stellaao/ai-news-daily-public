@@ -1,112 +1,133 @@
 {
-  "date": "2026年11月30日",
-  "generated_at": "2026-11-30T09:00:17.511282+08:00",
+  "date": "2026年12月01日",
+  "generated_at": "2026-12-01T09:00:17.202642+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of gre",
-      "published": "2026-11-30T03:48:46+08:00",
-      "published_hkt": "03:48",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 5.8,
-      "cross_sources": 5,
-      "title_zh": "以下是我們最喜愛的幾項網路星期一優惠，價格不到 100 美元",
-      "summary_zh": "在一年中的這個時候，由於假期旅遊、禮物以及幾乎所有東西的價格上漲，開銷可能會迅速增加。幸運的是，您不必花費太多積蓄，就能享受到我們所見過的一些超值網路星期一優惠。以下，我們整理了一系列超棒的優惠。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Frid",
-      "published": "2026-11-30T01:53:06+08:00",
-      "published_hkt": "01:53",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 5.8,
-      "cross_sources": 5,
-      "title_zh": "這些網路星期一優惠有助於減輕購買筆電的負擔",
-      "summary_zh": "由於記憶體大災難 (RAMageddon) 的影響，筆電價格整年都是熱門話題。我們看到現有型號的價格上漲，新推出的型號價格也比上一代更高，有時候規格還更低。整體而言，2026 年並不是購買電腦的好時機。所幸，即使是黑色星期五，"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
       "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There ",
-      "published": "2026-11-30T01:17:00+08:00",
-      "published_hkt": "01:17",
+      "published": "2026-12-01T04:38:00+08:00",
+      "published_hkt": "04:38",
       "keywords": [
         "AI/LLM",
         "Chip",
         "Tesla",
         "VR/AR"
       ],
-      "score": 5.6,
-      "cross_sources": 4,
-      "title_zh": "這些網路星期一早鳥電競筆電優惠，以最少的錢提供最強的顯示卡",
-      "summary_zh": "現在購買新的遊戲筆電相當棘手。自 2025 年以來，Nvidia 就沒有推出過新的 GPU，因此 2026 年的機型幾乎都是 CPU 晶片升級版，但由於記憶體大災難 (RAMageddon)，價格也更高。更雪上加霜的是，我們甚至不知道還要等多久才能玩到《俠盜獵車手 6》。"
+      "score": 6.6,
+      "cross_sources": 5,
+      "title_zh": "這些電競筆電的網路星期一優惠，為最新的 Nvidia 顯示卡提供更優惠的價格",
+      "summary_zh": "現在購買新的電競筆電並不容易。自 2025 年以來，Nvidia 就沒有推出新的 GPU，因此 2026 年的機型幾乎都是 CPU 晶片升級，但由於記憶體大災難 (RAMageddon)，價格也水漲船高。更雪上加霜的是，我們甚至不知道還要等多久才能玩到《俠盜獵車手 6》。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The best Cyber Monday deals you can already shop",
-      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are ",
-      "published": "2026-11-30T06:21:43+08:00",
-      "published_hkt": "06:21",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 4.4,
-      "cross_sources": 4,
-      "title_zh": "你現在就能下手的超值網路星期一優惠",
-      "summary_zh": "網路星期一即將到來，這是您在節日前最後一次以超值優惠價購買我們最喜愛的商品與裝備的機會。自從黑色星期五正式開始以來，我們一直在密切關注優惠動態，好消息是，從那時起，情況並沒有太大變化。許多超值優惠是"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
-      "published": "2026-11-30T01:46:36+08:00",
-      "published_hkt": "01:46",
+      "title": "Get into vinyl for less with these Cyber Monday deals",
+      "link": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+      "summary": "Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every record release now and for a few decades incl",
+      "published": "2026-12-01T04:30:00+08:00",
+      "published_hkt": "04:30",
       "keywords": [
         "Tesla",
         "VR/AR"
       ],
-      "score": 3.8,
-      "cross_sources": 3,
-      "title_zh": "我們最喜愛的幾款 Sony、LG 和 TCL 電視在網路星期一享有超過 50% 的折扣",
-      "summary_zh": "我們大多數人花很多時間看電視，無論是觀賞電影、電視劇、新聞，還是玩遊戲。這是身為科技愛好者的一部分。雖然電視是筆大開銷，但可以用上好幾年。但最終，我們還是會需要一台新的電視。那個時候到了嗎？[…]"
+      "score": 5.8,
+      "cross_sources": 5,
+      "title_zh": "把握這些網路星期一優惠，以更低的價格入手黑膠唱片",
+      "summary_zh": "聆聽黑膠唱片是一種親身體驗，而網路星期一的優惠讓現在成為開始您的黑膠唱片之旅的絕佳時機。當然，許多音響愛好者會大力宣揚類比聲音比數位聲音好上多少，卻很巧妙地忘記了現在和過去幾十年來幾乎每張唱片發行都包含"
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "published": "2026-11-30T08:00:00+08:00",
-      "published_hkt": "08:00",
+      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
+      "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "summary": "Between holiday travel, gifts, and the rising cost of almost everything, expenses can quickly add up this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the best Cyber Monday deals we’ve seen… as long as you act fast. Below, we’ve rounded up a ",
+      "published": "2026-12-01T08:24:30+08:00",
+      "published_hkt": "08:24",
       "keywords": [
         "AI/LLM",
-        "Startup",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 5.2,
+      "cross_sources": 4,
+      "title_zh": "72 項最超值的網路星期一晚鳥優惠，價格仍為 100 美元以下",
+      "summary_zh": "在假期旅遊、購買禮物，以及幾乎所有東西的價格上漲之間，這段時間的開銷很快就會累積起來。幸好，只要您行動夠快，就不必花太多積蓄，就能把握我們所見過的一些超值「網路星期一」優惠。以下，我們整理了一份"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The best deals and discounts to grab before Cyber Monday ends",
+      "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the last few days; however, as the hours drag on and we approach midnight, more items — including AirPods Pro 3 and [&#8230;]",
+      "published": "2026-12-01T08:14:35+08:00",
+      "published_hkt": "08:14",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "Tesla"
+      ],
+      "score": 5.2,
+      "cross_sources": 4,
+      "title_zh": "在網路星期一結束前搶購超值優惠與折扣",
+      "summary_zh": "網路星期一即將結束，以最後一波優惠為充滿節日優惠與折扣的週末畫下句點。過去幾天裡，只有少數超值優惠已過期；然而，隨著時間一分一秒過去，我們也逐漸接近午夜，將有更多商品——包括 AirPods Pro 3 和 […]"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "link": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "summary": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with [&#8230;]",
+      "published": "2026-12-01T07:10:39+08:00",
+      "published_hkt": "07:10",
+      "keywords": [
+        "Chip",
+        "Microsoft",
+        "Tesla"
+      ],
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "我喜歡這款電競「筆電」，現在適逢網路星期一，有 500 美元的折扣，你也可以買一台",
+      "summary_zh": "我對 Asus ROG Flow Z13 有一種不健康的喜愛。當我評測這款厚實的「遊戲玩家版 Surface Pro」平板電腦／筆電混合機種時，我對它感到非常著迷，從那時起，它就一直在我腦海中揮之不去。這是一款專為遊戲設計的高價 Windows 平板電腦，採用了專用的 AMD APU，並配備 […]"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "summary": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised charging speeds. So, if you’re shopping for one, I’ll make it easy: get Ugreen’",
+      "published": "2026-12-01T05:30:00+08:00",
+      "published_hkt": "05:30",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.2,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, w",
+      "published": "2026-12-01T07:06:28+08:00",
+      "published_hkt": "07:06",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
         "VR/AR",
-        "Space"
+        "Crypto"
       ],
       "score": 2.6,
       "cross_sources": 1
@@ -115,16 +136,16 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "published": "2026-11-30T03:46:59+08:00",
-      "published_hkt": "03:46",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "published": "2026-12-01T05:17:40+08:00",
+      "published_hkt": "05:17",
       "keywords": [
         "AI/LLM",
-        "Tesla",
+        "Chip",
         "VR/AR",
-        "Space"
+        "Cloud"
       ],
       "score": 2.6,
       "cross_sources": 1
@@ -133,15 +154,15 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
-      "published": "2026-11-30T05:43:48+08:00",
-      "published_hkt": "05:43",
+      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The 44mm variant, meanwhile, is on sale at Amazon and Target starting at around $209 (also ",
+      "published": "2026-12-01T08:44:30+08:00",
+      "published_hkt": "08:44",
       "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Meta"
+        "Apple",
+        "Tesla",
+        "VR/AR"
       ],
       "score": 2.2,
       "cross_sources": 1
@@ -150,15 +171,15 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "link": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
-      "published": "2026-11-30T04:02:26+08:00",
-      "published_hkt": "04:02",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools",
+      "published": "2026-12-01T04:32:52+08:00",
+      "published_hkt": "04:32",
       "keywords": [
         "AI/LLM",
-        "Tesla",
-        "Security"
+        "Security",
+        "VR/AR"
       ],
       "score": 2.2,
       "cross_sources": 1
@@ -167,11 +188,28 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "published": "2026-11-30T01:06:00+08:00",
-      "published_hkt": "01:06",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "published": "2026-12-01T01:28:24+08:00",
+      "published_hkt": "01:28",
+      "keywords": [
+        "AI/LLM",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "published": "2026-12-01T01:00:00+08:00",
+      "published_hkt": "01:00",
       "keywords": [
         "AI/LLM",
         "Google",
@@ -181,62 +219,48 @@
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, [&#8230;]",
-      "published": "2026-11-30T04:00:00+08:00",
-      "published_hkt": "04:00",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "published": "2026-11-30T05:54:57+08:00",
-      "published_hkt": "05:54",
-      "keywords": [
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "published": "2026-11-30T05:29:31+08:00",
-      "published_hkt": "05:29",
+      "title": "Google backtracks on controversial AI training policy",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "published": "2026-12-01T00:44:41+08:00",
+      "published_hkt": "00:44",
       "keywords": [
         "AI/LLM",
+        "Google",
         "Tesla"
       ],
-      "score": 1.8,
+      "score": 2.2,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Is the newsletter business slowing down?",
-      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "published": "2026-11-30T04:20:12+08:00",
-      "published_hkt": "04:20",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "published": "2026-12-01T00:15:45+08:00",
+      "published_hkt": "00:15",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "published": "2026-12-01T07:27:25+08:00",
+      "published_hkt": "07:27",
       "keywords": [
         "AI/LLM",
         "VR/AR"
@@ -245,29 +269,46 @@
       "cross_sources": 1
     },
     {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "published": "2026-12-01T04:59:55+08:00",
+      "published_hkt": "04:59",
+      "keywords": [
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "published": "2026-12-01T04:09:28+08:00",
+      "published_hkt": "04:09",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise [&#8230;]",
-      "published": "2026-11-30T05:01:01+08:00",
-      "published_hkt": "05:01",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8",
-      "published": "2026-11-30T04:30:00+08:00",
-      "published_hkt": "04:30",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "summary": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price of $69.99. With TMR joysticks, adjustable trigger pull dist",
+      "published": "2026-12-01T08:00:00+08:00",
+      "published_hkt": "08:00",
       "keywords": [
         "VR/AR"
       ],
@@ -278,13 +319,13 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Trump-backed crypto token takes another dive",
-      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-      "published": "2026-11-30T02:38:49+08:00",
-      "published_hkt": "02:38",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "published": "2026-12-01T06:40:40+08:00",
+      "published_hkt": "06:40",
       "keywords": [
-        "Crypto"
+        "AI/LLM"
       ],
       "score": 1.4,
       "cross_sources": 1
@@ -293,11 +334,11 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "summary": "At over $300, the QuietOn are a pricey purchase.",
-      "published": "2026-11-30T02:00:00+08:00",
-      "published_hkt": "02:00",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "published": "2026-12-01T03:14:57+08:00",
+      "published_hkt": "03:14",
       "keywords": [
         "VR/AR"
       ],
@@ -308,19 +349,19 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-      "published": "2026-11-30T01:35:00+08:00",
-      "published_hkt": "01:35",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "published": "2026-12-01T00:05:58+08:00",
+      "published_hkt": "00:05",
       "keywords": [
-        "Tesla"
+        "VR/AR"
       ],
       "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 19,
+  "total_en": 21,
   "total_zh": 0
 }
