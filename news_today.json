@@ -1,58 +1,34 @@
 {
-  "date": "2026年12月02日",
-  "generated_at": "2026-12-02T09:00:16.853354+08:00",
+  "date": "2026年12月03日",
+  "generated_at": "2026-12-03T09:00:16.633143+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Meta is launching a new app to help you find local events",
-      "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-      "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an [&#8230;]",
-      "published": "2026-12-02T04:18:03+08:00",
-      "published_hkt": "04:18",
+      "title": "Twitch’s CEO is stepping down",
+      "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]",
+      "published": "2026-12-03T01:47:21+08:00",
+      "published_hkt": "01:47",
       "keywords": [
         "AI/LLM",
-        "Apple",
-        "Google",
-        "Meta",
-        "Tesla",
         "VR/AR"
       ],
-      "score": 3.4000000000000004,
-      "cross_sources": 1,
-      "title_zh": "Meta 即將推出一款新應用程式，協助您搜尋當地活動",
-      "summary_zh": "正如 Matt Navarra 所發現的，Meta 正在開發一款名為 IRL 的新應用程式，旨在幫助您找到您可能感興趣的當地活動，以及您的好友喜愛的活動。該應用程式將在 iOS 和 Android 上推出，並且已在 App Store 上架，其中包含 […]"
+      "score": 2.8,
+      "cross_sources": 2,
+      "title_zh": "Twitch 的執行長即將卸任",
+      "summary_zh": "Twitch 執行長 Dan Clancy 今天在部落格文章中宣布，他將在擔任此職務四年後卸任。該篇文章並未提及繼任人選，但 Clancy 表示，他將繼續擔任執行長，直到新任執行長接任為止，並將留任以在過渡期間提供支援。「你可能會想知道為什麼我 […]"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
-      "published": "2026-12-02T06:53:54+08:00",
-      "published_hkt": "06:53",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Meta",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "黃仁勳的國會挑戰才正要開始",
-      "summary_zh": "Nvidia 最近重新上任的執行長黃仁勳在國會山莊展開了一週的重頭戲，但卻陷入一片混亂。當他進入雷伯恩眾議院辦公大樓時，早已在大廳排隊等候他到來的記者們立刻蜂擁而上，大聲詢問公司是否遵守人工智慧晶片出口管制規定。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
-      "published": "2026-12-02T06:15:33+08:00",
-      "published_hkt": "06:15",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
+      "published": "2026-12-03T03:01:43+08:00",
+      "published_hkt": "03:01",
       "keywords": [
         "AI/LLM",
         "Google",
@@ -61,362 +37,228 @@
       ],
       "score": 2.6,
       "cross_sources": 1,
-      "title_zh": "Google 將允許您選擇退出 AI 訓練，而不會失去您的搜尋紀錄",
-      "summary_zh": "正如 TechCrunch 先前報導，Google 即將推出一項新設定，讓您在不關閉搜尋紀錄的情況下，阻止其 AI 模型使用您的活動進行訓練。這項政策與今年稍早的政策變更背道而馳，當時的政策要求您關閉「搜尋服務紀錄」。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#",
-      "published": "2026-12-02T03:39:34+08:00",
-      "published_hkt": "03:39",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "亞馬遜 (Amazon) 和百思買 (Best Buy) 正在進行「買二送一」的電玩遊戲促銷活動",
-      "summary_zh": "除了 Nintendo Switch 2 的 50 美元折扣優惠外，今年的黑色星期五與網路星期一幾乎沒有遊戲主機的優惠。索尼 PlayStation 5 與 Xbox Series S 和 X 並沒有任何優惠活動，就算有，您也很幸運才能以原價買到一台。然而，[&#"
+      "title_zh": "Google 表示，其全新的 Gemini 4 語音模型速度更快，甚至能在你開口前先說話。",
+      "summary_zh": "Google 即將推出 Gemini 4 Live，這是其語音 AI 模型的最新版本，該公司表示，其回應速度比上一代快三倍。作為此次更新的一部分，Google 正向開發人員推出「主動式影片」選項，該選項可讓 AI 聊天機器人分析即時鏡頭。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "published": "2026-12-02T05:31:12+08:00",
-      "published_hkt": "05:31",
-      "keywords": [
-        "Chip",
-        "Tesla",
-        "VR/AR",
-        "Space"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "SpaceX 計畫每年將價值 190 億美元的晶片送入太空",
-      "summary_zh": "SpaceX 和輝達 (Nvidia) 公布了伊隆·馬斯克 (Elon Musk) 未來星鏈 (Starmind) 星群的晶片配置。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "published": "2026-12-02T04:16:23+08:00",
-      "published_hkt": "04:16",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR",
-        "Space",
-        "Cloud"
-      ],
-      "score": 2.6,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "published": "2026-12-02T01:45:00+08:00",
-      "published_hkt": "01:45",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR",
-        "Cloud"
-      ],
-      "score": 2.6,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "published": "2026-12-02T01:15:52+08:00",
-      "published_hkt": "01:15",
-      "keywords": [
-        "AI/LLM",
-        "Meta",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-      "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-      "published": "2026-12-02T00:15:38+08:00",
-      "published_hkt": "00:15",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "Google",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally",
-      "published": "2026-12-02T04:45:10+08:00",
-      "published_hkt": "04:45",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "published": "2026-12-03T05:41:32+08:00",
+      "published_hkt": "05:41",
       "keywords": [
         "AI/LLM",
         "Google",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "published": "2026-12-02T04:11:18+08:00",
-      "published_hkt": "04:11",
-      "keywords": [
-        "AI/LLM",
-        "Meta",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "AI data startup Eon raises $250M at $7B valuation",
-      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-      "published": "2026-12-02T03:38:52+08:00",
-      "published_hkt": "03:38",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "published": "2026-12-02T02:59:25+08:00",
-      "published_hkt": "02:59",
-      "keywords": [
-        "AI/LLM",
         "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-      "published": "2026-12-02T00:01:24+08:00",
-      "published_hkt": "00:01",
-      "keywords": [
-        "AI/LLM",
-        "Google",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Congress passed a giant infrastructure bill",
-      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data c",
-      "published": "2026-12-02T06:59:01+08:00",
-      "published_hkt": "06:59",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a w",
-      "published": "2026-12-02T06:30:58+08:00",
-      "published_hkt": "06:30",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Best Buy is selling physical movies in stores again",
-      "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CE",
-      "published": "2026-12-02T05:33:49+08:00",
-      "published_hkt": "05:33",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor",
-      "published": "2026-12-02T05:07:43+08:00",
-      "published_hkt": "05:07",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Wrapped 2026: the annual app recaps are back again",
-      "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-      "summary": "It&#8217;s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in wi",
-      "published": "2026-12-02T03:17:51+08:00",
-      "published_hkt": "03:17",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "published": "2026-12-02T07:25:16+08:00",
-      "published_hkt": "07:25",
-      "keywords": [
-        "AI/LLM",
-        "Apple"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-      "published": "2026-12-02T05:34:28+08:00",
-      "published_hkt": "05:34",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "published": "2026-12-02T05:21:29+08:00",
-      "published_hkt": "05:21",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "published": "2026-12-02T04:50:04+08:00",
-      "published_hkt": "04:50",
-      "keywords": [
-        "VR/AR",
         "Robot"
       ],
-      "score": 1.8,
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "Waymo 將在另外 6 座城市向青少年開放其自動駕駛計程車服務",
+      "summary_zh": "青少年現在總共可以在八個城市搭乘 Waymo 無人計程車。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "published": "2026-12-03T04:46:53+08:00",
+      "published_hkt": "04:46",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "伯尼·桑德斯 (Bernie Sanders) 宣布人工智慧為「國家緊急狀態」，並呼籲國會「防止人類災難」",
+      "summary_zh": "參議員的警告正值人工智慧在國會山莊備受關注之際，Nvidia 執行長黃仁勳 (Jensen Huang) 正在多位立法委員面前作證。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "published": "2026-12-03T02:35:45+08:00",
+      "published_hkt": "02:35",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 2.4,
+      "cross_sources": 2,
+      "title_zh": "Twitch 執行長丹·克蘭西 (Dan Clancy) 在掌舵近 4 年後卸任",
+      "summary_zh": "Clancy 於 2019 年加入該平台，並於 2023 年接替 Twitch 共同創辦人 Emmett Shear，成為執行長。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corn",
+      "published": "2026-12-03T06:02:39+08:00",
+      "published_hkt": "06:02",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly cr",
+      "published": "2026-12-03T05:00:00+08:00",
+      "published_hkt": "05:00",
+      "keywords": [
+        "Apple",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national securi",
+      "published": "2026-12-03T02:23:07+08:00",
+      "published_hkt": "02:23",
+      "keywords": [
+        "Chip",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Meta’s next social app, IRL, is designed to get people offline",
-      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
-      "published": "2026-12-02T01:15:28+08:00",
-      "published_hkt": "01:15",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "published": "2026-12-03T06:44:41+08:00",
+      "published_hkt": "06:44",
       "keywords": [
-        "Meta",
-        "Tesla"
+        "AI/LLM",
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "published": "2026-12-03T05:42:03+08:00",
+      "published_hkt": "05:42",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "published": "2026-12-03T03:29:16+08:00",
+      "published_hkt": "03:29",
+      "keywords": [
+        "AI/LLM",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The iPhone Duo might have more hinge issues",
+      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run ",
+      "published": "2026-12-03T07:04:30+08:00",
+      "published_hkt": "07:04",
+      "keywords": [
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Xbox is cracking down on achievement stacking",
+      "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record shou",
+      "published": "2026-12-03T03:00:00+08:00",
+      "published_hkt": "03:00",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67",
+      "published": "2026-12-03T02:52:33+08:00",
+      "published_hkt": "02:52",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Want to do your own peptide research? There’s a data problem",
+      "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind",
+      "published": "2026-12-03T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -425,14 +267,78 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Disney+ and Hulu officially merge into one streaming app",
-      "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
-      "summary": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
-      "published": "2026-12-02T00:00:00+08:00",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "published": "2026-12-03T03:08:06+08:00",
+      "published_hkt": "03:08",
+      "keywords": [
+        "AI/LLM",
+        "Security"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-03T01:02:00+08:00",
+      "published_hkt": "01:02",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "published": "2026-12-03T01:00:02+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "AI/LLM",
+        "Google"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "published": "2026-12-03T00:55:23+08:00",
+      "published_hkt": "00:55",
+      "keywords": [
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "published": "2026-12-03T00:00:00+08:00",
       "published_hkt": "00:00",
       "keywords": [
         "AI/LLM",
-        "VR/AR"
+        "Meta"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -441,13 +347,13 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "published": "2026-12-02T07:45:58+08:00",
-      "published_hkt": "07:45",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "published": "2026-12-03T04:53:33+08:00",
+      "published_hkt": "04:53",
       "keywords": [
-        "Chip"
+        "VR/AR"
       ],
       "score": 1.4,
       "cross_sources": 1
@@ -456,19 +362,45 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "published": "2026-12-02T07:00:00+08:00",
-      "published_hkt": "07:00",
+      "title": "Flock to lay off 28% of its staff",
+      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "published": "2026-12-03T03:39:10+08:00",
+      "published_hkt": "03:39",
       "keywords": [
         "VR/AR"
       ],
       "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gami",
+      "published": "2026-12-03T07:27:44+08:00",
+      "published_hkt": "07:27",
+      "keywords": [],
+      "score": 1.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+      "published": "2026-12-03T03:10:51+08:00",
+      "published_hkt": "03:10",
+      "keywords": [],
+      "score": 1.0,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 27,
+  "total_en": 24,
   "total_zh": 0
 }
