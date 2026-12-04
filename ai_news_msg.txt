@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月03日
+  AI 日報 ｜ 2026年12月04日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Twitch’s CEO is stepping down
-  2. Google says its new Gemini 4 voice model is faster — and can speak before you do
-  3. Waymo is opening its robotaxi services to teens in 6 more cities
+  1. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+  2. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+  3. Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Twitch 的執行長即將卸任
-　時間：01:47 HKT｜2 sources
-　連結：https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down
-　Twitch 執行長 Dan Clancy 今天在部落格文章中宣布，他將在擔任此職務四年後卸任。該篇文章並未提及繼任人選，但 Clancy 表示，他將繼續擔任執行長，直到新任執行長接任為止，並將留任以在過渡期間提供支援。「你可能會想知道為什麼我 […]
+#1 Nvidia 執行長黃仁勳的信譽在參議院受到重創
+　時間：08:35 HKT｜3 sources
+　連結：https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+　兩黨參議員質疑輝達 (Nvidia) 執行長黃仁勳的信譽，就晶片走私至中國、他與川普的關係，以及他與 Megaspeed 前高層的婚外情向他施壓。
 
-#2 Google 表示，其全新的 Gemini 4 語音模型速度更快，甚至能在你開口前先說話。
-　時間：03:01 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
-　Google 即將推出 Gemini 4 Live，這是其語音 AI 模型的最新版本，該公司表示，其回應速度比上一代快三倍。作為此次更新的一部分，Google 正向開發人員推出「主動式影片」選項，該選項可讓 AI 聊天機器人分析即時鏡頭。
+#2 Nvidia 執行長黃仁勳將晶片走私歸咎於供應鏈「漏洞」
+　時間：03:52 HKT｜3 sources
+　連結：https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
+　Nvidia 執行長黃仁勳 (Jensen Huang) 週四在參議院聽證會上作證表示，如果客戶出售其晶片，公司就無法可靠地追蹤這些晶片。
 
-#3 Waymo 將在另外 6 座城市向青少年開放其自動駕駛計程車服務
-　時間：05:41 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/
-　青少年現在總共可以在八個城市搭乘 Waymo 無人計程車。
+#3 特斯拉股東盛讚伊隆·馬斯克 (Elon Musk) 和他的機器人，並避免談論 SpaceX 的合併事宜
+　時間：08:06 HKT｜1 sources
+　連結：https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence
+　在週四於奧斯汀舉行的特斯拉股東年會上，股東們花了 90 分鐘大肆吹捧伊隆·馬斯克 (Elon Musk) 的科幻藍圖——自動駕駛計程車、人形機器人大軍，以及一個「富足」的未來——卻刻意迴避了那頭價值 3.7 兆美元的「大象」：與 SpaceX 的潛在合併案。他們迴避這個話題的原因是
 
-#4 伯尼·桑德斯 (Bernie Sanders) 宣布人工智慧為「國家緊急狀態」，並呼籲國會「防止人類災難」
-　時間：04:46 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
-　參議員的警告正值人工智慧在國會山莊備受關注之際，Nvidia 執行長黃仁勳 (Jensen Huang) 正在多位立法委員面前作證。
+#4 川普支持國會對輝達執行長黃仁勳的調查
+　時間：06:46 HKT｜3 sources
+　連結：https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
+　川普總統表示，他支持對輝達進行「強而有力、嚴格且簡潔」的調查。輝達的執行長黃仁勳在川普執政期間一直是他的重要盟友，但目前正深陷困境。
 
-#5 Twitch 執行長丹·克蘭西 (Dan Clancy) 在掌舵近 4 年後卸任
-　時間：02:35 HKT｜2 sources
-　連結：https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/
-　Clancy 於 2019 年加入該平台，並於 2023 年接替 Twitch 共同創辦人 Emmett Shear，成為執行長。
+#5 黃仁勳表示：「董事會沒有要求我離開。」
+　時間：01:36 HKT｜2 sources
+　連結：https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
+　Nvidia 執行長黃仁勳作證表示，他因與一名資深員工有染，違反了公司的行為準則，因此從 Nvidia 辭職。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位

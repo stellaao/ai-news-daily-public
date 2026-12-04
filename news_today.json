@@ -1,74 +1,184 @@
 {
-  "date": "2026年12月03日",
-  "generated_at": "2026-12-03T09:00:16.633143+08:00",
+  "date": "2026年12月04日",
+  "generated_at": "2026-12-04T09:00:16.391405+08:00",
   "articles_en": [
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published": "2026-12-04T08:35:52+08:00",
+      "published_hkt": "08:35",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 4.2,
+      "cross_sources": 3,
+      "title_zh": "Nvidia 執行長黃仁勳的信譽在參議院受到重創",
+      "summary_zh": "兩黨參議員質疑輝達 (Nvidia) 執行長黃仁勳的信譽，就晶片走私至中國、他與川普的關係，以及他與 Megaspeed 前高層的婚外情向他施壓。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-04T03:52:11+08:00",
+      "published_hkt": "03:52",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 4.2,
+      "cross_sources": 3,
+      "title_zh": "Nvidia 執行長黃仁勳將晶片走私歸咎於供應鏈「漏洞」",
+      "summary_zh": "Nvidia 執行長黃仁勳 (Jensen Huang) 週四在參議院聽證會上作證表示，如果客戶出售其晶片，公司就無法可靠地追蹤這些晶片。"
+    },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Twitch’s CEO is stepping down",
-      "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]",
-      "published": "2026-12-03T01:47:21+08:00",
-      "published_hkt": "01:47",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
+      "published": "2026-12-04T08:06:25+08:00",
+      "published_hkt": "08:06",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup",
+        "VR/AR",
+        "Robot",
+        "Space"
+      ],
+      "score": 3.4000000000000004,
+      "cross_sources": 1,
+      "title_zh": "特斯拉股東盛讚伊隆·馬斯克 (Elon Musk) 和他的機器人，並避免談論 SpaceX 的合併事宜",
+      "summary_zh": "在週四於奧斯汀舉行的特斯拉股東年會上，股東們花了 90 分鐘大肆吹捧伊隆·馬斯克 (Elon Musk) 的科幻藍圖——自動駕駛計程車、人形機器人大軍，以及一個「富足」的未來——卻刻意迴避了那頭價值 3.7 兆美元的「大象」：與 SpaceX 的潛在合併案。他們迴避這個話題的原因是"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "published": "2026-12-04T06:46:02+08:00",
+      "published_hkt": "06:46",
+      "keywords": [
+        "Chip"
+      ],
+      "score": 3.4,
+      "cross_sources": 3,
+      "title_zh": "川普支持國會對輝達執行長黃仁勳的調查",
+      "summary_zh": "川普總統表示，他支持對輝達進行「強而有力、嚴格且簡潔」的調查。輝達的執行長黃仁勳在川普執政期間一直是他的重要盟友，但目前正深陷困境。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "published": "2026-12-04T01:36:34+08:00",
+      "published_hkt": "01:36",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "黃仁勳表示：「董事會沒有要求我離開。」",
+      "summary_zh": "Nvidia 執行長黃仁勳作證表示，他因與一名資深員工有染，違反了公司的行為準則，因此從 Nvidia 辭職。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid",
+      "published": "2026-12-04T05:47:18+08:00",
+      "published_hkt": "05:47",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Meta",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "published": "2026-12-04T00:27:49+08:00",
+      "published_hkt": "00:27",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published": "2026-12-04T08:14:12+08:00",
+      "published_hkt": "08:14",
       "keywords": [
         "AI/LLM",
         "VR/AR"
       ],
       "score": 2.8,
-      "cross_sources": 2,
-      "title_zh": "Twitch 的執行長即將卸任",
-      "summary_zh": "Twitch 執行長 Dan Clancy 今天在部落格文章中宣布，他將在擔任此職務四年後卸任。該篇文章並未提及繼任人選，但 Clancy 表示，他將繼續擔任執行長，直到新任執行長接任為止，並將留任以在過渡期間提供支援。「你可能會想知道為什麼我 […]"
+      "cross_sources": 2
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
-      "published": "2026-12-03T03:01:43+08:00",
-      "published_hkt": "03:01",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "published": "2026-12-04T06:59:14+08:00",
+      "published_hkt": "06:59",
       "keywords": [
         "AI/LLM",
-        "Google",
-        "Tesla",
-        "VR/AR"
+        "VR/AR",
+        "Crypto",
+        "Cloud"
       ],
       "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Google 表示，其全新的 Gemini 4 語音模型速度更快，甚至能在你開口前先說話。",
-      "summary_zh": "Google 即將推出 Gemini 4 Live，這是其語音 AI 模型的最新版本，該公司表示，其回應速度比上一代快三倍。作為此次更新的一部分，Google 正向開發人員推出「主動式影片」選項，該選項可讓 AI 聊天機器人分析即時鏡頭。"
+      "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-      "published": "2026-12-03T05:41:32+08:00",
-      "published_hkt": "05:41",
-      "keywords": [
-        "AI/LLM",
-        "Google",
-        "Tesla",
-        "Robot"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Waymo 將在另外 6 座城市向青少年開放其自動駕駛計程車服務",
-      "summary_zh": "青少年現在總共可以在八個城市搭乘 Waymo 無人計程車。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "published": "2026-12-03T04:46:53+08:00",
-      "published_hkt": "04:46",
+      "title": "Congress to Jensen: Seriously?",
+      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the",
+      "published": "2026-12-04T05:36:56+08:00",
+      "published_hkt": "05:36",
       "keywords": [
         "AI/LLM",
         "Chip",
@@ -76,36 +186,107 @@
         "VR/AR"
       ],
       "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "伯尼·桑德斯 (Bernie Sanders) 宣布人工智慧為「國家緊急狀態」，並呼籲國會「防止人類災難」",
-      "summary_zh": "參議員的警告正值人工智慧在國會山莊備受關注之際，Nvidia 執行長黃仁勳 (Jensen Huang) 正在多位立法委員面前作證。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-      "published": "2026-12-03T02:35:45+08:00",
-      "published_hkt": "02:35",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 2.4,
-      "cross_sources": 2,
-      "title_zh": "Twitch 執行長丹·克蘭西 (Dan Clancy) 在掌舵近 4 年後卸任",
-      "summary_zh": "Clancy 於 2019 年加入該平台，並於 2023 年接替 Twitch 共同創辦人 Emmett Shear，成為執行長。"
+      "cross_sources": 1
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corn",
-      "published": "2026-12-03T06:02:39+08:00",
-      "published_hkt": "06:02",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
+      "published": "2026-12-04T04:22:46+08:00",
+      "published_hkt": "04:22",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#",
+      "published": "2026-12-04T02:42:42+08:00",
+      "published_hkt": "02:42",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-04T06:22:38+08:00",
+      "published_hkt": "06:22",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "published": "2026-12-04T05:58:21+08:00",
+      "published_hkt": "05:58",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR",
+        "Space"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "published": "2026-12-04T03:10:41+08:00",
+      "published_hkt": "03:10",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping [&#8230;]",
+      "published": "2026-12-04T05:28:07+08:00",
+      "published_hkt": "05:28",
       "keywords": [
         "AI/LLM",
         "Google",
@@ -115,65 +296,14 @@
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly cr",
-      "published": "2026-12-03T05:00:00+08:00",
-      "published_hkt": "05:00",
-      "keywords": [
-        "Apple",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
-      "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national securi",
-      "published": "2026-12-03T02:23:07+08:00",
-      "published_hkt": "02:23",
-      "keywords": [
-        "Chip",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
-      "published": "2026-12-03T06:44:41+08:00",
-      "published_hkt": "06:44",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-      "published": "2026-12-03T05:42:03+08:00",
-      "published_hkt": "05:42",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "published": "2026-12-04T08:38:56+08:00",
+      "published_hkt": "08:38",
       "keywords": [
         "AI/LLM",
         "Startup",
@@ -186,15 +316,66 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "published": "2026-12-03T03:29:16+08:00",
-      "published_hkt": "03:29",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "published": "2026-12-04T07:49:46+08:00",
+      "published_hkt": "07:49",
       "keywords": [
         "AI/LLM",
-        "Security",
+        "Startup",
         "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "published": "2026-12-04T05:43:28+08:00",
+      "published_hkt": "05:43",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-04T03:59:55+08:00",
+      "published_hkt": "03:59",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published": "2026-12-04T00:40:08+08:00",
+      "published_hkt": "00:40",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Cloud"
       ],
       "score": 2.2,
       "cross_sources": 1
@@ -203,14 +384,14 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The iPhone Duo might have more hinge issues",
-      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run ",
-      "published": "2026-12-03T07:04:30+08:00",
-      "published_hkt": "07:04",
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
+      "published": "2026-12-04T07:15:00+08:00",
+      "published_hkt": "07:15",
       "keywords": [
-        "Apple",
-        "VR/AR"
+        "AI/LLM",
+        "Chip"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -219,27 +400,11 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Xbox is cracking down on achievement stacking",
-      "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record shou",
-      "published": "2026-12-03T03:00:00+08:00",
-      "published_hkt": "03:00",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67",
-      "published": "2026-12-03T02:52:33+08:00",
-      "published_hkt": "02:52",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for th",
+      "published": "2026-12-04T05:33:10+08:00",
+      "published_hkt": "05:33",
       "keywords": [
         "AI/LLM",
         "VR/AR"
@@ -251,59 +416,59 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Want to do your own peptide research? There’s a data problem",
-      "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind",
-      "published": "2026-12-03T02:00:00+08:00",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;",
+      "published": "2026-12-04T04:13:23+08:00",
+      "published_hkt": "04:13",
+      "keywords": [
+        "VR/AR",
+        "Phone"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "published": "2026-12-04T06:10:01+08:00",
+      "published_hkt": "06:10",
+      "keywords": [
+        "Security",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "published": "2026-12-04T03:02:41+08:00",
+      "published_hkt": "03:02",
+      "keywords": [
+        "AI/LLM",
+        "Tesla"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "published": "2026-12-04T02:00:00+08:00",
       "published_hkt": "02:00",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-      "published": "2026-12-03T03:08:06+08:00",
-      "published_hkt": "03:08",
-      "keywords": [
-        "AI/LLM",
-        "Security"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "published": "2026-12-03T01:02:00+08:00",
-      "published_hkt": "01:02",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-      "published": "2026-12-03T01:00:02+08:00",
-      "published_hkt": "01:00",
       "keywords": [
         "AI/LLM",
         "Google"
@@ -315,13 +480,13 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "published": "2026-12-03T00:55:23+08:00",
-      "published_hkt": "00:55",
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "published": "2026-12-04T01:25:40+08:00",
+      "published_hkt": "01:25",
       "keywords": [
-        "Chip",
+        "Tesla",
         "VR/AR"
       ],
       "score": 1.8,
@@ -331,76 +496,19 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "published": "2026-12-03T00:00:00+08:00",
-      "published_hkt": "00:00",
-      "keywords": [
-        "AI/LLM",
-        "Meta"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-      "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-      "published": "2026-12-03T04:53:33+08:00",
-      "published_hkt": "04:53",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "published": "2026-12-04T01:40:44+08:00",
+      "published_hkt": "01:40",
       "keywords": [
         "VR/AR"
       ],
       "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Flock to lay off 28% of its staff",
-      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-      "published": "2026-12-03T03:39:10+08:00",
-      "published_hkt": "03:39",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gami",
-      "published": "2026-12-03T07:27:44+08:00",
-      "published_hkt": "07:27",
-      "keywords": [],
-      "score": 1.0,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-      "published": "2026-12-03T03:10:51+08:00",
-      "published_hkt": "03:10",
-      "keywords": [],
-      "score": 1.0,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 24,
+  "total_en": 29,
   "total_zh": 0
 }
