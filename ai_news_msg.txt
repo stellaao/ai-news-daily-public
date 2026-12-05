@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月04日
+  AI 日報 ｜ 2026年12月05日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
-  2. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
-  3. Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks
+  1. TSMC breaks ground on fifth Arizona chipmaking plant
+  2. Apple’s latest entry-level AirPods are on sale for just $99 today
+  3. Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Nvidia 執行長黃仁勳的信譽在參議院受到重創
-　時間：08:35 HKT｜3 sources
-　連結：https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
-　兩黨參議員質疑輝達 (Nvidia) 執行長黃仁勳的信譽，就晶片走私至中國、他與川普的關係，以及他與 Megaspeed 前高層的婚外情向他施壓。
+#1 台積電在亞利桑那州動工興建第五座晶圓廠
+　時間：06:57 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+　據 CNBC 和美聯社報導，台積電 (TSMC) 於週五在亞利桑那州動工興建第五座晶圓廠。美國總統唐納·川普與多位科技業領袖一同出席，其中包括前蘋果公司執行長提姆·庫克、超微半導體執行長蘇姿豐、博通執行長陳明輝，以及高通執行長。
 
-#2 Nvidia 執行長黃仁勳將晶片走私歸咎於供應鏈「漏洞」
-　時間：03:52 HKT｜3 sources
-　連結：https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-　Nvidia 執行長黃仁勳 (Jensen Huang) 週四在參議院聽證會上作證表示，如果客戶出售其晶片，公司就無法可靠地追蹤這些晶片。
+#2 Apple 最新入門款 AirPods 今日特價只要 $99
+　時間：01:53 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
+　黑色星期五來了又走，而我們看到的 AirPods Pro 3 超值優惠也隨之結束。不過，如果你在漫長的購物假期中錯過了購買無線耳機的機會，現在標準版 AirPods 5 在 Amazon、Best Buy 和 Target 均有促銷，售價為 $99（比原價便宜 $30 […]
 
-#3 特斯拉股東盛讚伊隆·馬斯克 (Elon Musk) 和他的機器人，並避免談論 SpaceX 的合併事宜
-　時間：08:06 HKT｜1 sources
-　連結：https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence
-　在週四於奧斯汀舉行的特斯拉股東年會上，股東們花了 90 分鐘大肆吹捧伊隆·馬斯克 (Elon Musk) 的科幻藍圖——自動駕駛計程車、人形機器人大軍，以及一個「富足」的未來——卻刻意迴避了那頭價值 3.7 兆美元的「大象」：與 SpaceX 的潛在合併案。他們迴避這個話題的原因是
+#3 前 NASA 承包商承認曾試圖在 Facebook 上出售偷來的火星探測車輪子
+　時間：05:42 HKT｜1 sources
+　連結：https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
+　根據美國德州南區聯邦檢察官辦公室的說法，前美國太空總署 (NASA) 承包商克里斯多福·加西亞 (Christopher Garcia) 在竊取價值超過 4 萬美元的火星探測車輪子後，於週三對竊取政府財產的罪行認罪。加西亞偷走的輪子來自美國太空總署的揮發物調查極地探測車 (Volatiles Investigating Polar Exploratory Rover)。
 
-#4 川普支持國會對輝達執行長黃仁勳的調查
-　時間：06:46 HKT｜3 sources
-　連結：https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
-　川普總統表示，他支持對輝達進行「強而有力、嚴格且簡潔」的調查。輝達的執行長黃仁勳在川普執政期間一直是他的重要盟友，但目前正深陷困境。
+#4 川普對黃仁勳的態度反覆無常——還是他另有打算？
+　時間：02:45 HKT｜1 sources
+　連結：https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
+　美國總統唐納·川普 (Donald Trump) 目前仍力挺正處於困境的輝達 (Nvidia) 執行長黃仁勳 (Jensen Huang)。週五上午，在黃仁勳於參議院銀行委員會接受為期兩天的嚴厲質詢後，川普告訴記者，他在聽證會結束後認為「絕對沒有任何犯罪行為」。就在前一天，
 
-#5 黃仁勳表示：「董事會沒有要求我離開。」
-　時間：01:36 HKT｜2 sources
-　連結：https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/
-　Nvidia 執行長黃仁勳作證表示，他因與一名資深員工有染，違反了公司的行為準則，因此從 Nvidia 辭職。
+#5 據報導，OpenAI 的年化營收徘徊在 500 億美元左右。
+　時間：08:14 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+　據報導，本季營收停滯不前，但公司也表示，其兩款全新 Frontier 車型存在計費問題，廣告營收可能有改善。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
