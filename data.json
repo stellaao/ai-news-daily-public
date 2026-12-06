@@ -1,94 +1,76 @@
 {
-  "date": "2026年12月05日",
-  "generated_at": "2026-12-05T09:00:16.035529+08:00",
+  "date": "2026年12月06日",
+  "generated_at": "2026-12-06T09:00:15.928642+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO ",
-      "published": "2026-12-05T06:57:28+08:00",
-      "published_hkt": "06:57",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+      "published": "2026-12-06T03:49:32+08:00",
+      "published_hkt": "03:49",
       "keywords": [
         "AI/LLM",
-        "Chip",
-        "Apple",
-        "VR/AR"
+        "Security",
+        "VR/AR",
+        "Crypto",
+        "Cloud"
       ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "台積電在亞利桑那州動工興建第五座晶圓廠",
-      "summary_zh": "據 CNBC 和美聯社報導，台積電 (TSMC) 於週五在亞利桑那州動工興建第五座晶圓廠。美國總統唐納·川普與多位科技業領袖一同出席，其中包括前蘋果公司執行長提姆·庫克、超微半導體執行長蘇姿豐、博通執行長陳明輝，以及高通執行長。"
+      "score": 4.0,
+      "cross_sources": 2,
+      "title_zh": "OpenAI 和 Anthropic 在網路加密技術中發現「弱點」",
+      "summary_zh": "OpenAI 和 Anthropic 發布聯合聲明，表示他們分別發現了構成網路安全基礎的加密技術存在弱點。這些缺陷已深植於我們現有加密系統的數學基礎中。兩家公司表示，他們立即向以下機構揭露了這些弱點："
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "published": "2026-12-06T04:22:40+08:00",
+      "published_hkt": "04:22",
+      "keywords": [
+        "AI/LLM",
+        "Security",
+        "VR/AR",
+        "Crypto"
+      ],
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "OpenAI 和 Anthropic 表示，新發現的加密漏洞「並非迫在眉睫的威脅」",
+      "summary_zh": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，該研究顯然引起了聯邦安全機構的警覺。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
-      "published": "2026-12-05T01:53:03+08:00",
-      "published_hkt": "01:53",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
+      "published": "2026-12-06T06:46:47+08:00",
+      "published_hkt": "06:46",
       "keywords": [
         "AI/LLM",
-        "Apple",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Apple 最新入門款 AirPods 今日特價只要 $99",
-      "summary_zh": "黑色星期五來了又走，而我們看到的 AirPods Pro 3 超值優惠也隨之結束。不過，如果你在漫長的購物假期中錯過了購買無線耳機的機會，現在標準版 AirPods 5 在 Amazon、Best Buy 和 Target 均有促銷，售價為 $99（比原價便宜 $30 […]"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
-      "published": "2026-12-05T05:42:36+08:00",
-      "published_hkt": "05:42",
-      "keywords": [
-        "Meta",
         "VR/AR",
         "Space"
       ],
       "score": 2.2,
       "cross_sources": 1,
-      "title_zh": "前 NASA 承包商承認曾試圖在 Facebook 上出售偷來的火星探測車輪子",
-      "summary_zh": "根據美國德州南區聯邦檢察官辦公室的說法，前美國太空總署 (NASA) 承包商克里斯多福·加西亞 (Christopher Garcia) 在竊取價值超過 4 萬美元的火星探測車輪子後，於週三對竊取政府財產的罪行認罪。加西亞偷走的輪子來自美國太空總署的揮發物調查極地探測車 (Volatiles Investigating Polar Exploratory Rover)。"
+      "title_zh": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨負面反應",
+      "summary_zh": "Pioneer Works 是位於布魯克林區紅鉤的非營利藝術場地，在舉辦 Palantir 的節日派對後，面臨強烈的反彈，並被迫道歉。包括 DJ Haram 等駐館藝術家在內的數十位藝術家都公開反對 Pioneer Works。該機構被迫取消其 Press Play li"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
-      "published": "2026-12-05T02:45:03+08:00",
-      "published_hkt": "02:45",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "川普對黃仁勳的態度反覆無常——還是他另有打算？",
-      "summary_zh": "美國總統唐納·川普 (Donald Trump) 目前仍力挺正處於困境的輝達 (Nvidia) 執行長黃仁勳 (Jensen Huang)。週五上午，在黃仁勳於參議院銀行委員會接受為期兩天的嚴厲質詢後，川普告訴記者，他在聽證會結束後認為「絕對沒有任何犯罪行為」。就在前一天，"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "published": "2026-12-05T08:14:47+08:00",
-      "published_hkt": "08:14",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8",
+      "published": "2026-12-06T04:33:04+08:00",
+      "published_hkt": "04:33",
       "keywords": [
         "AI/LLM",
         "Tesla",
@@ -96,117 +78,37 @@
       ],
       "score": 2.2,
       "cross_sources": 1,
-      "title_zh": "據報導，OpenAI 的年化營收徘徊在 500 億美元左右。",
-      "summary_zh": "據報導，本季營收停滯不前，但公司也表示，其兩款全新 Frontier 車型存在計費問題，廣告營收可能有改善。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "published": "2026-12-05T06:07:35+08:00",
-      "published_hkt": "06:07",
-      "keywords": [
-        "Chip",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "published": "2026-12-05T05:02:42+08:00",
-      "published_hkt": "05:02",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "published": "2026-12-05T04:51:06+08:00",
-      "published_hkt": "04:51",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
+      "title_zh": "《要塞英雄》以全新玩法開啟「下一個時代」",
+      "summary_zh": "Epic Games 將再次重啟《要塞英雄》，而該遊戲的「下一個時代」——《要塞英雄：無限》將帶來重大變化。如果您贏得一場大逃殺比賽，您可以使用上一場比賽的裝備出現在另一場即時比賽中。當您進入新一場比賽時，會出現一個 [&#8"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its ",
-      "published": "2026-12-05T07:32:35+08:00",
-      "published_hkt": "07:32",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Drugs aren’t good for everyone",
-      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
-      "published": "2026-12-05T06:57:14+08:00",
-      "published_hkt": "06:57",
-      "keywords": [
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you'v",
-      "published": "2026-12-05T00:00:12+08:00",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instrumen",
+      "published": "2026-12-06T00:00:00+08:00",
       "published_hkt": "00:00",
       "keywords": [
-        "Apple",
+        "Google",
+        "Tesla",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "Telepathic Instruments 共同創辦人 Charl Laubscher 對自己如此依賴 Google 感到「噁心」",
+      "summary_zh": "Charl Laubscher 的知名度不如 Tame Impala 的 Kevin Parker。但若沒有他，就不會有爆紅的 Orchid 合成器。十四年前，Laubscher 創立了設計公司 Love and Money，這最終使他成為 Telepathic Instruments 的共同創辦人。"
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new ",
-      "published": "2026-12-05T00:00:00+08:00",
-      "published_hkt": "00:00",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "published": "2026-12-06T01:00:00+08:00",
+      "published_hkt": "01:00",
       "keywords": [
         "Tesla",
         "VR/AR"
@@ -218,14 +120,30 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "published": "2026-12-05T02:52:15+08:00",
-      "published_hkt": "02:52",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "published": "2026-12-06T00:45:11+08:00",
+      "published_hkt": "00:45",
       "keywords": [
-        "Chip",
-        "Phone"
+        "AI/LLM",
+        "Chip"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "published": "2026-12-06T00:15:00+08:00",
+      "published_hkt": "00:15",
+      "keywords": [
+        "AI/LLM",
+        "Tesla"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -234,13 +152,13 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "published": "2026-12-05T03:27:07+08:00",
-      "published_hkt": "03:27",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
+      "published": "2026-12-06T04:55:57+08:00",
+      "published_hkt": "04:55",
       "keywords": [
-        "Microsoft"
+        "Tesla"
       ],
       "score": 1.4,
       "cross_sources": 1
@@ -249,17 +167,19 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "published": "2026-12-05T06:22:13+08:00",
-      "published_hkt": "06:22",
-      "keywords": [],
-      "score": 1.0,
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "published": "2026-12-06T02:51:03+08:00",
+      "published_hkt": "02:51",
+      "keywords": [
+        "AI/LLM"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 15,
+  "total_en": 10,
   "total_zh": 0
 }

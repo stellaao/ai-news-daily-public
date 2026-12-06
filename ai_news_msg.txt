@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月05日
+  AI 日報 ｜ 2026年12月06日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. TSMC breaks ground on fifth Arizona chipmaking plant
-  2. Apple’s latest entry-level AirPods are on sale for just $99 today
-  3. Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook
+  1. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography
+  2. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+  3. Brooklyn art space faces backlash after hosting Palantir holiday party
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 台積電在亞利桑那州動工興建第五座晶圓廠
-　時間：06:57 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
-　據 CNBC 和美聯社報導，台積電 (TSMC) 於週五在亞利桑那州動工興建第五座晶圓廠。美國總統唐納·川普與多位科技業領袖一同出席，其中包括前蘋果公司執行長提姆·庫克、超微半導體執行長蘇姿豐、博通執行長陳明輝，以及高通執行長。
+#1 OpenAI 和 Anthropic 在網路加密技術中發現「弱點」
+　時間：03:49 HKT｜2 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+　OpenAI 和 Anthropic 發布聯合聲明，表示他們分別發現了構成網路安全基礎的加密技術存在弱點。這些缺陷已深植於我們現有加密系統的數學基礎中。兩家公司表示，他們立即向以下機構揭露了這些弱點：
 
-#2 Apple 最新入門款 AirPods 今日特價只要 $99
-　時間：01:53 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
-　黑色星期五來了又走，而我們看到的 AirPods Pro 3 超值優惠也隨之結束。不過，如果你在漫長的購物假期中錯過了購買無線耳機的機會，現在標準版 AirPods 5 在 Amazon、Best Buy 和 Target 均有促銷，售價為 $99（比原價便宜 $30 […]
+#2 OpenAI 和 Anthropic 表示，新發現的加密漏洞「並非迫在眉睫的威脅」
+　時間：04:22 HKT｜2 sources
+　連結：https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+　OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，該研究顯然引起了聯邦安全機構的警覺。
 
-#3 前 NASA 承包商承認曾試圖在 Facebook 上出售偷來的火星探測車輪子
-　時間：05:42 HKT｜1 sources
-　連結：https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
-　根據美國德州南區聯邦檢察官辦公室的說法，前美國太空總署 (NASA) 承包商克里斯多福·加西亞 (Christopher Garcia) 在竊取價值超過 4 萬美元的火星探測車輪子後，於週三對竊取政府財產的罪行認罪。加西亞偷走的輪子來自美國太空總署的揮發物調查極地探測車 (Volatiles Investigating Polar Exploratory Rover)。
+#3 布魯克林藝術空間在舉辦 Palantir 假日派對後面臨負面反應
+　時間：06:46 HKT｜1 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+　Pioneer Works 是位於布魯克林區紅鉤的非營利藝術場地，在舉辦 Palantir 的節日派對後，面臨強烈的反彈，並被迫道歉。包括 DJ Haram 等駐館藝術家在內的數十位藝術家都公開反對 Pioneer Works。該機構被迫取消其 Press Play li
 
-#4 川普對黃仁勳的態度反覆無常——還是他另有打算？
-　時間：02:45 HKT｜1 sources
-　連結：https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
-　美國總統唐納·川普 (Donald Trump) 目前仍力挺正處於困境的輝達 (Nvidia) 執行長黃仁勳 (Jensen Huang)。週五上午，在黃仁勳於參議院銀行委員會接受為期兩天的嚴厲質詢後，川普告訴記者，他在聽證會結束後認為「絕對沒有任何犯罪行為」。就在前一天，
+#4 《要塞英雄》以全新玩法開啟「下一個時代」
+　時間：04:33 HKT｜1 sources
+　連結：https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
+　Epic Games 將再次重啟《要塞英雄》，而該遊戲的「下一個時代」——《要塞英雄：無限》將帶來重大變化。如果您贏得一場大逃殺比賽，您可以使用上一場比賽的裝備出現在另一場即時比賽中。當您進入新一場比賽時，會出現一個 [&#8
 
-#5 據報導，OpenAI 的年化營收徘徊在 500 億美元左右。
-　時間：08:14 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-　據報導，本季營收停滯不前，但公司也表示，其兩款全新 Frontier 車型存在計費問題，廣告營收可能有改善。
+#5 Telepathic Instruments 共同創辦人 Charl Laubscher 對自己如此依賴 Google 感到「噁心」
+　時間：00:00 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview
+　Charl Laubscher 的知名度不如 Tame Impala 的 Kevin Parker。但若沒有他，就不會有爆紅的 Orchid 合成器。十四年前，Laubscher 創立了設計公司 Love and Money，這最終使他成為 Telepathic Instruments 的共同創辦人。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
