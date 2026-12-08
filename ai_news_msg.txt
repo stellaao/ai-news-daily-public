@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月07日
+  AI 日報 ｜ 2026年12月08日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
-  2. Apple could build an App Store for AI agents
-  3. Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+  1. Kindle books are getting author commentaries
+  2. Kindle books are getting their own version of a director’s commentary with ‘Author Notes’
+  3. Lego is beginning to ship 3D-printed parts, like this working clock gearbox
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Pangram 執行長表示，我們不應「假裝」其 AI 偵測器「萬無一失」
-　時間：00:32 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
-　就連 Pangram 的執行長 Max Spero 也認為，將新創公司的 AI 偵測工具視為「萬無一失」是個錯誤。
+#1 Kindle 書籍將提供作者評論
+　時間：03:58 HKT｜2 sources
+　連結：https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries
+　Amazon 的全新「作者備註」功能會在你的 Kindle 書籍中顯示作者的評論，例如他們最喜歡的引文，或某個場景的靈感來源。已經有作者備註的幾本書包括柯琳·胡佛 (Colleen Hoover) 的《真理》(Verity)、亞歷克斯·麥可迪斯 (Alex Michaelides) 的《沉默的病人》(The Silent Patient)、保羅·科埃略 (Paulo Coelho) 的《煉金術士》(The Alchemist) 和
 
-#2 Apple 可能會為 AI 代理程式建立 App Store
-　時間：03:11 HKT｜1 sources
-　連結：https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
-　我們知道 Apple 正全力以赴將 Siri 打造成一個具備完整自主性的 AI 聊天機器人，並正努力將其與第三方服務整合。先前曾有傳言指出，這些第三方擴充功能可能會在 App Store 中擁有專屬的區塊。但彭博社的 Mark Gurman 最近指出，該公司可能……
+#2 Kindle 書籍將推出自己的「導演評論」版本，名為「作者備註」
+　時間：00:46 HKT｜2 sources
+　連結：https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/
+　科琳·胡佛 (Colleen Hoover) 是採用 Kindle 全新「作者備註」功能的作家之一，該功能讓讀者深入瞭解他們喜愛的書籍。
 
-#3 氛圍編碼新創公司 Anything 在達到 1 億美元估值一年後關閉其 AI 應用程式建置工具
-　時間：05:42 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
-　Anything 建議其應用程式開發客戶改用競爭對手 Replit。
+#3 樂高開始出貨 3D 列印零件，例如這款可運作的時鐘齒輪箱
+　時間：08:40 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
+　樂高智慧積木可能不是樂高集團今年推出的真正科技奇蹟。該公司正開始生產含有微型運作機制的新款樂高積木，據報導，這些積木是透過 3D 列印技術，以塑膠材質製成，並使用雷射將其熔合在一起！今天，該公司揭曉了第三款產品。
 
-#4 TechCrunch Mobility：Motional 執行長談論 Zoox、人工智慧 (AI) 以及現代汽車在推動自動駕駛計程車發展方面的角色
-　時間：01:05 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/
-　歡迎再次來到 TechCrunch Mobility，這是您瞭解未來交通發展的平台，現在更著重於探討 AI 在其中扮演的角色。
+#4 已確認：宏碁與百思買 (Best Buy) 的 1,300 美元掌上型電競主機價格實在太誘人了，以至於難以置信
+　時間：07:51 HKT｜1 sources
+　連結：https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
+　您是否對能以 1,300 美元的價格從宏碁買到當今最佳的掌機遊戲處理器感到興奮，而不是花 1,800 美元購買配備 Intel G3 Extreme 的微星掌機？恐怕這是不可能的。事實證明，只有宏碁首批出貨的 Acer Predator Atlas 8 售罄。
 
-#5 CD 的幕後功臣已逝
-　時間：02:25 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
-　早在 1964 年，詹姆斯·T·羅素 (James T. Russell) 就構想出用光束取代唱針，並以數位方式儲存音樂的構想。他甚至開發了一種錯誤校正流程，可以回溯數位編碼的音樂，並消除破裂和爆音。與 CD 不同，他所研發的光學音樂版本
+#5 以下是 NASA 新的羅曼太空望遠鏡拍攝的首批照片。
+　時間：07:46 HKT｜1 sources
+　連結：https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos
+　美國太空總署 (NASA) 發布了南希·格雷斯·羅曼太空望遠鏡 (Nancy Grace Roman Space Telescope) 的前七張影像。該望遠鏡於 8 月發射，用於研究系外行星、暗物質和暗能量。這些影像包括一張銀河系中心的 100 億像素影像、一張船底座星雲複合體的「10 億像素影像」，以及「有史以來第一張高解析度
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
