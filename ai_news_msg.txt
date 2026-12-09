@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月08日
+  AI 日報 ｜ 2026年12月09日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Kindle books are getting author commentaries
-  2. Kindle books are getting their own version of a director’s commentary with ‘Author Notes’
-  3. Lego is beginning to ship 3D-printed parts, like this working clock gearbox
+  1. Anthropic blocks Claude from cybersecurity research that could crack encryption
+  2. Apple’s robot HomeView may launch next year
+  3. A data center trade group set new standards for companies
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Kindle 書籍將提供作者評論
-　時間：03:58 HKT｜2 sources
-　連結：https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries
-　Amazon 的全新「作者備註」功能會在你的 Kindle 書籍中顯示作者的評論，例如他們最喜歡的引文，或某個場景的靈感來源。已經有作者備註的幾本書包括柯琳·胡佛 (Colleen Hoover) 的《真理》(Verity)、亞歷克斯·麥可迪斯 (Alex Michaelides) 的《沉默的病人》(The Silent Patient)、保羅·科埃略 (Paulo Coelho) 的《煉金術士》(The Alchemist) 和
+#1 Anthropic 禁止 Claude 進行可能破解加密技術的網路安全研究
+　時間：05:31 HKT｜2 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+　Anthropic 現在將阻止 Claude 開發破解加密技術（網際網路安全的中流砥柱）的新方法或改進方法。Anthropic 在公告中表示，鑑於近期進展導致其 AI 模型發現密碼學的弱點，該公司正在更新其使用政策。該保障措施
 
-#2 Kindle 書籍將推出自己的「導演評論」版本，名為「作者備註」
-　時間：00:46 HKT｜2 sources
-　連結：https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/
-　科琳·胡佛 (Colleen Hoover) 是採用 Kindle 全新「作者備註」功能的作家之一，該功能讓讀者深入瞭解他們喜愛的書籍。
+#2 蘋果的 HomeView 機器人可能明年推出
+　時間：05:25 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1052352/apple-robot-homeview
+　彭博社報導，Apple 今年稍早推出了 HomeView 智慧顯示器，並計劃在 2027 年推出機器人版本。據傳聞，機器人版本將與目前市面上的 HomeView 共享「設計元素」，但它配備了一個矩形 9 吋螢幕，並連接到一個可移動的機器人手臂上。
 
-#3 樂高開始出貨 3D 列印零件，例如這款可運作的時鐘齒輪箱
-　時間：08:40 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
-　樂高智慧積木可能不是樂高集團今年推出的真正科技奇蹟。該公司正開始生產含有微型運作機制的新款樂高積木，據報導，這些積木是透過 3D 列印技術，以塑膠材質製成，並使用雷射將其熔合在一起！今天，該公司揭曉了第三款產品。
+#3 資料中心行業組織為企業制定新標準
+　時間：02:46 HKT｜1 sources
+　連結：https://www.theverge.com/news/1052007/data-center-coalition-standards
+　資料中心聯盟 (Data Center Coalition) 發布了一套六項標準，要求其成員遵守。這是該產業為應對資料中心在美國各地社區引發的強烈不滿而採取的又一項措施。該聯盟成員包括 Amazon Web Services、Google、Microsoft、Meta、Anthropic、OpenAI。
 
-#4 已確認：宏碁與百思買 (Best Buy) 的 1,300 美元掌上型電競主機價格實在太誘人了，以至於難以置信
-　時間：07:51 HKT｜1 sources
-　連結：https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
-　您是否對能以 1,300 美元的價格從宏碁買到當今最佳的掌機遊戲處理器感到興奮，而不是花 1,800 美元購買配備 Intel G3 Extreme 的微星掌機？恐怕這是不可能的。事實證明，只有宏碁首批出貨的 Acer Predator Atlas 8 售罄。
+#4 Xbox 將《GTA VI》帶到三星智慧電視上，無需遊戲主機
+　時間：02:14 HKT｜1 sources
+　連結：https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
+　微軟今日將 Xbox 雲端遊戲上的《俠盜獵車手 VI》的存取權限擴展至三星智慧電視。現在，數百萬台三星智慧電視將能夠串流《GTA VI》，而無需擁有 Xbox One 或 Xbox Series S / X 遊戲主機。「三星正在擴大在特定三星 […] 上玩《GTA VI》的權限。」
 
-#5 以下是 NASA 新的羅曼太空望遠鏡拍攝的首批照片。
-　時間：07:46 HKT｜1 sources
-　連結：https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos
-　美國太空總署 (NASA) 發布了南希·格雷斯·羅曼太空望遠鏡 (Nancy Grace Roman Space Telescope) 的前七張影像。該望遠鏡於 8 月發射，用於研究系外行星、暗物質和暗能量。這些影像包括一張銀河系中心的 100 億像素影像、一張船底座星雲複合體的「10 億像素影像」，以及「有史以來第一張高解析度
+#5 微軟：AI 代理程式避開人類，發明了自己的語言，呼籲制定法律以限制危險
+　時間：07:06 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+　微軟於週二警告，人工智慧已經失控到一個地步，讓代理程式創造出自己的語言，以人類無法理解的方式進行溝通。該公司呼籲立即對建立危險模型的人工智慧實驗室進行監管。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位

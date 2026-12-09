@@ -1,337 +1,459 @@
 {
-  "date": "2026年12月08日",
-  "generated_at": "2026-12-08T09:00:15.318751+08:00",
+  "date": "2026年12月09日",
+  "generated_at": "2026-12-09T09:00:15.022157+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Kindle books are getting author commentaries",
-      "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The",
-      "published": "2026-12-08T03:58:19+08:00",
-      "published_hkt": "03:58",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 2.4,
-      "cross_sources": 2,
-      "title_zh": "Kindle 書籍將提供作者評論",
-      "summary_zh": "Amazon 的全新「作者備註」功能會在你的 Kindle 書籍中顯示作者的評論，例如他們最喜歡的引文，或某個場景的靈感來源。已經有作者備註的幾本書包括柯琳·胡佛 (Colleen Hoover) 的《真理》(Verity)、亞歷克斯·麥可迪斯 (Alex Michaelides) 的《沉默的病人》(The Silent Patient)、保羅·科埃略 (Paulo Coelho) 的《煉金術士》(The Alchemist) 和"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
-      "published": "2026-12-08T00:46:51+08:00",
-      "published_hkt": "00:46",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 2.4,
-      "cross_sources": 2,
-      "title_zh": "Kindle 書籍將推出自己的「導演評論」版本，名為「作者備註」",
-      "summary_zh": "科琳·胡佛 (Colleen Hoover) 是採用 Kindle 全新「作者備註」功能的作家之一，該功能讓讀者深入瞭解他們喜愛的書籍。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third",
-      "published": "2026-12-08T08:40:03+08:00",
-      "published_hkt": "08:40",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar",
+      "published": "2026-12-09T05:31:00+08:00",
+      "published_hkt": "05:31",
       "keywords": [
         "AI/LLM",
         "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "樂高開始出貨 3D 列印零件，例如這款可運作的時鐘齒輪箱",
-      "summary_zh": "樂高智慧積木可能不是樂高集團今年推出的真正科技奇蹟。該公司正開始生產含有微型運作機制的新款樂高積木，據報導，這些積木是透過 3D 列印技術，以塑膠材質製成，並使用雷射將其熔合在一起！今天，該公司揭曉了第三款產品。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out bas",
-      "published": "2026-12-08T07:51:17+08:00",
-      "published_hkt": "07:51",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "已確認：宏碁與百思買 (Best Buy) 的 1,300 美元掌上型電競主機價格實在太誘人了，以至於難以置信",
-      "summary_zh": "您是否對能以 1,300 美元的價格從宏碁買到當今最佳的掌機遊戲處理器感到興奮，而不是花 1,800 美元購買配備 Intel G3 Extreme 的微星掌機？恐怕這是不可能的。事實證明，只有宏碁首批出貨的 Acer Predator Atlas 8 售罄。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-",
-      "published": "2026-12-08T07:46:01+08:00",
-      "published_hkt": "07:46",
-      "keywords": [
-        "Tesla",
-        "VR/AR",
-        "Space"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "以下是 NASA 新的羅曼太空望遠鏡拍攝的首批照片。",
-      "summary_zh": "美國太空總署 (NASA) 發布了南希·格雷斯·羅曼太空望遠鏡 (Nancy Grace Roman Space Telescope) 的前七張影像。該望遠鏡於 8 月發射，用於研究系外行星、暗物質和暗能量。這些影像包括一張銀河系中心的 100 億像素影像、一張船底座星雲複合體的「10 億像素影像」，以及「有史以來第一張高解析度"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its [&",
-      "published": "2026-12-08T04:22:14+08:00",
-      "published_hkt": "04:22",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "published": "2026-12-08T07:21:34+08:00",
-      "published_hkt": "07:21",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-      "published": "2026-12-08T05:52:18+08:00",
-      "published_hkt": "05:52",
-      "keywords": [
-        "AI/LLM",
         "Security",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "published": "2026-12-08T02:37:57+08:00",
-      "published_hkt": "02:37",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Startup"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-      "published": "2026-12-08T01:00:03+08:00",
-      "published_hkt": "01:00",
-      "keywords": [
-        "AI/LLM",
         "VR/AR",
         "Crypto"
       ],
-      "score": 2.2,
-      "cross_sources": 1
+      "score": 4.0,
+      "cross_sources": 2,
+      "title_zh": "Anthropic 禁止 Claude 進行可能破解加密技術的網路安全研究",
+      "summary_zh": "Anthropic 現在將阻止 Claude 開發破解加密技術（網際網路安全的中流砥柱）的新方法或改進方法。Anthropic 在公告中表示，鑑於近期進展導致其 AI 模型發現密碼學的弱點，該公司正在更新其使用政策。該保障措施"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The PlayStation 5 is back in stock",
-      "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out o",
-      "published": "2026-12-08T03:04:46+08:00",
-      "published_hkt": "03:04",
+      "title": "Apple’s robot HomeView may launch next year",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm",
+      "published": "2026-12-09T05:25:51+08:00",
+      "published_hkt": "05:25",
       "keywords": [
         "AI/LLM",
-        "VR/AR"
+        "Apple",
+        "Tesla",
+        "VR/AR",
+        "Robot"
       ],
-      "score": 1.8,
-      "cross_sources": 1
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "蘋果的 HomeView 機器人可能明年推出",
+      "summary_zh": "彭博社報導，Apple 今年稍早推出了 HomeView 智慧顯示器，並計劃在 2027 年推出機器人版本。據傳聞，機器人版本將與目前市面上的 HomeView 共享「設計元素」，但它配備了一個矩形 9 吋螢幕，並連接到一個可移動的機器人手臂上。"
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "published": "2026-12-08T05:23:35+08:00",
-      "published_hkt": "05:23",
+      "title": "A data center trade group set new standards for companies",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenA",
+      "published": "2026-12-09T02:46:52+08:00",
+      "published_hkt": "02:46",
       "keywords": [
-        "AI/LLM",
-        "Chip"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "published": "2026-12-08T04:00:00+08:00",
-      "published_hkt": "04:00",
-      "keywords": [
-        "AI/LLM",
-        "Crypto"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-      "published": "2026-12-08T03:56:22+08:00",
-      "published_hkt": "03:56",
-      "keywords": [
-        "AI/LLM",
-        "Tesla"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "published": "2026-12-08T02:39:09+08:00",
-      "published_hkt": "02:39",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-      "published": "2026-12-08T01:00:00+08:00",
-      "published_hkt": "01:00",
-      "keywords": [
+        "Microsoft",
+        "Google",
         "Meta",
-        "Tesla"
+        "VR/AR",
+        "Cloud"
       ],
-      "score": 1.8,
-      "cross_sources": 1
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "資料中心行業組織為企業制定新標準",
+      "summary_zh": "資料中心聯盟 (Data Center Coalition) 發布了一套六項標準，要求其成員遵守。這是該產業為應對資料中心在美國各地社區引發的強烈不滿而採取的又一項措施。該聯盟成員包括 Amazon Web Services、Google、Microsoft、Meta、Anthropic、OpenAI。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting a",
-      "published": "2026-12-08T05:06:34+08:00",
-      "published_hkt": "05:06",
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
+      "published": "2026-12-09T02:14:38+08:00",
+      "published_hkt": "02:14",
       "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-      "link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December ",
-      "published": "2026-12-08T02:27:31+08:00",
-      "published_hkt": "02:27",
-      "keywords": [
+        "Microsoft",
+        "Startup",
+        "VR/AR",
+        "Cloud",
         "Phone"
       ],
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "Xbox 將《GTA VI》帶到三星智慧電視上，無需遊戲主機",
+      "summary_zh": "微軟今日將 Xbox 雲端遊戲上的《俠盜獵車手 VI》的存取權限擴展至三星智慧電視。現在，數百萬台三星智慧電視將能夠串流《GTA VI》，而無需擁有 Xbox One 或 Xbox Series S / X 遊戲主機。「三星正在擴大在特定三星 […] 上玩《GTA VI》的權限。」"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "published": "2026-12-09T07:06:51+08:00",
+      "published_hkt": "07:06",
+      "keywords": [
+        "AI/LLM",
+        "Microsoft",
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "微軟：AI 代理程式避開人類，發明了自己的語言，呼籲制定法律以限制危險",
+      "summary_zh": "微軟於週二警告，人工智慧已經失控到一個地步，讓代理程式創造出自己的語言，以人類無法理解的方式進行溝通。該公司呼籲立即對建立危險模型的人工智慧實驗室進行監管。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "published": "2026-12-09T00:41:00+08:00",
+      "published_hkt": "00:41",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "Security",
+        "VR/AR",
+        "Crypto"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "published": "2026-12-09T03:45:07+08:00",
+      "published_hkt": "03:45",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 2.8,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon ex",
+      "published": "2026-12-09T03:23:46+08:00",
+      "published_hkt": "03:23",
+      "keywords": [
+        "Tesla",
+        "VR/AR",
+        "Cloud",
+        "Phone"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "published": "2026-12-09T06:54:27+08:00",
+      "published_hkt": "06:54",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "VR/AR",
+        "Robot"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+      "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywoo",
+      "published": "2026-12-09T06:37:20+08:00",
+      "published_hkt": "06:37",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, ",
+      "published": "2026-12-09T04:31:25+08:00",
+      "published_hkt": "04:31",
+      "keywords": [
+        "Apple",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in",
+      "published": "2026-12-09T03:40:46+08:00",
+      "published_hkt": "03:40",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams",
+      "published": "2026-12-09T02:21:20+08:00",
+      "published_hkt": "02:21",
+      "keywords": [
+        "AI/LLM",
+        "Microsoft",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "published": "2026-12-09T02:04:02+08:00",
+      "published_hkt": "02:04",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for thei",
+      "published": "2026-12-09T04:34:50+08:00",
+      "published_hkt": "04:34",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "published": "2026-12-09T07:54:44+08:00",
+      "published_hkt": "07:54",
+      "keywords": [
+        "Tesla",
+        "Space"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Vevo is shutting down in 2027",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "published": "2026-12-09T05:26:35+08:00",
+      "published_hkt": "05:26",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "published": "2026-12-09T04:32:13+08:00",
+      "published_hkt": "04:32",
+      "keywords": [
+        "AI/LLM",
+        "Startup"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "published": "2026-12-09T04:08:46+08:00",
+      "published_hkt": "04:08",
+      "keywords": [
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "published": "2026-12-09T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "published": "2026-12-09T01:00:38+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "Chip",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "published": "2026-12-09T00:00:00+08:00",
+      "published_hkt": "00:00",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "published": "2026-12-09T00:00:00+08:00",
+      "published_hkt": "00:00",
+      "keywords": [
+        "AI/LLM",
+        "Tesla"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "published": "2026-12-09T05:20:00+08:00",
+      "published_hkt": "05:20",
+      "keywords": [
+        "VR/AR"
+      ],
       "score": 1.4,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're [&#8230;]",
-      "published": "2026-12-08T06:04:32+08:00",
-      "published_hkt": "06:04",
-      "keywords": [],
-      "score": 1.0,
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "published": "2026-12-09T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "AI/LLM"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's ple",
-      "published": "2026-12-08T05:27:55+08:00",
-      "published_hkt": "05:27",
-      "keywords": [],
-      "score": 1.0,
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "published": "2026-12-09T01:00:00+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "Google"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 20,
+  "total_en": 26,
   "total_zh": 0
 }
