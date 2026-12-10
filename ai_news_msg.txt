@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月09日
+  AI 日報 ｜ 2026年12月10日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Anthropic blocks Claude from cybersecurity research that could crack encryption
-  2. Apple’s robot HomeView may launch next year
-  3. A data center trade group set new standards for companies
+  1. Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
+  2. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
+  3. AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Anthropic 禁止 Claude 進行可能破解加密技術的網路安全研究
-　時間：05:31 HKT｜2 sources
-　連結：https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
-　Anthropic 現在將阻止 Claude 開發破解加密技術（網際網路安全的中流砥柱）的新方法或改進方法。Anthropic 在公告中表示，鑑於近期進展導致其 AI 模型發現密碼學的弱點，該公司正在更新其使用政策。該保障措施
+#1 億萬富翁投資人查麥斯·帕里哈皮蒂亞 (Chamath Palihapitiya) 認為亞利桑那州將成為下一個 AI 資料中心熱點
+　時間：00:30 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/
+　查麥斯·帕里哈皮提亞 (Chamath Palihapitiya) 和安妮塔·維瑪-拉利安 (Anita Verma-Lallian) 正在押上數億美元，賭亞利桑那州將成為下一個人工智慧基礎設施中心，因為電力限制和社區反對正威脅著全國各地資料中心的發展。
 
-#2 蘋果的 HomeView 機器人可能明年推出
-　時間：05:25 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1052352/apple-robot-homeview
-　彭博社報導，Apple 今年稍早推出了 HomeView 智慧顯示器，並計劃在 2027 年推出機器人版本。據傳聞，機器人版本將與目前市面上的 HomeView 共享「設計元素」，但它配備了一個矩形 9 吋螢幕，並連接到一個可移動的機器人手臂上。
+#2 Matthew Prince 的安全警告讓 X 捲入加密貨幣與 Cloudflare 的對立
+　時間：02:20 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
+　Cloudflare 執行長 Matthew Prince 在 X 上引發軒然大波，由於他模糊地暗示比特幣存在安全漏洞，導致加密貨幣社群對他群起撻伐。週二，Prince 引用並轉發了 X 用戶 Sami Ferahi 的貼文。Ferahi 抨擊比特幣持有者，指責他們天真，未能採取……
 
-#3 資料中心行業組織為企業制定新標準
-　時間：02:46 HKT｜1 sources
-　連結：https://www.theverge.com/news/1052007/data-center-coalition-standards
-　資料中心聯盟 (Data Center Coalition) 發布了一套六項標準，要求其成員遵守。這是該產業為應對資料中心在美國各地社區引發的強烈不滿而採取的又一項措施。該聯盟成員包括 Amazon Web Services、Google、Microsoft、Meta、Anthropic、OpenAI。
+#3 AI 搜尋新創公司 Exa 以 70 億美元的估值籌集了 5 億美元，在 7 個月內增長了 3 倍
+　時間：03:11 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
+　在七個月內籌集了 7.5 億美元後，專為 AI 代理程式打造的搜尋引擎 Exa 現在表示，其新使命是「整理世界上所有的資訊」，這與 Google 早期的使命非常相似。
 
-#4 Xbox 將《GTA VI》帶到三星智慧電視上，無需遊戲主機
-　時間：02:14 HKT｜1 sources
-　連結：https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
-　微軟今日將 Xbox 雲端遊戲上的《俠盜獵車手 VI》的存取權限擴展至三星智慧電視。現在，數百萬台三星智慧電視將能夠串流《GTA VI》，而無需擁有 Xbox One 或 Xbox Series S / X 遊戲主機。「三星正在擴大在特定三星 […] 上玩《GTA VI》的權限。」
+#4 隨著 Google 推出 AI 代理程式「minis」，Meta 的 Muse 也登陸 Messenger
+　時間：01:50 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+　這次擴展將以一種人們已經熟悉的形式 (即通訊應用程式) 來讓更多人認識 Muse，而不是要求他們下載另一個應用程式，只為了使用 AI 助理。
 
-#5 微軟：AI 代理程式避開人類，發明了自己的語言，呼籲制定法律以限制危險
-　時間：07:06 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
-　微軟於週二警告，人工智慧已經失控到一個地步，讓代理程式創造出自己的語言，以人類無法理解的方式進行溝通。該公司呼籲立即對建立危險模型的人工智慧實驗室進行監管。
+#5 ChatGPT 再度成為 Apple 在美國下載次數最多的免費 iPhone 應用程式
+　時間：01:47 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+　ChatGPT 之後是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
