@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月10日
+  AI 日報 ｜ 2026年12月11日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
-  2. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
-  3. AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months
+  1. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
+  2. The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude
+  3. The FCC has failed to whack DJI’s latest mole
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 億萬富翁投資人查麥斯·帕里哈皮蒂亞 (Chamath Palihapitiya) 認為亞利桑那州將成為下一個 AI 資料中心熱點
-　時間：00:30 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/
-　查麥斯·帕里哈皮提亞 (Chamath Palihapitiya) 和安妮塔·維瑪-拉利安 (Anita Verma-Lallian) 正在押上數億美元，賭亞利桑那州將成為下一個人工智慧基礎設施中心，因為電力限制和社區反對正威脅著全國各地資料中心的發展。
+#1 黃仁勳表示，Nvidia 將「保留」人工智慧雲端系統的所有權，以打擊晶片走私行為。
+　時間：05:28 HKT｜2 sources
+　連結：https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+　Nvidia 執行長黃仁勳表示，該公司將採行新的合規政策，以因應對晶片走私的疑慮。黃仁勳在為美國眾議院情報委員會閉門聽證會準備的講話中表示，Nvidia 將「保留」其向該地區供應的電腦系統的「所有權」。
 
-#2 Matthew Prince 的安全警告讓 X 捲入加密貨幣與 Cloudflare 的對立
-　時間：02:20 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
-　Cloudflare 執行長 Matthew Prince 在 X 上引發軒然大波，由於他模糊地暗示比特幣存在安全漏洞，導致加密貨幣社群對他群起撻伐。週二，Prince 引用並轉發了 X 用戶 Sami Ferahi 的貼文。Ferahi 抨擊比特幣持有者，指責他們天真，未能採取……
+#2 HomeView 的首次重大更新讓您能夠與 ChatGPT 和 Claude 等 AI 助理聊天
+　時間：05:59 HKT｜1 sources
+　連結：https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+　根據 9to5Mac 的報導，Apple 現在讓 HomeView 使用者能夠與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人對話。這要歸功於今天推出的 HomeView 軟體版本 27.3，這是最近發布的智慧顯示器的首次重大軟體更新。作為更新的一部分，「支援的第三方
 
-#3 AI 搜尋新創公司 Exa 以 70 億美元的估值籌集了 5 億美元，在 7 個月內增長了 3 倍
-　時間：03:11 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
-　在七個月內籌集了 7.5 億美元後，專為 AI 代理程式打造的搜尋引擎 Exa 現在表示，其新使命是「整理世界上所有的資訊」，這與 Google 早期的使命非常相似。
+#3 聯邦通訊委員會 (FCC) 未能揪出大疆 (DJI) 的最新內鬼
+　時間：04:00 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban
+　今年夏天，Xtra 這家幾乎沒有對 DJI 相機進行偽裝的公司似乎即將遭到美國政府的打擊。7 月，在聯邦通訊委員會 (FCC) 發起調查後，Xtra 突然取消了所有經過改裝的 DJI Pocket 4P 預購訂單，部分原因是基於我們的報導，指出 Xtra 並未
 
-#4 隨著 Google 推出 AI 代理程式「minis」，Meta 的 Muse 也登陸 Messenger
-　時間：01:50 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
-　這次擴展將以一種人們已經熟悉的形式 (即通訊應用程式) 來讓更多人認識 Muse，而不是要求他們下載另一個應用程式，只為了使用 AI 助理。
+#4 微軟 Xbox Series X 25 週年紀念版再次開放受邀購買
+　時間：01:55 HKT｜1 sources
+　連結：https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability
+　微軟正以透明綠色的遊戲設備慶祝 Xbox 成立 25 週年，這款設備讓人回想起最初的 Xbox。然而，最受歡迎的產品無疑是特別版的 Xbox Series X。幸運的是，您現在又有機會獲得這款限量版遊戲主機——全球僅有 25,000 台。
 
-#5 ChatGPT 再度成為 Apple 在美國下載次數最多的免費 iPhone 應用程式
-　時間：01:47 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
-　ChatGPT 之後是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。
+#5 發起網路抹黑活動不應該這麼容易
+　時間：07:08 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+　比特幣支持者與 CloudFlare 在 X 上的怪異爭端已產生一些現實影響。製造這種恐慌真的不應該這麼容易。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
