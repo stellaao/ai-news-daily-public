@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月11日
+  AI 日報 ｜ 2026年12月12日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-  2. The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude
-  3. The FCC has failed to whack DJI’s latest mole
+  1. Google’s SynthID Detector is checking for C2PA metadata now
+  2. SpaceX-inspired heat pump startup raises $320M to cool data centers
+  3. Resident Evil Requiem is half off for the first time for a few more hours
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 黃仁勳表示，Nvidia 將「保留」人工智慧雲端系統的所有權，以打擊晶片走私行為。
-　時間：05:28 HKT｜2 sources
-　連結：https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-　Nvidia 執行長黃仁勳表示，該公司將採行新的合規政策，以因應對晶片走私的疑慮。黃仁勳在為美國眾議院情報委員會閉門聽證會準備的講話中表示，Nvidia 將「保留」其向該地區供應的電腦系統的「所有權」。
+#1 Google 的 SynthID 偵測器正在檢查 C2PA 中繼資料
+　時間：07:13 HKT｜1 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+　現在，Google 的 SynthID 偵測器也能辨識 C2PA 內容憑證，以標記更多由 AI 生成或經過 AI 編輯的媒體，並提供其製作方式的背景資訊。SynthID 是 Google 開發的水印技術，可以指出上傳的內容是否由 AI 製作或編輯，但它僅支援
 
-#2 HomeView 的首次重大更新讓您能夠與 ChatGPT 和 Claude 等 AI 助理聊天
-　時間：05:59 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
-　根據 9to5Mac 的報導，Apple 現在讓 HomeView 使用者能夠與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人對話。這要歸功於今天推出的 HomeView 軟體版本 27.3，這是最近發布的智慧顯示器的首次重大軟體更新。作為更新的一部分，「支援的第三方
+#2 受 SpaceX 啟發的熱泵新創公司籌集 3.2 億美元，用於為資料中心降溫
+　時間：00:10 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+　Karman 表示，其 HPU 能傳導 10 兆瓦的熱能，可取代五台傳統冷水機，且耗電量減少 10%。
 
-#3 聯邦通訊委員會 (FCC) 未能揪出大疆 (DJI) 的最新內鬼
+#3 《惡靈古堡：安魂曲》首次半價優惠，只剩幾個小時了
 　時間：04:00 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban
-　今年夏天，Xtra 這家幾乎沒有對 DJI 相機進行偽裝的公司似乎即將遭到美國政府的打擊。7 月，在聯邦通訊委員會 (FCC) 發起調查後，Xtra 突然取消了所有經過改裝的 DJI Pocket 4P 預購訂單，部分原因是基於我們的報導，指出 Xtra 並未
+　連結：https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox
+　「我會等到遊戲特價再買」的玩家終於可以玩到 Capcom 推出的精彩遊戲《惡靈古堡：終焉之刻》了，因為這款遊戲現在正以超低折扣價販售，優惠將持續至美國東部時間晚上 8 點。原價 $69.99，在 Amazon 上 PlayStation 5、Xbox Series X 和 Nintendo Switch 2（遊戲卡匣）的版本現正以 $34.99 的價格販售，對
 
-#4 微軟 Xbox Series X 25 週年紀念版再次開放受邀購買
-　時間：01:55 HKT｜1 sources
-　連結：https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability
-　微軟正以透明綠色的遊戲設備慶祝 Xbox 成立 25 週年，這款設備讓人回想起最初的 Xbox。然而，最受歡迎的產品無疑是特別版的 Xbox Series X。幸運的是，您現在又有機會獲得這款限量版遊戲主機——全球僅有 25,000 台。
+#4 這是微軟全新的 Windows 11 桌布
+　時間：02:10 HKT｜1 sources
+　連結：https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper
+　本月稍早，我曾透露微軟正計畫更換 Windows 11 的預設桌布，而這款作業系統自首次亮相以來已過了五年。今天，Microsoft 展示了其全新的 Windows 11 桌布系列，其中一系列設計將取代目前預設的「綻放」桌布。
 
-#5 發起網路抹黑活動不應該這麼容易
-　時間：07:08 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
-　比特幣支持者與 CloudFlare 在 X 上的怪異爭端已產生一些現實影響。製造這種恐慌真的不應該這麼容易。
+#5 SpaceX 正在其資料中心周圍建造一道 64 英尺高的圍牆。這能阻止投訴嗎？
+　時間：04:57 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+　SpaceX 的 Colossus 資料中心成為訴訟的對象，指控其造成噪音擾寧。也許蓋一堵牆就能解決問題？
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
