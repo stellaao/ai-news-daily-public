@@ -1,205 +1,116 @@
 {
-  "date": "2026年12月12日",
-  "generated_at": "2026-12-12T09:00:14.175578+08:00",
+  "date": "2026年12月13日",
+  "generated_at": "2026-12-13T09:00:14.046353+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
-      "published": "2026-12-12T07:13:05+08:00",
-      "published_hkt": "07:13",
-      "keywords": [
-        "AI/LLM",
-        "Google",
-        "Meta",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 3.0,
-      "cross_sources": 1,
-      "title_zh": "Google 的 SynthID 偵測器正在檢查 C2PA 中繼資料",
-      "summary_zh": "現在，Google 的 SynthID 偵測器也能辨識 C2PA 內容憑證，以標記更多由 AI 生成或經過 AI 編輯的媒體，並提供其製作方式的背景資訊。SynthID 是 Google 開發的水印技術，可以指出上傳的內容是否由 AI 製作或編輯，但它僅支援"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "published": "2026-12-12T00:10:27+08:00",
-      "published_hkt": "00:10",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR",
-        "Space",
-        "Cloud"
-      ],
-      "score": 3.0,
-      "cross_sources": 1,
-      "title_zh": "受 SpaceX 啟發的熱泵新創公司籌集 3.2 億美元，用於為資料中心降溫",
-      "summary_zh": "Karman 表示，其 HPU 能傳導 10 兆瓦的熱能，可取代五台傳統冷水機，且耗電量減少 10%。"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for ",
-      "published": "2026-12-12T04:00:00+08:00",
-      "published_hkt": "04:00",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
+      "published": "2026-12-13T03:13:02+08:00",
+      "published_hkt": "03:13",
       "keywords": [
         "AI/LLM",
         "Tesla",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "《惡靈古堡：安魂曲》首次半價優惠，只剩幾個小時了",
-      "summary_zh": "「我會等到遊戲特價再買」的玩家終於可以玩到 Capcom 推出的精彩遊戲《惡靈古堡：終焉之刻》了，因為這款遊戲現在正以超低折扣價販售，優惠將持續至美國東部時間晚上 8 點。原價 $69.99，在 Amazon 上 PlayStation 5、Xbox Series X 和 Nintendo Switch 2（遊戲卡匣）的版本現正以 $34.99 的價格販售，對"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "This is Microsoft’s new Windows 11 wallpaper",
-      "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. Th",
-      "published": "2026-12-12T02:10:38+08:00",
-      "published_hkt": "02:10",
-      "keywords": [
-        "Microsoft",
-        "Tesla",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "這是微軟全新的 Windows 11 桌布",
-      "summary_zh": "本月稍早，我曾透露微軟正計畫更換 Windows 11 的預設桌布，而這款作業系統自首次亮相以來已過了五年。今天，Microsoft 展示了其全新的 Windows 11 桌布系列，其中一系列設計將取代目前預設的「綻放」桌布。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "published": "2026-12-12T04:57:05+08:00",
-      "published_hkt": "04:57",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR",
-        "Space",
-        "Cloud"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "SpaceX 正在其資料中心周圍建造一道 64 英尺高的圍牆。這能阻止投訴嗎？",
-      "summary_zh": "SpaceX 的 Colossus 資料中心成為訴訟的對象，指控其造成噪音擾寧。也許蓋一堵牆就能解決問題？"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Matic is making a robot with arms",
-      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size ",
-      "published": "2026-12-12T04:46:00+08:00",
-      "published_hkt": "04:46",
-      "keywords": [
-        "Tesla",
-        "VR/AR",
-        "Robot"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had form",
-      "published": "2026-12-12T03:55:45+08:00",
-      "published_hkt": "03:55",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-      "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-      "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that",
-      "published": "2026-12-12T02:09:24+08:00",
-      "published_hkt": "02:09",
-      "keywords": [
-        "Google",
-        "VR/AR",
-        "Cloud"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "published": "2026-12-12T02:35:40+08:00",
-      "published_hkt": "02:35",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "published": "2026-12-12T00:05:06+08:00",
-      "published_hkt": "00:05",
-      "keywords": [
-        "AI/LLM",
         "Security",
-        "VR/AR"
+        "VR/AR",
+        "Cloud"
       ],
-      "score": 2.2,
-      "cross_sources": 1
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "研究人員透過電玩遊戲成功阻止 AI 發動的網路攻擊",
+      "summary_zh": "資安公司 Tracebit 證明，在某些情況下，電玩遊戲可能會分散負責執行網路攻擊的 AI 代理程式的注意力。在實驗環境中，研究人員要求多個代理程式對易受攻擊的 AWS 環境進行安全評估。但研究人員在其中設置了障礙。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
+      "published": "2026-12-13T01:24:57+08:00",
+      "published_hkt": "01:24",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "OpenAI 的新用水量與用電量數據未能反映整體情況",
+      "summary_zh": "OpenAI 以芝麻粒和觀看電視的秒數來衡量其環境影響，而非資料中心實際上對社區造成的影響。在 本週發布的最新技術報告和部落格文章中，OpenAI 揭露單次 ChatGPT 查詢的用電量中位數為 0.33 瓦時，大約相當於"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "published": "2026-12-12T01:45:13+08:00",
-      "published_hkt": "01:45",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-13T04:50:56+08:00",
+      "published_hkt": "04:50",
       "keywords": [
-        "Meta",
+        "Google",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "Google 可能已暫停與資料標記新創公司 Mercor 的合作",
+      "summary_zh": "這則新聞表面上與對 Mercor 在中國業務的指控無關。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-13T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "OpenAI 和 Anthropic 的前安全部門內部人士轉向立法者，以期約束前僱主",
+      "summary_zh": "前 OpenAI 和 Anthropic 的安全部門員工正在推動立法，以減緩尖端人工智慧的發展，他們擔心實驗室內部的競爭壓力會削弱確保人工智慧安全的努力。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-13T01:27:55+08:00",
+      "published_hkt": "01:27",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "據報導，OpenAI 的營收大幅放緩",
+      "summary_zh": "據報導，OpenAI 在 11 月份未能達成大部分的營收目標。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 ",
+      "published": "2026-12-13T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "Tesla",
         "VR/AR"
       ],
       "score": 1.8,
@@ -209,58 +120,61 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are si",
-      "published": "2026-12-12T05:30:00+08:00",
-      "published_hkt": "05:30",
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the who",
+      "published": "2026-12-13T01:20:14+08:00",
+      "published_hkt": "01:20",
       "keywords": [
+        "AI/LLM",
+        "Crypto"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want",
+      "published": "2026-12-13T00:00:00+08:00",
+      "published_hkt": "00:00",
+      "keywords": [
+        "AI/LLM",
         "VR/AR"
       ],
-      "score": 1.4,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "published": "2026-12-12T04:00:00+08:00",
-      "published_hkt": "04:00",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "published": "2026-12-13T02:06:17+08:00",
+      "published_hkt": "02:06",
       "keywords": [
-        "Microsoft"
+        "Tesla",
+        "Robot"
       ],
-      "score": 1.4,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Amazon’s newest Kindles just received their first big discount",
-      "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-      "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum cas",
-      "published": "2026-12-12T03:05:53+08:00",
-      "published_hkt": "03:05",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "published": "2026-12-13T06:10:44+08:00",
+      "published_hkt": "06:10",
       "keywords": [
         "VR/AR"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat",
-      "published": "2026-12-12T03:00:00+08:00",
-      "published_hkt": "03:00",
-      "keywords": [
-        "AI/LLM"
       ],
       "score": 1.4,
       "cross_sources": 1
@@ -269,19 +183,49 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "published": "2026-12-12T08:11:21+08:00",
-      "published_hkt": "08:11",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "published": "2026-12-13T04:00:00+08:00",
+      "published_hkt": "04:00",
       "keywords": [
-        "Robot"
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "published": "2026-12-13T00:35:55+08:00",
+      "published_hkt": "00:35",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "published": "2026-12-13T00:12:00+08:00",
+      "published_hkt": "00:12",
+      "keywords": [
+        "Tesla"
       ],
       "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 16,
+  "total_en": 13,
   "total_zh": 0
 }
