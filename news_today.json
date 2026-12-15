@@ -1,108 +1,304 @@
 {
-  "date": "2026年12月14日",
-  "generated_at": "2026-12-14T09:00:13.702174+08:00",
+  "date": "2026年12月15日",
+  "generated_at": "2026-12-15T09:00:13.308138+08:00",
   "articles_en": [
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "published": "2026-12-14T02:46:34+08:00",
-      "published_hkt": "02:46",
-      "keywords": [
-        "Chip",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "協助揭發 Megaspeed 的低調華府組織表示，這「只是冰山一角」。",
-      "summary_zh": "一個由 60 人組成的華盛頓特區團隊協助揭露了 Megaspeed 的內幕。該團隊的領導人以新創公司的模式經營團隊，他表示晶片走私問題比人們想像的還要嚴重得多。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "published": "2026-12-14T01:05:00+08:00",
-      "published_hkt": "01:05",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "published": "2026-12-15T03:32:28+08:00",
+      "published_hkt": "03:32",
       "keywords": [
         "AI/LLM",
+        "Chip",
+        "Apple",
         "Tesla",
         "VR/AR"
       ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "TechCrunch Mobility：Rivian 對自動駕駛的大膽押注開始獲得回報",
-      "summary_zh": "歡迎再次來到 TechCrunch Mobility，這是您瞭解交通運輸未來發展的平台，現在更著重於探討人工智慧在其中扮演的角色。"
+      "score": 6.0,
+      "cross_sources": 4,
+      "title_zh": "Apple 表示，Siri 摘要與即時回顧功能不會隨最新軟體更新推出。",
+      "summary_zh": "Apple 表示，該公司正持續完善其音訊智慧功能，同時在旗下應用程式與裝置中推出新的 Siri AI 工具。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to ta",
-      "published": "2026-12-14T03:43:13+08:00",
-      "published_hkt": "03:43",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the ",
+      "published": "2026-12-15T02:16:12+08:00",
+      "published_hkt": "02:16",
       "keywords": [
+        "Apple",
         "Tesla",
+        "Startup",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "Justice 為《GTA VI》創作的音樂比他們其他所有專輯加起來的還要多。",
-      "summary_zh": "Justice 的職業生涯已然輝煌，而現在這對法國電子音樂二人組又可以在履歷上添上一筆：為有史以來最成功的電玩遊戲作曲。Xavier de Rosnay 和 Gaspard Augé 為《俠盜獵車手 6》創作了配樂，締造了他們職業生涯中最大的成功，並最近接受了英國廣播公司 (BBC) 的訪問，以談論……"
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "Apple 延後推出 Siri 摘要與即時回顧功能",
+      "summary_zh": "Apple 正延遲推出 Siri Recap 和 Live Rewind 這兩項功能，這兩項功能原本可以讓使用者將 Apple Watch Series 12 和 Ultra 4 變成隨時聆聽的裝置。「我們正在延後 Siri Recap 和 Live Rewind 的公開發布，同時繼續完善這些功能，並回應客戶與"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "published": "2026-12-14T05:51:05+08:00",
-      "published_hkt": "05:51",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "published": "2026-12-15T04:41:52+08:00",
+      "published_hkt": "04:41",
       "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "在 Nvidia 的參與下，Perplexity 的估值升至 350 億美元",
+      "summary_zh": "Perplexity 向企業 AI 的轉型正在奏效。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting",
+      "published": "2026-12-15T02:32:19+08:00",
+      "published_hkt": "02:32",
+      "keywords": [
+        "AI/LLM",
         "Apple",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "2027 年，Apple 可能會推出智慧眼鏡和多款 iPhone",
-      "summary_zh": "蘋果將以一系列新產品來慶祝 iPhone 問世 20 週年。"
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "Apple 的 iOS 27.3 更新擴展了 Siri AI 的功能",
+      "summary_zh": "Apple 剛發布 iOS 27.3，為 Siri AI 引入了更多功能，並對 iPhone 上的 Safari、健康和 Apple TV 應用程式進行了額外更新。這是自 Apple 在 9 月份透過 iOS 27 推出來自久候的 Siri AI 大幅升級以來的另一次重大軟體更新，彭博社報導指出："
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "published": "2026-12-14T03:33:17+08:00",
-      "published_hkt": "03:33",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag",
+      "published": "2026-12-15T01:37:01+08:00",
+      "published_hkt": "01:37",
       "keywords": [
         "AI/LLM",
-        "Meta"
+        "Apple",
+        "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1,
-      "title_zh": "Claude 使用者最關心的議題是 AI 安全性",
-      "summary_zh": "Anthropic 向 490,074 名 Claude 和 Claude Code 使用者詢問人工智慧對他們生活有何影響，以及他們對該公司有何期望。"
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "Apple 執行長 John Ternus 表示，他「每天都會使用 AI 多次」，而不只是 Siri。",
+      "summary_zh": "如果你問 John Ternus，Apple 在 AI 方面並非「被動」，只是不想「為了技術而推出技術」。Apple 人工智慧功能的推出進度緩慢，是今年稍早接替 Tim Cook 的新任執行長所面臨的最大問題之一，因為該公司持續落後於競爭對手。"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "published": "2026-12-14T00:00:00+08:00",
-      "published_hkt": "00:00",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "published": "2026-12-15T03:20:57+08:00",
+      "published_hkt": "03:20",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 3.2,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI ",
+      "published": "2026-12-15T01:00:00+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "Meta",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "published": "2026-12-15T00:38:52+08:00",
+      "published_hkt": "00:38",
+      "keywords": [
+        "AI/LLM",
+        "Microsoft",
+        "Security",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 3.0,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
+      "published": "2026-12-15T03:00:00+08:00",
+      "published_hkt": "03:00",
+      "keywords": [
+        "AI/LLM",
+        "Apple"
+      ],
+      "score": 2.8,
+      "cross_sources": 2
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "published": "2026-12-15T01:00:00+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "AI/LLM",
+        "Chip",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "published": "2026-12-15T00:42:43+08:00",
+      "published_hkt": "00:42",
+      "keywords": [
+        "Tesla",
+        "Startup",
+        "VR/AR",
+        "Robot"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "published": "2026-12-15T03:38:11+08:00",
+      "published_hkt": "03:38",
+      "keywords": [
+        "AI/LLM"
+      ],
+      "score": 2.4,
+      "cross_sources": 2
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "One label is about to change how you shop online",
+      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see o",
+      "published": "2026-12-15T03:41:50+08:00",
+      "published_hkt": "03:41",
+      "keywords": [
+        "Security",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "published": "2026-12-15T08:46:47+08:00",
+      "published_hkt": "08:46",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "published": "2026-12-15T03:13:47+08:00",
+      "published_hkt": "03:13",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others cla",
+      "published": "2026-12-15T07:29:12+08:00",
+      "published_hkt": "07:29",
+      "keywords": [
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and ",
+      "published": "2026-12-15T06:00:00+08:00",
+      "published_hkt": "06:00",
       "keywords": [
         "AI/LLM",
         "VR/AR"
@@ -114,19 +310,113 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "The best apps to make new friends right now",
-      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "published": "2026-12-14T04:00:00+08:00",
-      "published_hkt": "04:00",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "published": "2026-12-15T07:13:28+08:00",
+      "published_hkt": "07:13",
       "keywords": [
-        "Tesla"
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "published": "2026-12-15T01:49:03+08:00",
+      "published_hkt": "01:49",
+      "keywords": [
+        "Microsoft",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "published": "2026-12-15T01:00:00+08:00",
+      "published_hkt": "01:00",
+      "keywords": [
+        "AI/LLM",
+        "Google"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "published": "2026-12-15T00:21:38+08:00",
+      "published_hkt": "00:21",
+      "keywords": [
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden adm",
+      "published": "2026-12-15T04:48:44+08:00",
+      "published_hkt": "04:48",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better wi",
+      "published": "2026-12-15T02:17:55+08:00",
+      "published_hkt": "02:17",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "published": "2026-12-15T02:17:53+08:00",
+      "published_hkt": "02:17",
+      "keywords": [
+        "VR/AR"
       ],
       "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 7,
+  "total_en": 24,
   "total_zh": 0
 }
