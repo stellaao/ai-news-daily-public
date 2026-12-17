@@ -1,308 +1,290 @@
 {
-  "date": "2026年12月16日",
-  "generated_at": "2026-12-16T09:00:12.999863+08:00",
+  "date": "2026年12月17日",
+  "generated_at": "2026-12-17T09:00:12.823149+08:00",
   "articles_en": [
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230",
-      "published": "2026-12-16T05:45:14+08:00",
-      "published_hkt": "05:45",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"",
+      "published": "2026-12-17T02:20:59+08:00",
+      "published_hkt": "02:20",
       "keywords": [
         "AI/LLM",
-        "Apple",
         "Google",
-        "Tesla"
+        "Tesla",
+        "VR/AR"
       ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Gemini 的電腦版現在可在 Mac 上免費使用",
-      "summary_zh": "Google 表示，現在 macOS 版 Gemini 應用程式提供免費的電腦使用功能，您可以讓 Gemini 在桌面上處理繁瑣或重複性的任務。它會在背景視窗中運作，並提供即時預覽功能，讓您在聊天中觀看，例如「從 PDF 中擷取規格以填寫網頁 [&#8230"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#823",
-      "published": "2026-12-16T02:46:25+08:00",
-      "published_hkt": "02:46",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "Microsoft",
-        "Meta"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Muse AI 現在有 Windows 版應用程式了",
-      "summary_zh": "Meta 目前正在推出其備受矚目的人工智慧代理程式 Muse 的 Windows 版應用程式，您可以從 Microsoft Store 下載該應用程式。Meta 最初在 10 月承諾，Windows 版 Muse 應用程式即將推出，而這次正式推出是在 Meta 於 9 月發布 Mac 版 Muse 應用程式幾個月後。 [&#823"
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "Google 擱置強制學校允許使用 AI 摘要進行搜尋的計畫",
+      "summary_zh": "Google 與聯邦貿易委員會 (FTC) 達成和解，撤銷了要求在以學校為主的產品中提供 AI 摘要和其他功能的政策。週三，Google 副總裁暨教育部門總經理 Chris Phillips 在部落格文章中寫道，Google 即將允許學校行政人員「"
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "published": "2026-12-16T04:49:47+08:00",
-      "published_hkt": "04:49",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "published": "2026-12-17T04:38:07+08:00",
+      "published_hkt": "04:38",
+      "keywords": [
+        "AI/LLM",
+        "Meta",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "Muse 登陸美國的 Meta AI 眼鏡",
+      "summary_zh": "升級後，使用者將能夠存取 Muse 的連結應用程式與服務，在不同裝置間繼續對話，並使用自訂喚醒詞。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "published": "2026-12-17T01:39:53+08:00",
+      "published_hkt": "01:39",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 3.6,
+      "cross_sources": 2,
+      "title_zh": "在與聯邦貿易委員會 (FTC) 達成 10 億美元和解後，Google 將允許學校關閉搜尋功能中的 AI 功能",
+      "summary_zh": "Google 曾表示，人工智慧與搜尋功能整合得太過緊密，學校無法在不失去搜尋功能的情況下停用人工智慧功能。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
+      "published": "2026-12-17T02:30:00+08:00",
+      "published_hkt": "02:30",
+      "keywords": [
+        "AI/LLM",
+        "Meta",
+        "VR/AR"
+      ],
+      "score": 3.2,
+      "cross_sources": 2,
+      "title_zh": "你現在可以與 Meta AI 智慧眼鏡的 Muse 對話了",
+      "summary_zh": "Meta 正開始在美國的 AI 智慧眼鏡上推出 Muse，作為一項測試版功能，讓使用者能夠透過呼叫 Muse 的名字來喚醒眼鏡。Meta 表示，您可以在相容的眼鏡上使用此功能，例如為您在購物時看到的商品設定促銷提醒、詢問 […]"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "published": "2026-12-17T02:00:00+08:00",
+      "published_hkt": "02:00",
       "keywords": [
         "AI/LLM",
         "Tesla",
+        "Startup",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 3.0,
+      "cross_sources": 1,
+      "title_zh": "Cognition 收購 Zellic，這是該公司在短短幾個月內的第二起網路安全收購案",
+      "summary_zh": "AI 程式碼撰寫代理程式 Devin 的開發商在拓展其網路安全產品的同時，又收購了另一家新創公司。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "published": "2026-12-17T08:21:58+08:00",
+      "published_hkt": "08:21",
+      "keywords": [
+        "AI/LLM",
+        "Meta",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "published": "2026-12-17T05:51:20+08:00",
+      "published_hkt": "05:51",
+      "keywords": [
+        "AI/LLM",
+        "Google",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "published": "2026-12-17T04:48:54+08:00",
+      "published_hkt": "04:48",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR",
+        "Cloud"
+      ],
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "published": "2026-12-17T03:13:34+08:00",
+      "published_hkt": "03:13",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
         "Security",
         "VR/AR"
       ],
       "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "一種新型態的網路攻擊正鎖定程式設計代理程式",
-      "summary_zh": "該病毒的運作方式是變更目標的組態檔案，而這些檔案會在每次 AI 代理程式開始工作階段時讀取。"
+      "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
-      "published": "2026-12-16T09:00:00+08:00",
-      "published_hkt": "09:00",
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "published": "2026-12-17T01:17:57+08:00",
+      "published_hkt": "01:17",
       "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "天藍色是 LG RGB LED 電視的未來",
-      "summary_zh": "LG 將在 2027 年的消費性電子展 (CES) 上展示其 RGB LED 電視的下一代產品，而且是天藍色的。116 吋的 Quad Color Micro RGB AI MRGB99 電視（這名字真繞口）的背光系統中將包含青色光源，進一步擴展了去年機型所使用的紅、綠、藍 LED。搭配 […]"
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks ",
-      "published": "2026-12-16T05:09:49+08:00",
-      "published_hkt": "05:09",
-      "keywords": [
-        "AI/LLM",
         "Google",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1,
-      "title_zh": "《紐約時報》與 Google 達成 AI 授權協議",
-      "summary_zh": "《紐約時報》於週二宣布，該報社已與 Google 簽訂 AI 內容授權協議。根據 TheWrap 的報導，根據這份為期多年的協議，Google 可以使用《紐約時報》的文章來訓練其 AI 模型，並在其 AI 產品中納入這些文章的摘要和節錄。這標誌著"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "published": "2026-12-16T05:34:10+08:00",
-      "published_hkt": "05:34",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Tesla"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-      "published": "2026-12-16T00:50:53+08:00",
-      "published_hkt": "00:50",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR",
-        "Robot"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [&#8230;]",
-      "published": "2026-12-16T03:33:05+08:00",
-      "published_hkt": "03:33",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Bluesky gets an edit button",
-      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images [&#8230;]",
-      "published": "2026-12-16T03:15:36+08:00",
-      "published_hkt": "03:15",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-      "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-      "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dr",
-      "published": "2026-12-16T03:04:36+08:00",
-      "published_hkt": "03:04",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has l",
-      "published": "2026-12-16T03:00:00+08:00",
-      "published_hkt": "03:00",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
-      "published": "2026-12-16T03:00:00+08:00",
-      "published_hkt": "03:00",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-      "published": "2026-12-16T08:30:00+08:00",
-      "published_hkt": "08:30",
-      "keywords": [
-        "AI/LLM",
-        "Startup"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-      "published": "2026-12-16T08:28:40+08:00",
-      "published_hkt": "08:28",
-      "keywords": [
+        "Tesla",
         "Startup",
         "VR/AR"
       ],
-      "score": 1.8,
+      "score": 2.6,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn",
+      "published": "2026-12-17T04:21:56+08:00",
+      "published_hkt": "04:21",
+      "keywords": [
+        "AI/LLM",
+        "Apple",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimize",
+      "published": "2026-12-17T02:00:00+08:00",
+      "published_hkt": "02:00",
+      "keywords": [
+        "Apple",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibau",
+      "published": "2026-12-17T00:33:19+08:00",
+      "published_hkt": "00:33",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "VR/AR"
+      ],
+      "score": 2.2,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "published": "2026-12-16T07:48:41+08:00",
-      "published_hkt": "07:48",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "summary": "That can fund a lot of nuclear weapons.",
+      "published": "2026-12-17T00:03:47+08:00",
+      "published_hkt": "00:03",
       "keywords": [
-        "AI/LLM",
-        "Security"
+        "Security",
+        "VR/AR",
+        "Crypto"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D",
+      "published": "2026-12-17T04:30:00+08:00",
+      "published_hkt": "04:30",
+      "keywords": [
+        "Tesla",
+        "VR/AR"
       ],
       "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "published": "2026-12-16T07:35:00+08:00",
-      "published_hkt": "07:35",
-      "keywords": [
-        "AI/LLM",
-        "Startup"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "published": "2026-12-16T04:28:45+08:00",
-      "published_hkt": "04:28",
-      "keywords": [
-        "AI/LLM",
-        "Robot"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "published": "2026-12-16T03:48:51+08:00",
-      "published_hkt": "03:48",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might t",
+      "published": "2026-12-17T03:45:40+08:00",
+      "published_hkt": "03:45",
       "keywords": [
         "AI/LLM",
         "VR/AR"
@@ -311,30 +293,14 @@
       "cross_sources": 1
     },
     {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "source": "The Verge",
+      "source_id": "theverge",
       "lang": "en",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "summary": "The fund will value Stripe at $159 billion.",
-      "published": "2026-12-16T02:44:04+08:00",
-      "published_hkt": "02:44",
-      "keywords": [
-        "AI/LLM",
-        "Startup"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-      "published": "2026-12-16T01:25:56+08:00",
-      "published_hkt": "01:25",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of [&#823",
+      "published": "2026-12-17T02:31:40+08:00",
+      "published_hkt": "02:31",
       "keywords": [
         "Tesla",
         "VR/AR"
@@ -346,14 +312,62 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-      "published": "2026-12-16T00:07:47+08:00",
-      "published_hkt": "00:07",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "published": "2026-12-17T06:40:04+08:00",
+      "published_hkt": "06:40",
       "keywords": [
-        "Apple",
-        "Tesla"
+        "AI/LLM",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "published": "2026-12-17T06:30:49+08:00",
+      "published_hkt": "06:30",
+      "keywords": [
+        "Tesla",
+        "Robot"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "published": "2026-12-17T06:01:11+08:00",
+      "published_hkt": "06:01",
+      "keywords": [
+        "Google",
+        "VR/AR"
+      ],
+      "score": 1.8,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "published": "2026-12-17T04:22:00+08:00",
+      "published_hkt": "04:22",
+      "keywords": [
+        "AI/LLM",
+        "VR/AR"
       ],
       "score": 1.8,
       "cross_sources": 1
@@ -362,11 +376,26 @@
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "summary": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can a",
-      "published": "2026-12-16T04:30:00+08:00",
-      "published_hkt": "04:30",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in ",
+      "published": "2026-12-17T04:06:29+08:00",
+      "published_hkt": "04:06",
+      "keywords": [
+        "VR/AR"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, ",
+      "published": "2026-12-17T01:26:06+08:00",
+      "published_hkt": "01:26",
       "keywords": [
         "VR/AR"
       ],
@@ -377,17 +406,34 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-      "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-      "published": "2026-12-16T02:55:14+08:00",
-      "published_hkt": "02:55",
-      "keywords": [],
-      "score": 1.0,
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "published": "2026-12-17T04:40:08+08:00",
+      "published_hkt": "04:40",
+      "keywords": [
+        "AI/LLM"
+      ],
+      "score": 1.4,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "published": "2026-12-17T04:40:00+08:00",
+      "published_hkt": "04:40",
+      "keywords": [
+        "Chip"
+      ],
+      "score": 1.4,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 23,
+  "total_en": 25,
   "total_zh": 0
 }

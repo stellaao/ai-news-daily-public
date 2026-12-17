@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月16日
+  AI 日報 ｜ 2026年12月17日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Gemini’s computer use is now free on Mac
-  2. Muse AI now has a Windows app
-  3. A new kind of cyberattack is targeting coding agents
+  1. Google scraps plan to force schools to allow AI summaries to use search
+  2. Muse arrives on Meta AI glasses in the US
+  3. Google will let schools switch off AI in Search after $1B FTC settlement
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Gemini 的電腦版現在可在 Mac 上免費使用
-　時間：05:45 HKT｜1 sources
-　連結：https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
-　Google 表示，現在 macOS 版 Gemini 應用程式提供免費的電腦使用功能，您可以讓 Gemini 在桌面上處理繁瑣或重複性的任務。它會在背景視窗中運作，並提供即時預覽功能，讓您在聊天中觀看，例如「從 PDF 中擷取規格以填寫網頁 [&#8230
+#1 Google 擱置強制學校允許使用 AI 摘要進行搜尋的計畫
+　時間：02:20 HKT｜2 sources
+　連結：https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
+　Google 與聯邦貿易委員會 (FTC) 達成和解，撤銷了要求在以學校為主的產品中提供 AI 摘要和其他功能的政策。週三，Google 副總裁暨教育部門總經理 Chris Phillips 在部落格文章中寫道，Google 即將允許學校行政人員「
 
-#2 Muse AI 現在有 Windows 版應用程式了
-　時間：02:46 HKT｜1 sources
-　連結：https://www.theverge.com/games/1056824/meta-muse-windows-app
-　Meta 目前正在推出其備受矚目的人工智慧代理程式 Muse 的 Windows 版應用程式，您可以從 Microsoft Store 下載該應用程式。Meta 最初在 10 月承諾，Windows 版 Muse 應用程式即將推出，而這次正式推出是在 Meta 於 9 月發布 Mac 版 Muse 應用程式幾個月後。 [&#823
+#2 Muse 登陸美國的 Meta AI 眼鏡
+　時間：04:38 HKT｜2 sources
+　連結：https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/
+　升級後，使用者將能夠存取 Muse 的連結應用程式與服務，在不同裝置間繼續對話，並使用自訂喚醒詞。
 
-#3 一種新型態的網路攻擊正鎖定程式設計代理程式
-　時間：04:49 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
-　該病毒的運作方式是變更目標的組態檔案，而這些檔案會在每次 AI 代理程式開始工作階段時讀取。
+#3 在與聯邦貿易委員會 (FTC) 達成 10 億美元和解後，Google 將允許學校關閉搜尋功能中的 AI 功能
+　時間：01:39 HKT｜2 sources
+　連結：https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+　Google 曾表示，人工智慧與搜尋功能整合得太過緊密，學校無法在不失去搜尋功能的情況下停用人工智慧功能。
 
-#4 天藍色是 LG RGB LED 電視的未來
-　時間：09:00 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027
-　LG 將在 2027 年的消費性電子展 (CES) 上展示其 RGB LED 電視的下一代產品，而且是天藍色的。116 吋的 Quad Color Micro RGB AI MRGB99 電視（這名字真繞口）的背光系統中將包含青色光源，進一步擴展了去年機型所使用的紅、綠、藍 LED。搭配 […]
+#4 你現在可以與 Meta AI 智慧眼鏡的 Muse 對話了
+　時間：02:30 HKT｜2 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+　Meta 正開始在美國的 AI 智慧眼鏡上推出 Muse，作為一項測試版功能，讓使用者能夠透過呼叫 Muse 的名字來喚醒眼鏡。Meta 表示，您可以在相容的眼鏡上使用此功能，例如為您在購物時看到的商品設定促銷提醒、詢問 […]
 
-#5 《紐約時報》與 Google 達成 AI 授權協議
-　時間：05:09 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
-　《紐約時報》於週二宣布，該報社已與 Google 簽訂 AI 內容授權協議。根據 TheWrap 的報導，根據這份為期多年的協議，Google 可以使用《紐約時報》的文章來訓練其 AI 模型，並在其 AI 產品中納入這些文章的摘要和節錄。這標誌著
+#5 Cognition 收購 Zellic，這是該公司在短短幾個月內的第二起網路安全收購案
+　時間：02:00 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
+　AI 程式碼撰寫代理程式 Devin 的開發商在拓展其網路安全產品的同時，又收購了另一家新創公司。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
