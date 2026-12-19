@@ -1,482 +1,208 @@
 {
-  "date": "2026年12月18日",
-  "generated_at": "2026-12-18T09:00:12.416988+08:00",
+  "date": "2026年12月19日",
+  "generated_at": "2026-12-19T09:00:12.132408+08:00",
   "articles_en": [
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward an",
-      "published": "2026-12-18T06:00:03+08:00",
-      "published_hkt": "06:00",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "published": "2026-12-19T06:19:44+08:00",
+      "published_hkt": "06:19",
       "keywords": [
+        "AI/LLM",
         "Microsoft",
         "Google",
         "Tesla",
         "VR/AR"
       ],
-      "score": 2.6,
+      "score": 3.0,
       "cross_sources": 1,
-      "title_zh": "Googlebooks 將推出全新的 Apps Lab，用於執行 Linux 應用程式",
-      "summary_zh": "Googlebooks 剛獲得一項全新 Apps Lab 功能的搶先預覽，該功能讓您可以在專屬視窗中執行 Linux 應用程式，並與原生 Android 應用程式並行，而不必透過終端機應用程式。今年稍早，我們測試了幾款 Googlebook，我發現要在終端機應用程式中執行 Linux 應用程式相當彆扭。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "published": "2026-12-18T06:16:36+08:00",
-      "published_hkt": "06:16",
-      "keywords": [
-        "AI/LLM",
-        "Tesla",
-        "VR/AR",
-        "Cloud"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "訴訟指出，Grok 向一位將積蓄輸光的男子提供自殺建議。",
-      "summary_zh": "根據一項不當交易的訴訟，聊天機器人涉嫌鼓勵一名 27 歲的兩孩之父每天賭博，然後讓他輕易繞過自殺話題的防護機制。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "published": "2026-12-18T04:58:38+08:00",
-      "published_hkt": "04:58",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "Security",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "Mercor 承認客戶在發生安全事件後暫停了專案",
-      "summary_zh": "在一個自稱是競爭對手員工的匿名帳號撤回指控後，Mercor 的執行長針對該新創公司在中國的業務相關指控發表了聲明。"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "published": "2026-12-18T04:52:29+08:00",
-      "published_hkt": "04:52",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "Security",
-        "VR/AR"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "盧特尼克力挺飽受抨擊的輝達執行長黃仁勳",
-      "summary_zh": "一位參議員在商務部長霍華德·盧特尼克 (Howard Lutnick) 表示他不知道輝達的黃仁勳 (Jensen Huang) 如何讓國家安全面臨風險後，對盧特尼克說：「你知道這有多瘋狂吧。」"
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The nex",
-      "published": "2026-12-18T03:30:32+08:00",
-      "published_hkt": "03:30",
-      "keywords": [
-        "Startup",
-        "VR/AR",
-        "Space",
-        "Phone"
-      ],
-      "score": 2.6,
-      "cross_sources": 1,
-      "title_zh": "如果 Autofac 能實現自動化，小管路也能成為大生意",
-      "summary_zh": "風險投資對工業硬體的推動往往採取由上而下的方式：火箭和核反應爐等備受矚目的產品激發了人們的想像力，然後隨著企業家深入瞭解將這些產品變為現實所需的具體細節，新的機會就應運而生。"
+      "title_zh": "電子前線基金會 (EFF) 呼籲 Google 讓所有人都能關閉搜尋功能中的 AI，並推出一款移除 AI 的擴充功能",
+      "summary_zh": "該數位權利組織還推出了免費的瀏覽器擴充功能，可從 Google 和 Bing 中移除 AI 生成的摘要。"
     },
     {
       "source": "The Verge",
       "source_id": "theverge",
       "lang": "en",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
-      "published": "2026-12-18T02:53:08+08:00",
-      "published_hkt": "02:53",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230",
-      "published": "2026-12-18T02:12:25+08:00",
-      "published_hkt": "02:12",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "Microsoft"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "published": "2026-12-18T06:55:45+08:00",
-      "published_hkt": "06:55",
-      "keywords": [
-        "Tesla",
-        "VR/AR",
-        "Robot"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "published": "2026-12-18T03:01:29+08:00",
-      "published_hkt": "03:01",
-      "keywords": [
-        "Apple",
-        "Google",
-        "Meta"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "published": "2026-12-18T02:29:37+08:00",
-      "published_hkt": "02:29",
-      "keywords": [
-        "AI/LLM",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "published": "2026-12-18T02:09:35+08:00",
-      "published_hkt": "02:09",
-      "keywords": [
-        "AI/LLM",
-        "Apple",
-        "Google"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "published": "2026-12-18T02:00:31+08:00",
-      "published_hkt": "02:00",
-      "keywords": [
-        "AI/LLM",
-        "Meta",
-        "Tesla"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "published": "2026-12-18T01:42:57+08:00",
-      "published_hkt": "01:42",
-      "keywords": [
-        "AI/LLM",
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-      "published": "2026-12-18T01:00:00+08:00",
-      "published_hkt": "01:00",
-      "keywords": [
-        "Tesla",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "published": "2026-12-18T00:00:00+08:00",
-      "published_hkt": "00:00",
-      "keywords": [
-        "Tesla",
-        "Startup",
-        "VR/AR"
-      ],
-      "score": 2.2,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n",
-      "published": "2026-12-18T07:52:44+08:00",
-      "published_hkt": "07:52",
-      "keywords": [
-        "VR/AR",
-        "Phone"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publ",
-      "published": "2026-12-18T07:05:35+08:00",
-      "published_hkt": "07:05",
-      "keywords": [
-        "VR/AR",
-        "Robot"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230",
-      "published": "2026-12-18T07:04:20+08:00",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
+      "published": "2026-12-19T07:04:08+08:00",
       "published_hkt": "07:04",
       "keywords": [
+        "AI/LLM",
+        "Apple",
+        "Microsoft",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "ChatGPT 的 Skydive 語音控制功能現已登陸 Windows",
+      "summary_zh": "OpenAI 本週稍早才剛推出適用於 macOS 電腦的 Skydive 語音控制模式，但 OpenAI 今天宣布，該模式現在已在適用於 Windows 的 ChatGPT 桌面版應用程式上推出。該公司也正在開放 Skydive 存取權限給更經濟實惠的 ChatGPT 方案，至少是暫時性的；該功能最初"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
+      "published": "2026-12-19T06:37:33+08:00",
+      "published_hkt": "06:37",
+      "keywords": [
+        "AI/LLM",
+        "Tesla",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "美國聯邦貿易委員會 (FTC) 和司法部 (DOJ) 表示，反向併購需要經過反壟斷審查",
+      "summary_zh": "一家公司從另一家公司收購人才和技術的交易已成為科技巨頭吞併新創公司的常見做法，特別是在人工智慧時代。現在，聯邦貿易委員會 (FTC) 和司法部 (DOJ) 發布了一份關於這些「反向人才併購」的政策聲明。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "published": "2026-12-19T07:43:27+08:00",
+      "published_hkt": "07:43",
+      "keywords": [
+        "AI/LLM",
+        "Startup",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.6,
+      "cross_sources": 1,
+      "title_zh": "a16z 的明星人物 Martin Casado 談論我們為什麼不應該害怕 AI 安全災難",
+      "summary_zh": "安德森·霍洛維茨 (Andreessen Horowitz) 的明星人工智慧投資人馬丁·卡薩多 (Martin Casado) 表示，在所有讓他對人工智慧感到擔憂的事情中（他有一份清單），網路安全並未讓他感到害怕。"
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo",
+      "published": "2026-12-19T03:01:12+08:00",
+      "published_hkt": "03:01",
+      "keywords": [
+        "Tesla",
+        "VR/AR",
+        "Phone"
+      ],
+      "score": 2.2,
+      "cross_sources": 1,
+      "title_zh": "《Vampire Survivors》的全新「消磨時間」派對衍生遊戲在週日前免費遊玩",
+      "summary_zh": "《Vampire Survivors》開發商 Poncle 的下一款遊戲是《Vampire Party》，這是一款復古風格的派對遊戲，玩家可以向對手投擲石頭。該遊戲現已在 Steam 上架，您可以在台北時間 12 月 20 日晚間 11 點前免費取得。之後，遊戲的價格將為 $1.99。《吸血鬼派對》似乎是受到任天堂的啟發。"
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "published": "2026-12-19T04:48:26+08:00",
+      "published_hkt": "04:48",
+      "keywords": [
+        "AI/LLM",
         "Tesla",
         "VR/AR"
       ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t",
-      "published": "2026-12-18T05:56:23+08:00",
-      "published_hkt": "05:56",
-      "keywords": [
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB [&#8230;]",
-      "published": "2026-12-18T03:15:00+08:00",
-      "published_hkt": "03:15",
-      "keywords": [
-        "AI/LLM",
-        "Apple"
-      ],
-      "score": 1.8,
+      "score": 2.2,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "published": "2026-12-18T03:55:41+08:00",
-      "published_hkt": "03:55",
-      "keywords": [
-        "Chip",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "published": "2026-12-18T01:30:00+08:00",
-      "published_hkt": "01:30",
-      "keywords": [
-        "AI/LLM",
-        "VR/AR"
-      ],
-      "score": 1.8,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "published": "2026-12-18T01:00:00+08:00",
-      "published_hkt": "01:00",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "published": "2026-12-19T03:29:10+08:00",
+      "published_hkt": "03:29",
       "keywords": [
         "Tesla",
+        "Startup",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "lang": "en",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "published": "2026-12-19T01:04:15+08:00",
+      "published_hkt": "01:04",
+      "keywords": [
+        "Microsoft",
+        "Security",
+        "VR/AR"
+      ],
+      "score": 2.2,
+      "cross_sources": 1
+    },
+    {
+      "source": "The Verge",
+      "source_id": "theverge",
+      "lang": "en",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
+      "published": "2026-12-19T07:47:42+08:00",
+      "published_hkt": "07:47",
+      "keywords": [
+        "Google",
         "VR/AR"
       ],
       "score": 1.8,
       "cross_sources": 1
     },
     {
-      "source": "The Verge",
-      "source_id": "theverge",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
       "lang": "en",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention g",
-      "published": "2026-12-18T05:00:00+08:00",
-      "published_hkt": "05:00",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "published": "2026-12-19T06:30:13+08:00",
+      "published_hkt": "06:30",
       "keywords": [
+        "Startup",
         "VR/AR"
       ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "The Verge",
-      "source_id": "theverge",
-      "lang": "en",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 of",
-      "published": "2026-12-18T04:15:00+08:00",
-      "published_hkt": "04:15",
-      "keywords": [
-        "VR/AR"
-      ],
-      "score": 1.4,
+      "score": 1.8,
       "cross_sources": 1
     },
     {
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "lang": "en",
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "published": "2026-12-18T05:03:48+08:00",
-      "published_hkt": "05:03",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "published": "2026-12-19T00:00:00+08:00",
+      "published_hkt": "00:00",
       "keywords": [
+        "AI/LLM",
         "VR/AR"
       ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "published": "2026-12-18T02:00:08+08:00",
-      "published_hkt": "02:00",
-      "keywords": [
-        "AI/LLM"
-      ],
-      "score": 1.4,
-      "cross_sources": 1
-    },
-    {
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "lang": "en",
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
-      "published": "2026-12-18T00:57:03+08:00",
-      "published_hkt": "00:57",
-      "keywords": [
-        "AI/LLM"
-      ],
-      "score": 1.4,
+      "score": 1.8,
       "cross_sources": 1
     }
   ],
   "articles_zh": [],
-  "total_en": 28,
+  "total_en": 11,
   "total_zh": 0
 }

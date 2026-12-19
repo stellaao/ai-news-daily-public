@@ -1,39 +1,39 @@
 ━━━━━━━━━━━━━━━━━━━━
-  AI 日報 ｜ 2026年12月18日
+  AI 日報 ｜ 2026年12月19日
 ━━━━━━━━━━━━━━━━━━━━
 
 【今日重點】
-  1. Googlebooks are getting a new Apps Lab for running Linux apps
-  2. Grok offered suicide advice to a man who gambled away his savings, lawsuit says
-  3. Mercor acknowledges customers paused projects after security incident
+  1. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+  2. ChatGPT’s Skydive voice control is now on Windows
+  3. FTC and DOJ say that reverse acquihires need to go through antitrust review
 
 ～～～～～～～～～～～～～～～
 【英文 TOP 5】The Verge + TechCrunch
 
-#1 Googlebooks 將推出全新的 Apps Lab，用於執行 Linux 應用程式
-　時間：06:00 HKT｜1 sources
-　連結：https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab
-　Googlebooks 剛獲得一項全新 Apps Lab 功能的搶先預覽，該功能讓您可以在專屬視窗中執行 Linux 應用程式，並與原生 Android 應用程式並行，而不必透過終端機應用程式。今年稍早，我們測試了幾款 Googlebook，我發現要在終端機應用程式中執行 Linux 應用程式相當彆扭。
+#1 電子前線基金會 (EFF) 呼籲 Google 讓所有人都能關閉搜尋功能中的 AI，並推出一款移除 AI 的擴充功能
+　時間：06:19 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+　該數位權利組織還推出了免費的瀏覽器擴充功能，可從 Google 和 Bing 中移除 AI 生成的摘要。
 
-#2 訴訟指出，Grok 向一位將積蓄輸光的男子提供自殺建議。
-　時間：06:16 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
-　根據一項不當交易的訴訟，聊天機器人涉嫌鼓勵一名 27 歲的兩孩之父每天賭博，然後讓他輕易繞過自殺話題的防護機制。
+#2 ChatGPT 的 Skydive 語音控制功能現已登陸 Windows
+　時間：07:04 HKT｜1 sources
+　連結：https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+　OpenAI 本週稍早才剛推出適用於 macOS 電腦的 Skydive 語音控制模式，但 OpenAI 今天宣布，該模式現在已在適用於 Windows 的 ChatGPT 桌面版應用程式上推出。該公司也正在開放 Skydive 存取權限給更經濟實惠的 ChatGPT 方案，至少是暫時性的；該功能最初
 
-#3 Mercor 承認客戶在發生安全事件後暫停了專案
-　時間：04:58 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
-　在一個自稱是競爭對手員工的匿名帳號撤回指控後，Mercor 的執行長針對該新創公司在中國的業務相關指控發表了聲明。
+#3 美國聯邦貿易委員會 (FTC) 和司法部 (DOJ) 表示，反向併購需要經過反壟斷審查
+　時間：06:37 HKT｜1 sources
+　連結：https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+　一家公司從另一家公司收購人才和技術的交易已成為科技巨頭吞併新創公司的常見做法，特別是在人工智慧時代。現在，聯邦貿易委員會 (FTC) 和司法部 (DOJ) 發布了一份關於這些「反向人才併購」的政策聲明。
 
-#4 盧特尼克力挺飽受抨擊的輝達執行長黃仁勳
-　時間：04:52 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/
-　一位參議員在商務部長霍華德·盧特尼克 (Howard Lutnick) 表示他不知道輝達的黃仁勳 (Jensen Huang) 如何讓國家安全面臨風險後，對盧特尼克說：「你知道這有多瘋狂吧。」
+#4 a16z 的明星人物 Martin Casado 談論我們為什麼不應該害怕 AI 安全災難
+　時間：07:43 HKT｜1 sources
+　連結：https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+　安德森·霍洛維茨 (Andreessen Horowitz) 的明星人工智慧投資人馬丁·卡薩多 (Martin Casado) 表示，在所有讓他對人工智慧感到擔憂的事情中（他有一份清單），網路安全並未讓他感到害怕。
 
-#5 如果 Autofac 能實現自動化，小管路也能成為大生意
-　時間：03:30 HKT｜1 sources
-　連結：https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/
-　風險投資對工業硬體的推動往往採取由上而下的方式：火箭和核反應爐等備受矚目的產品激發了人們的想像力，然後隨著企業家深入瞭解將這些產品變為現實所需的具體細節，新的機會就應運而生。
+#5 《Vampire Survivors》的全新「消磨時間」派對衍生遊戲在週日前免費遊玩
+　時間：03:01 HKT｜1 sources
+　連結：https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
+　《Vampire Survivors》開發商 Poncle 的下一款遊戲是《Vampire Party》，這是一款復古風格的派對遊戲，玩家可以向對手投擲石頭。該遊戲現已在 Steam 上架，您可以在台北時間 12 月 20 日晚間 11 點前免費取得。之後，遊戲的價格將為 $1.99。《吸血鬼派對》似乎是受到任天堂的啟發。
 
 ～～～～～～～～～～～～～～～
 【中文 TOP 5】36氪 + 量子位
